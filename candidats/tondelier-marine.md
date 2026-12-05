@@ -9,7 +9,7 @@ programme_url: https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-202
 programme_version: « Pour une prospérité écologique », programme des Écologistes (juillet 2026, 557 mesures) + déclarations et annonces de campagne (2025-10-22 à 2026-11-24), dont le livret culture (novembre 2026) et la présentation du livret « Pour un État-providence climatique » (2026-11-24, livret non lu)
 programme_lu: complet
 programme_lu_le: 2026-10-26
-derniere_maj: 2026-11-28
+derniere_maj: 2026-12-05
 ---
 
 # Marine Tondelier
@@ -269,6 +269,7 @@ pompiers (2026-08-28), conférence de presse sur l'héritage (2026-08-26). -->
 - 2026-09-21 : le Conseil fédéral renvoie à un vote des adhérents du 10 au 13 décembre 2026 le choix entre sa candidature et le soutien à un candidat extérieur au parti ; sa candidature est maintenue d'ici là [LCP, 2026-09-21](https://lcp.fr/actualites/candidature-a-la-presidentielle-pas-de-choix-definitif-des-ecologistes-avant-la-mi) ; [Public Sénat, 2026-09-21](https://www.publicsenat.fr/actualites/politique/presidentielle-2027-les-ecologistes-reportent-lheure-du-choix-a-decembre-marine-tondelier-toujours-en-lice)
 - 2026-10-26 : n'exclut plus de se retirer au profit d'une candidature commune « s'il y a un chemin de victoire », sous conditions d'accords de gouvernement et aux législatives [La Gazette France (AFP), 2026-10-26](https://www.lagazettefrance.fr/article/presidentielle-tondelier-n-exclut-pas-de-se-retirer-s-il-y-a-un-chemin-de-victoire) ; [Orange Actualités (L'Express), 2026-10-26](https://actu.orange.fr/politique/presidentielle-2027-marine-tondelier-evoque-la-possibilite-de-retirer-sa-candidature-l-express-via-6medias-CNT000002tosYK.html)
 - 2026-11-18 : se dit, sur France 2, « prête, et les écologistes sont prêts, à travailler à une coalition autour de la candidature de Jean-Luc Mélenchon », sous condition d'accords de gouvernement, sur les législatives, programmatique et de campagne ; elle reste candidate jusqu'au vote des adhérents du 10 au 13 décembre 2026 [LCP, 2026-11-18](https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-prete-a-une-coalition-autour-de-jean-luc-melenchon) ; [Bourse Direct (AFP), 2026-11-18](https://www.boursedirect.fr/fr/actualites/categorie/politique/presidentielle-tondelier-se-dit-prete-a-travailler-a-une-coalition-autour-de-la-candidature-melenchon-afp-1cecdd13b1e68c5d0aa32493219526d668596f70)
+- 2026-11-30 : annonce un accord de « coalition gouvernementale, programmatique et législative » avec La France insoumise autour de la candidature de Jean-Luc Mélenchon (95 circonscriptions pour Les Écologistes aux législatives) ; l'accord « doit encore être validé par les adhérents écologistes à la mi-décembre » (vote du 10 au 13 décembre) ; selon l'AFP, après ce vote elle « ne sera officiellement plus candidate ». Candidature maintenue d'ici là ; rattachements inchangés (l'accord est un texte de coalition, pas son programme) [LCP, 2026-12-01](https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les) ; [La Gazette France (AFP), 2026-12-01](https://www.lagazettefrance.fr/article/presidentielle-accord-entre-lfi-et-les-ecologistes-prets-a-soutenir-melenchon)
 
 ## Analyse de faisabilité (Claude)
 _Analysée le : AAAA-MM-JJ · sur programme vX · confiance : élevé | moyen | faible_

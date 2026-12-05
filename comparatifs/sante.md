@@ -1,6 +1,6 @@
 ---
 theme: sante
-derniere_maj: 2026-11-28
+derniere_maj: 2026-12-05
 ---
 
 <!-- Fichier généré par `npm run comparatifs` à partir des fiches candidats : ne pas modifier à la main. -->
@@ -41,6 +41,7 @@ Le détail et les sources de chaque position sont dans les fiches.
 
 | candidat | id | proposition | chiffrage annoncé | chiffrage indépendant |
 |---|---|---|---|---|
+| Gabriel Attal | sante-02 | Rendre obligatoire la vaccination contre les papillomavirus de 11 à 14 ans, pour les filles et les garçons ; consacrer 10 % des recettes des taxes sur le tabac et l'alcool à un fonds de prévention garanti cinq ans, sans taxe nouvelle ; faire contacter par les équipes de soins de proximité les personnes qui n'ont pas fait leurs dépistages ; dépistages adaptés au niveau de risque ; scanner à faible dose pour le cancer du poumon ouvert à tous d'ici 2030 ; délai d'inclusion dans un essai clinique ramené de 180 à 90 jours (guichet unique) ; compagnon médical par IA ; accès des chercheurs aux données de santé en 30 jours (hébergement en France, usage commercial ou par les assureurs interdit) | 10 % des taxes tabac et alcool | — |
 | Nicolas Dupont-Aignan | sante-01 | Une bourse pour les étudiants en médecine en échange d'un engagement à s'installer dans une zone sous-dotée pendant leurs cinq premières années d'exercice (Cahier rouge) | 0,6 | — |
 | Nicolas Dupont-Aignan | sante-02 | Reconstruire la médecine scolaire en doublant le nombre de médecins, d'infirmières scolaires et d'assistantes sociales et en revalorisant leurs salaires de 15 % (Cahier rouge) | 0,6 | — |
 | Nicolas Dupont-Aignan | sante-03 | Dépendance : moyens de fonctionnement des EHPAD (2 Md€), 30 000 postes d'aides-soignants et assistants, TVA réduite sur les travaux d'adaptation des logements des personnes âgées, financés par le redéploiement de la CRDS (Cahier rouge) | 4 | — |

@@ -1,5 +1,5 @@
 ---
-derniere_maj: 2026-11-28
+derniere_maj: 2026-12-05
 ---
 
 <!-- Fichier généré par `npm run comparatifs` à partir des fiches candidats : ne pas modifier à la main. -->
@@ -12,9 +12,9 @@ Règle de choix : README, « Propositions phares ». Motifs détaillés et sourc
 
 | rang | id | proposition | motif |
 |---|---|---|---|
-| 1 | eco-01 | Plan d'économies sans hausse d'impôts, ouvert par un « frein d'urgence » dès l'élection pour « stopper l'hémorragie » ; deux tiers des économies sur les dépenses sociales, jugées « hors de contrôle » (arrêts maladie, assurance chômage, retraites) | Annonce dédiée la plus récente : « lettre aux Français » consacrée aux finances publiques, publiée le 2026-10-15 |
-| 2 | social-02 | Introduire une part de capitalisation : 1 000 € versés par l'État à la naissance de chaque enfant sur un plan d'épargne retraite que « les parents et grands-parents pourraient abonder jusqu'aux 18 ans de l'enfant » ; mesure annoncée en novembre 2025 comme amendement au PLF ; figure dans les « premières mesures » de la page programme (« 1 000 € versés à chaque nouveau-né », avec une part de capitalisation retraite « fléchée vers l'innovation ») | Annonce dédiée : intervention aux Assises de l'AFER sur l'épargne, la transmission et la capitalisation, 2026-09-29 |
-| 3 | social-10 | « une loi de programmation pour le logement sur cinq ans » ; « relancer le marché du logement en levant les freins à la construction et à l'investissement » ; simplifier l'accès au label RGE, avec un contrôle renforcé contre la fraude | Annonce dédiée : Grand Oral à Batimat sur le logement et le bâtiment, 2026-09-28 |
+| 1 | sante-02 | Rendre obligatoire la vaccination contre les papillomavirus de 11 à 14 ans, pour les filles et les garçons ; consacrer 10 % des recettes des taxes sur le tabac et l'alcool à un fonds de prévention garanti cinq ans, sans taxe nouvelle ; faire contacter par les équipes de soins de proximité les personnes qui n'ont pas fait leurs dépistages ; dépistages adaptés au niveau de risque ; scanner à faible dose pour le cancer du poumon ouvert à tous d'ici 2030 ; délai d'inclusion dans un essai clinique ramené de 180 à 90 jours (guichet unique) ; compagnon médical par IA ; accès des chercheurs aux données de santé en 30 jours (hébergement en France, usage commercial ou par les assureurs interdit) | Annonce dédiée la plus récente au contenu vérifiable : propositions sur le cancer présentées devant les centres de lutte contre le cancer (Unicancer), 2026-11-24 |
+| 2 | social-10 | « une loi de programmation pour le logement sur cinq ans » ; « relancer le marché du logement en levant les freins à la construction et à l'investissement » ; simplifier l'accès au label RGE, avec un contrôle renforcé contre la fraude ; devant la Fédération française du bâtiment : « une loi de programmation fiscale et normative sur cinq ans » adoptée dès 2027, « une exonération de la taxation des plus-values immobilières pendant deux ans », un silence de l'administration valant acceptation au bout de deux mois, « une limitation à 18 mois de la durée cumulée des recours contre les projets », un statut fiscal du bailleur privé | Annonce dédiée : audition devant la Fédération française du bâtiment sur le logement et la construction, 2026-11-19 (page du 2026-11-23) |
+| 3 | eco-01 | Plan d'économies sans hausse d'impôts, ouvert par un « frein d'urgence » dès l'élection pour « stopper l'hémorragie » ; deux tiers des économies sur les dépenses sociales, jugées « hors de contrôle » (arrêts maladie, assurance chômage, retraites) | Annonce dédiée : « lettre aux Français » consacrée aux finances publiques, publiée le 2026-10-15 |
 
 ## [Delphine Batho](../candidats/batho-delphine.md)
 

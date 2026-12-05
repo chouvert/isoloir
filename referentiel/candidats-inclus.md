@@ -1,12 +1,25 @@
 # Application de la règle d'inclusion
 
-Règle : README, « Candidats inclus ». Situation au **2026-11-28**, à réexaminer à chaque mise à jour
+Règle : README, « Candidats inclus ». Situation au **2026-12-05**, à réexaminer à chaque mise à jour
 importante des candidatures et des sondages.
 
 Fiches en attente (README, « Candidats inclus ») : un candidat retenu n'a sa fiche qu'après avoir publié un programme,
-même partiel, ou un site de campagne. Au **2026-11-28** : Teddy Riner (déclaré le 2026-11-09 ; programme et équipe
-annoncés « dans les semaines qui suivent » ; aucun programme ni site de campagne trouvé dans une page lue le 2026-11-28). Dominique de Villepin, qui a présenté 258 propositions le 2026-11-20, a
+même partiel, ou un site de campagne. Au **2026-12-05** : Teddy Riner (déclaré le 2026-11-09 ; programme et équipe
+annoncés « dans les semaines qui suivent » ; aucun programme ni site de campagne trouvé dans une page lue le 2026-12-05 ;
+il maintient sa candidature malgré plusieurs départs de son équipe, [LCP, 2026-12-01](https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152)). Dominique de Villepin, qui a présenté 258 propositions le 2026-11-20, a
 sa fiche.
+
+Contrôle du **2026-12-05** (mise à jour 2026-S49) : aucune entrée ni sortie. **Marine Tondelier** a annoncé le 2026-11-30
+un accord de coalition avec La France insoumise autour de la candidature de Jean-Luc Mélenchon ; l'accord « doit encore être
+validé par les adhérents écologistes à la mi-décembre » ([LCP, 2026-12-01](https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les)),
+du 10 au 13 décembre, après quoi elle « ne sera officiellement plus candidate » ([La Gazette France (AFP), 2026-12-01](https://www.lagazettefrance.fr/article/presidentielle-accord-entre-lfi-et-les-ecologistes-prets-a-soutenir-melenchon)) :
+elle reste incluse jusqu'au résultat du vote, puis sortira (statut `retiré`, ralliement à Jean-Luc Mélenchon). Deux nouveaux
+sondages : Cluster17 pour Politico (24 – 26 nov., hypothèse 1 : Villepin 3 %, Riner, Polony, Dupont-Aignan, Roussel,
+Tondelier 2 %) et Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (27 – 30 nov., offre élargie : Villepin, Tondelier 2 %,
+Riner, Roussel, Dupont-Aignan 1,5 %, Polony 1 %) : Villepin, Riner et Dupont-Aignan restent inclus ; Natacha Polony
+n'atteint 2 % que chez Cluster17 (un seul institut) et reste non incluse. Karim Bouamrane (non inclus) a retiré sa
+candidature et soutient Raphaël Glucksmann selon les titres de LCP et de franceinfo relevés par la veille (pages non lues).
+Primaire de la droite et du centre : toujours rien d'acté après le dîner du 2026-11-30 autour de Gérard Larcher.
 
 Contrôle du **2026-11-28** (mise à jour 2026-S48) : **sortie de François Ruffin**, qui a retiré sa candidature le
 2026-11-21 (« Face au risque du pire, je retire ma candidature à l'élection présidentielle »), sans se rallier à un
@@ -69,6 +82,8 @@ Premier tour, en % des suffrages exprimés, toutes hypothèses publiées.
 | Ifop-Fiducial | TF1-LCI, Le Figaro, Sud Radio | 13 – 16 nov. | 1 690 inscrits | 5 | [notice 10384](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf) |
 | Toluna Harris Interactive | M6, RTL, L'Express | 18 – 19 nov. | 2 088 inscrits | 3 | [rapport Toluna, vague 10](https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-10-M6-RTL-LExpress-23-novembre-2026.pdf) |
 | OpinionWay | CNews | 25 – 26 nov. | 912 inscrits | 1 | [notice 10400](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf) |
+| Cluster17 | Politico | 24 – 26 nov. | 1 534 inscrits | 5 | [rapport Cluster17](https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf) |
+| Ifop-Fiducial | LCI, Le Figaro, Sud Radio | 27 – 30 nov. | 1 694 inscrits | 7 | [rapport Ifop, vague 8](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf) |
 
 Sept instituts distincts : Cluster17, Elabe, Ifop, Ipsos bva, OpinionWay, Toluna Harris Interactive, YouGov (ajouté le
 2026-11-21 ; les fourchettes du tableau suivant n'ont été mises à jour que pour les candidats dont l'inclusion change
@@ -89,7 +104,7 @@ hypothèses où il est seul candidat de la droite et du centre, quand elles sort
 | Bruno Retailleau      | LR                 | 4 – 11,5 % (17,5 % seul candidat de la droite et du centre, Cluster17/Le Point) | 6 | `retailleau-bruno` |
 | Gabriel Attal         | Renaissance        | 2 – 13 % (17 % seul candidat de la droite et du centre, Cluster17/Le Point) | 6 | `attal-gabriel` |
 | Éric Zemmour          | Reconquête         | 2 – 6 %    | 6 | `zemmour-eric` |
-| Marine Tondelier      | Les Écologistes    | 1 – 3,5 %  | 6 | `tondelier-marine` |
+| Marine Tondelier      | Les Écologistes    | 1 – 3,5 %  | 6 | `tondelier-marine` ; sortie prévue après le vote des adhérents (10 – 13 déc.) sur l'accord avec LFI |
 | Nicolas Dupont-Aignan | Debout la France   | 1 – 3,5 %  | 6 (dans toutes les hypothèses chez Cluster17 et Elabe) | `dupont-aignan-nicolas` |
 | Teddy Riner           | sans étiquette     | 2 – 4 % (hypothèses où il est testé) | 4 (OpinionWay 4 %, 10 – 12 nov. ; Cluster17 2 %, 9 – 10 nov. ; YouGov 3 %, 12 – 17 nov. ; Ifop-Fiducial 4 %, 13 – 16 nov.) | fiche en attente (`riner-teddy`) : ni programme ni site de campagne au 2026-11-24, positions connues seulement par la presse (README) |
 | Dominique de Villepin | La France humaniste | 1 – 3 % | 2 sur le dernier mois (Toluna Harris Interactive 2 %, 3 – 5 nov. ; YouGov 2 %, 12 – 17 nov.) ; déclaré le 2026-11-20 | `villepin-dominique` |
@@ -106,7 +121,7 @@ et 2 % chez Cluster17 pour Politico (9 – 10 nov., [rapport Cluster17](https://
 L'Ifop du 9 – 10 novembre (22 % prêts à voter pour lui) mesure un potentiel et n'est pas compté.
 
 Autres candidats testés : Fabien Roussel 1 – 3 % (inclus au titre des
-parlementaires) ; François Ruffin 1,5 – 3 % (retiré le 2026-11-21) ; Natacha Polony 1 – 2,5 % (2 % ou plus chez Cluster17 seulement) ; Karim Bouamrane
+parlementaires) ; François Ruffin 1,5 – 3 % (retiré le 2026-11-21) ; Natacha Polony 1 – 2,5 % (2 % ou plus chez Cluster17 seulement : 2,5 % les 9 – 10 nov., 2 % les 24 – 26 nov.) ; Karim Bouamrane
 et François Asselineau 1 % au plus ; Nathalie Arthaud 0,5 – 1 %.
 
 ## Inclus au titre des parlementaires du parti

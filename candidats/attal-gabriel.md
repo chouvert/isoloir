@@ -8,8 +8,8 @@ date_declaration: 2026-05-22
 programme_url: https://attalpresident.fr/programme
 programme_version: « mes chantiers capitaux » sur attalpresident.fr (173 mesures affichées le 2026-11-28, dont environ 125 pages « mesures » publiées ou modifiées du 2026-11-24 au 2026-11-26) + lettre aux Français (2026-10-15) + déclarations de campagne
 programme_lu: partiel
-programme_lu_le: 2026-11-28
-derniere_maj: 2026-11-28
+programme_lu_le: 2026-12-05
+derniere_maj: 2026-12-05
 ---
 
 # Gabriel Attal
@@ -135,12 +135,26 @@ dédiées reste appliquée. Non retenus : le débat des Restos du cœur sur LCI 
 associations), multi-thèmes ; « L'Heure de vérité » sur France 2 (2026-11-19), entretien généraliste sans mesure
 nouvelle. À examiner dès lecture : l'intervention devant la Fédération française du bâtiment (2026-11-24, logement et
 propriété, annonce dédiée probable) et l'atelier du Pacte pour la jeunesse avec 150 jeunes (2026-11-21), dont les
-pages n'ont pas pu être lues ; leur contenu n'étant pas vérifié, les phares restent inchangés. -->
+pages n'ont pas pu être lues ; leur contenu n'étant pas vérifié, les phares restent inchangés.
+Mise à jour du 2026-12-05 : deux annonces dédiées lues sur le site de campagne, plus récentes que les phares précédents :
+l'intervention devant les centres de lutte contre le cancer réunis par Unicancer (2026-11-24, consacrée au cancer,
+mesure présentée en premier : la vaccination obligatoire contre les papillomavirus) et l'audition devant la Fédération
+française du bâtiment (tenue le « jeudi 19 novembre » selon la page publiée le 2026-11-23 ; logement et bâtiment, avec en
+ouverture le bilan économique et en clôture l'apprentissage dans les métiers du bâtiment ; mesure principale : la loi de
+programmation fiscale et normative sur cinq ans). Non retenus : le Salon des maires (2026-11-25, page refusée à l'outil)
+et l'atelier du Pacte pour la jeunesse (2026-11-21, non lu), au contenu non vérifié ; l'entretien de LCI à Verdun
+(2026-11-28), multi-thèmes ; la présentation du 2026-12-02 « Prenons un temps d'avance » (page du site : vision d'ensemble
+en prose ; document de conférence de presse intitulé « les 20 mesures principales » mais qui en énumère 49 sous 20
+rubriques, trouvé hors du site de campagne ; la page renvoie à un résumé en « 74 engagements », non lu, et liste quatre
+priorités dont deux seulement sont des mesures : suppression de la CSG sur les revenus d'activité, plan de 150 Md€) : pas
+un résumé « en quelques mesures », voir le point à arbitrer de la mise à jour 2026-S49 ; le débat entre candidats sur l'IA
+au sommet Adopt AI (Grand Palais, 3 – 4 décembre 2026, page du site du 2026-12-04), débat organisé par un tiers et non
+annonce du candidat, comme un entretien. -->
 | rang | proposition | motif | source |
 |------|-------------|-------|--------|
-| 1 | eco-01 | Annonce dédiée la plus récente : « lettre aux Français » consacrée aux finances publiques, publiée le 2026-10-15 | [attalpresident.fr, lettre aux Français, 2026-10-15](https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques) ; [La Gazette France (AFP), 2026-10-15](https://www.lagazettefrance.fr/article/presidentielle-attal-pour-une-coalition-des-democrates) |
-| 2 | social-02 | Annonce dédiée : intervention aux Assises de l'AFER sur l'épargne, la transmission et la capitalisation, 2026-09-29 | [attalpresident.fr, Assises de l'AFER, 2026-09-29](https://attalpresident.fr/actualites/aux-assises-de-l-afer-gabriel-attal-defend-une-epargne-qui-finance-l-economie-francaise) ; [France Épargne, Assises de l'AFER](https://www.france-epargne.fr/news/assurance-vie-aux-assises-de-lafer-sept-camps-presidentiels-promettent-le-statu-quo-fiscal) |
-| 3 | social-10 | Annonce dédiée : Grand Oral à Batimat sur le logement et le bâtiment, 2026-09-28 | [attalpresident.fr, Batimat, 2026-09-28](https://attalpresident.fr/actualites/gabriel-attal-veut-liberer-l-acces-au-logement-et-relancer-le-secteur-du-batiment) |
+| 1 | sante-02 | Annonce dédiée la plus récente au contenu vérifiable : propositions sur le cancer présentées devant les centres de lutte contre le cancer (Unicancer), 2026-11-24 | [attalpresident.fr, Unicancer, 2026-11-24](https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne) |
+| 2 | social-10 | Annonce dédiée : audition devant la Fédération française du bâtiment sur le logement et la construction, 2026-11-19 (page du 2026-11-23) | [attalpresident.fr, Fédération française du bâtiment, 2026-11-23](https://attalpresident.fr/actualites/gabriel-attal-federation-francaise-du-batiment-nation-de-proprietaires) |
+| 3 | eco-01 | Annonce dédiée : « lettre aux Français » consacrée aux finances publiques, publiée le 2026-10-15 | [attalpresident.fr, lettre aux Français, 2026-10-15](https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques) ; [La Gazette France (AFP), 2026-10-15](https://www.lagazettefrance.fr/article/presidentielle-attal-pour-une-coalition-des-democrates) |
 
 ## Propositions par thème
 <!-- Identifiants <theme>-<nn>, jamais réutilisés. Chiffrages en Md€/an sauf mention. -->
@@ -172,7 +186,7 @@ pages n'ont pas pu être lues ; leur contenu n'étant pas vérifié, les phares 
 | social-07 | Créer un livret d'épargne « garde d'enfant » sur le modèle du livret A pour financer des places en crèche ; former 200 000 professionnels de la petite enfance | besoin de financement évalué à 3 Md€ par le site (sans précision de période) | | d'ici 2030 (formation) | [attalpresident.fr, « Travail & salaires »](https://attalpresident.fr/programme/travail-salaires) |
 | social-08 | Réécrire le code du travail autour d'« une Constitution du travail » de quelques articles, le reste relevant des branches et des entreprises | | | | [attalpresident.fr, « Travail & salaires »](https://attalpresident.fr/programme/travail-salaires) |
 | social-09 | Promouvoir, « là où c'est possible », la semaine en quatre jours et des horaires plus souples | | | | [attalpresident.fr, « Travail & salaires »](https://attalpresident.fr/programme/travail-salaires) |
-| social-10 | « une loi de programmation pour le logement sur cinq ans » ; « relancer le marché du logement en levant les freins à la construction et à l'investissement » ; simplifier l'accès au label RGE, avec un contrôle renforcé contre la fraude | | | cinq ans | [attalpresident.fr, Batimat, 2026-09-28](https://attalpresident.fr/actualites/gabriel-attal-veut-liberer-l-acces-au-logement-et-relancer-le-secteur-du-batiment) |
+| social-10 | « une loi de programmation pour le logement sur cinq ans » ; « relancer le marché du logement en levant les freins à la construction et à l'investissement » ; simplifier l'accès au label RGE, avec un contrôle renforcé contre la fraude ; devant la Fédération française du bâtiment : « une loi de programmation fiscale et normative sur cinq ans » adoptée dès 2027, « une exonération de la taxation des plus-values immobilières pendant deux ans », un silence de l'administration valant acceptation au bout de deux mois, « une limitation à 18 mois de la durée cumulée des recours contre les projets », un statut fiscal du bailleur privé | | | cinq ans, dès 2027 | [attalpresident.fr, Batimat, 2026-09-28](https://attalpresident.fr/actualites/gabriel-attal-veut-liberer-l-acces-au-logement-et-relancer-le-secteur-du-batiment) ; [attalpresident.fr, Fédération française du bâtiment, 2026-11-23](https://attalpresident.fr/actualites/gabriel-attal-federation-francaise-du-batiment-nation-de-proprietaires) |
 | social-11 | « solidarité à la source » : verser automatiquement les aides sociales à leurs bénéficiaires, notamment aux familles monoparentales ; défiscaliser les pensions alimentaires perçues ; carte famille monoparentale (titre de mesure) | | | | [attalpresident.fr, LCI, 2026-11-16](https://attalpresident.fr/actualites/gabriel-attal-lci-restos-du-coeur-nouveau-modele-social) ; [attalpresident.fr, « Mes chantiers capitaux »](https://attalpresident.fr/programme) |
 | social-12 | Étendre la garantie Visale à tous les Français pour faciliter la location ; créer une Banque nationale d'investissement pour le logement permettant d'acquérir sa résidence principale « en deux temps », grâce à un financement public portant sur la moitié de la valeur du bien | | | | [attalpresident.fr, LCI, 2026-11-16](https://attalpresident.fr/actualites/gabriel-attal-lci-restos-du-coeur-nouveau-modele-social) |
 | social-13 | Ne pas diminuer les subventions aux associations et maintenir le cadre fiscal favorable aux dons ; augmenter les moyens de l'Aide sociale à l'enfance | | | | [attalpresident.fr, LCI, 2026-11-16](https://attalpresident.fr/actualites/gabriel-attal-lci-restos-du-coeur-nouveau-modele-social) |
@@ -242,6 +256,7 @@ pages n'ont pas pu être lues ; leur contenu n'étant pas vérifié, les phares 
 | id       | proposition | chiffrage annoncé | chiffrage indépendant | calendrier | source |
 |----------|-------------|-------------------|-----------------------|------------|--------|
 | sante-01 | Assistant médical par IA pour chaque patient, à terme | | | | [Lyon Mag, 2026-10-10](https://www.lyonmag.com/article/154267/presidentielle-2027-a-lyon-gabriel-attal-devoile-son-pacte-pour-la-jeunesse-et-cible-jean-luc-melenchon) |
+| sante-02 | Rendre obligatoire la vaccination contre les papillomavirus de 11 à 14 ans, pour les filles et les garçons ; consacrer 10 % des recettes des taxes sur le tabac et l'alcool à un fonds de prévention garanti cinq ans, sans taxe nouvelle ; faire contacter par les équipes de soins de proximité les personnes qui n'ont pas fait leurs dépistages ; dépistages adaptés au niveau de risque ; scanner à faible dose pour le cancer du poumon ouvert à tous d'ici 2030 ; délai d'inclusion dans un essai clinique ramené de 180 à 90 jours (guichet unique) ; compagnon médical par IA ; accès des chercheurs aux données de santé en 30 jours (hébergement en France, usage commercial ou par les assureurs interdit) | 10 % des taxes tabac et alcool | | 2030 (dépistage du poumon) | [attalpresident.fr, Unicancer, 2026-11-24](https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne) |
 
 ### instit — Institutions & démocratie
 | id        | proposition | chiffrage annoncé | chiffrage indépendant | calendrier | source |
@@ -262,7 +277,7 @@ pages n'ont pas pu être lues ; leur contenu n'étant pas vérifié, les phares 
 ## Couverture du programme
 | partie | adresse | lu le | état |
 |--------|---------|-------|------|
-| page d'accueil du programme (« mes chantiers capitaux », 173 mesures, 24 premières affichées) | [programme](https://attalpresident.fr/programme) | 2026-11-28 | lu |
+| page d'accueil du programme (édito « Une France qui subit les crises » ajouté le 2026-12-03, sans mesure nouvelle ; « mes chantiers capitaux », 173 mesures, 24 premières affichées) | [programme](https://attalpresident.fr/programme) | 2026-12-05 | lu |
 | chantier « dette de l'État » | [page](https://attalpresident.fr/programme/dette-de-letat) | 2026-11-28 | lu |
 | chantier « dette écologique » | [page](https://attalpresident.fr/programme/dette-ecologique) | 2026-11-28 | lu |
 | chantier « éducation » | [page](https://attalpresident.fr/programme/education) | 2026-11-28 | lu |

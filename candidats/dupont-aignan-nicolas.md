@@ -10,7 +10,7 @@ programme_url: https://www.dupontaignan.fr/actualite/presentation-du-projet-econ
 programme_version: projet économique 2027 (livret « Nos 30 mesures » et « Cahier rouge » de financement, 2026-11-12) + pages « Projet » de Debout la France (livrets datés de 2025 et 2026 par leur nom de fichier, mise à jour pour 2027 en cours ; quatre pages de plus lues le 2026-11-28) + discours et déclarations de campagne (2025-03-08 à 2026-11-12)
 programme_lu: partiel
 programme_lu_le: 2026-11-28
-derniere_maj: 2026-11-28
+derniere_maj: 2026-12-05
 ---
 
 # Nicolas Dupont-Aignan
@@ -256,7 +256,8 @@ Chiffrages annoncés : Cahier rouge (2026-11-12), montant de l'année 2031-2032 
 |--------|---------|-------|------|
 | livret « Nos 30 mesures » (projet économique, 2026-11-12) | [PDF](https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) | 2026-11-14 | lu |
 | « Cahier rouge » du financement (2026-11-12) | [PDF](https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf) | 2026-11-14 | lu |
-| pages « Projet » citées dans la fiche et inchangées depuis la lecture (8 pages : justice, immigration, démocratie, retraites, instruction publique, santé, environnement-énergie, dépendance-fin de vie) | [justice](https://www.debout-la-france.fr/projet/justice/) | 2026-11-14 | lu |
+| pages « Projet » citées dans la fiche et inchangées depuis la lecture (6 pages : démocratie, retraites, instruction publique, santé, environnement-énergie, dépendance-fin de vie) | [démocratie](https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/) | 2026-11-14 | lu |
+| pages « Projet » Justice et Immigration et assimilation (modifiées les 2026-12-03 : autant de blocs ajoutés que retirés, sans doute typographiques ; pages non trouvées par la recherche, donc refusées à l'outil, le 2026-12-05) | [justice](https://www.debout-la-france.fr/projet/justice/) ; [immigration](https://www.debout-la-france.fr/projet/immigration-et-assimilation/) | 2026-11-14 | à relire |
 | page « Projet » Sécurité (modifiée depuis la lecture ; outil refusé le 2026-11-28) | [sécurité](https://www.debout-la-france.fr/projet/securite/) | 2026-11-14 | à relire |
 | page « Projet » Défense (modifiée depuis la lecture ; outil refusé le 2026-11-28) | [défense](https://www.debout-la-france.fr/projet/defense/) | 2026-11-14 | à relire |
 | page « Projet » Affaires européennes (modifiée depuis la lecture ; outil refusé le 2026-11-28) | [affaires européennes](https://www.debout-la-france.fr/projet/affaires-europeennes/) | 2026-11-14 | à relire |
@@ -264,7 +265,7 @@ Chiffrages annoncés : Cahier rouge (2026-11-12), montant de l'année 2031-2032 
 | page « Projet » Intelligence artificielle | [intelligence artificielle](https://www.debout-la-france.fr/projet/intelligence-artificielle/) | 2026-11-28 | lu |
 | page « Projet » Français de l'étranger | [Français de l'étranger](https://www.debout-la-france.fr/projet/francais-de-l-etranger/) | 2026-11-28 | lu |
 | page « Projet » Agriculture | [agriculture](https://www.debout-la-france.fr/projet/agriculture/) | 2026-11-28 | lu |
-| autres pages « Projet » (17 des 32 pages suivies par la veille) | [justice](https://www.debout-la-france.fr/projet/justice/) |  | non lu |
+| autres pages « Projet » (17 des 32 pages suivies par la veille, dont Logement, Famille et Combat pour les femmes, modifiées les 2026-12-03 et 04) | [justice](https://www.debout-la-france.fr/projet/justice/) |  | non lu |
 | livrets PDF liés aux pages « Projet » | [justice](https://www.debout-la-france.fr/projet/justice/) |  | non lu |
 
 ## Analyse de faisabilité (Claude)
