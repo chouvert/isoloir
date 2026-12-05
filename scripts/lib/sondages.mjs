@@ -1,11 +1,16 @@
 // Moyenne des sondages de premier tour, pour le rapport de la mise à jour hebdomadaire.
-// Ces chiffres ne modifient aucune fiche ni aucun résultat de l'outil.
+// Elle sert aussi à la règle d'inclusion (README, « Candidats inclus ») : un candidat déclaré est retenu
+// si sa moyenne exacte, sur les sondages où il est testé, atteint SEUIL_INCLUSION, dans au moins
+// MIN_SONDAGES_INCLUSION sondages de la fenêtre. Le script signale les entrées et sorties à faire ;
+// les fiches (champ `inclus`) et referentiel/candidats-inclus.md restent mis à jour à la main.
 //
 // Relevé : veille/sondages.json, liste cumulée (une entrée par sondage, une seule hypothèse) :
 // { "institut", "commanditaire", "terrain": ["AAAA-MM-JJ", "AAAA-MM-JJ"], "publie": "AAAA-MM-JJ",
 //   "echantillon": "1 501", "hypothese": "…", "lien": "https://…", "scores": { "Prénom Nom": 12.5, … } }
 
 export const FICHIER_SONDAGES = 'veille/sondages.json';
+export const SEUIL_INCLUSION = 2;
+export const MIN_SONDAGES_INCLUSION = 2;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 /** Erreurs de forme d'un relevé (liste de messages, vide si tout va bien). */
@@ -65,19 +70,50 @@ export function moyennes(sondages) {
       parCandidat.get(cle).push(v);
     }
   }
-  return [...parCandidat].map(([candidat, v]) => ({
-    candidat,
-    moyenne: arrondiDemiPoint(v.reduce((a, b) => a + b, 0) / v.length),
-    nombre: v.length,
-    partiel: v.length < sondages.length / 2,
-  })).sort((a, b) => b.moyenne - a.moyenne || a.candidat.localeCompare(b.candidat, 'fr'));
+  return [...parCandidat].map(([candidat, v]) => {
+    const exacte = v.reduce((a, b) => a + b, 0) / v.length;
+    return {
+      candidat,
+      moyenne: arrondiDemiPoint(exacte),
+      exacte,
+      nombre: v.length,
+      partiel: v.length < sondages.length / 2,
+      // Comparaison sur la moyenne exacte (1,75 arrondi à 2 ne suffit pas) ; tolérance des flottants.
+      retenu: exacte >= SEUIL_INCLUSION - 1e-9 && v.length >= MIN_SONDAGES_INCLUSION,
+    };
+  }).sort((a, b) => b.moyenne - a.moyenne || a.candidat.localeCompare(b.candidat, 'fr'));
+}
+
+const cleNom = (nom) => nom.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+
+/**
+ * Écarts entre la règle des 2 % et les fiches. `fiches` : [{ id, nom, inclus, statut }].
+ * Renvoie { entrees, sorties, sansFiche } :
+ * - entrees : fiches `inclus: non` (non retirées) dont le candidat atteint le seuil ;
+ * - sorties : fiches incluses dont le candidat est sous le seuil ou n'est pas testé ;
+ * - sansFiche : candidats au-dessus du seuil sans fiche (à retenir s'ils sont déclarés : fiche en attente).
+ */
+export function controleInclusion(lignes, fiches) {
+  const parNom = new Map(lignes.map((l) => [cleNom(l.candidat), l]));
+  const entrees = [];
+  const sorties = [];
+  const avecFiche = new Set();
+  for (const f of fiches) {
+    const l = parNom.get(cleNom(f.nom));
+    if (l) avecFiche.add(cleNom(f.nom));
+    if (f.statut === 'retiré') continue;
+    if (f.inclus && !l?.retenu) sorties.push({ id: f.id, nom: f.nom, ligne: l ?? null });
+    if (!f.inclus && l?.retenu) entrees.push({ id: f.id, nom: f.nom, ligne: l });
+  }
+  const sansFiche = lignes.filter((l) => l.retenu && !avecFiche.has(cleNom(l.candidat)));
+  return { entrees, sorties, sansFiche };
 }
 
 const nombreFr = (x) => String(x).replace('.', ',');
 const dateCourte = (d) => `${d.slice(8, 10)}/${d.slice(5, 7)}`;
 
 /** Section « Sondages — moyenne » du corps de la PR et ligne du résumé final. */
-export function rapportSondages(releve, date, options) {
+export function rapportSondages(releve, date, options = {}) {
   const { sondages, jours, elargi } = fenetre(releve, date, options);
   if (!sondages.length) {
     return { section: '## Sondages — moyenne\n\nAucun sondage trouvé.\n', resume: 'Sondages : aucun sondage trouvé' };
@@ -92,9 +128,20 @@ export function rapportSondages(releve, date, options) {
   out.push(`Moyenne simple de ${n} sondage${s} de premier tour publié${s} du ${dateCourte(premier)} au ${dateCourte(dernier)}`
     + ` (${elargi ? `aucun sur 30 jours : fenêtre élargie à ${jours} jours` : `${jours} derniers jours`}),`
     + ' une hypothèse par sondage, arrondie au demi-point.', '');
-  out.push('| candidat | moyenne | sondages |', '|---|---|---|');
+  out.push('| candidat | moyenne | moyenne exacte | sondages | seuil de 2 % |', '|---|---|---|---|---|');
   for (const l of lignes) {
-    out.push(`| ${l.candidat} | ${nombreFr(l.moyenne)} % | ${l.nombre}${l.partiel ? ` (testé dans ${l.nombre} sondage${l.nombre > 1 ? 's' : ''} seulement)` : ''} |`);
+    out.push(`| ${l.candidat} | ${nombreFr(l.moyenne)} % | ${nombreFr(Math.round(l.exacte * 100) / 100)} %`
+      + ` | ${l.nombre}${l.partiel ? ` (testé dans ${l.nombre} sondage${l.nombre > 1 ? 's' : ''} seulement)` : ''}`
+      + ` | ${l.retenu ? 'atteint' : 'non atteint'} |`);
+  }
+  if (options.fiches) {
+    const { entrees, sorties, sansFiche } = controleInclusion(lignes, options.fiches);
+    const desc = (x) => (x.ligne ? `${nombreFr(Math.round(x.ligne.exacte * 100) / 100)} % sur ${x.ligne.nombre} sondage${x.ligne.nombre > 1 ? 's' : ''}` : 'non testé');
+    out.push('', `Règle d'inclusion (moyenne exacte d'au moins ${SEUIL_INCLUSION} %, sur au moins ${MIN_SONDAGES_INCLUSION} sondages où le candidat est testé) :`, '');
+    if (!entrees.length && !sorties.length && !sansFiche.length) out.push('- aucune entrée ni sortie.');
+    for (const x of sorties) out.push(`- **sortie** : ${x.nom} (\`${x.id}\`), ${desc(x)} → \`inclus: non\`, fiche conservée.`);
+    for (const x of entrees) out.push(`- **entrée** : ${x.nom} (\`${x.id}\`), ${desc(x)} → \`inclus: oui\` s'il est candidat déclaré.`);
+    for (const l of sansFiche) out.push(`- **au-dessus du seuil, sans fiche** : ${l.candidat}, ${desc({ ligne: l })} → retenu s'il est candidat déclaré (fiche en attente).`);
   }
   out.push('', 'Sondages utilisés :', '');
   for (const x of tri) {
@@ -102,7 +149,8 @@ export function rapportSondages(releve, date, options) {
       + ` ${x.echantillon} personnes, hypothèse retenue : ${x.hypothese} ([source](${x.lien}))`);
   }
   out.push('', 'Un sondage est une photographie à un instant donné, pas une prédiction. La liste se limite aux sondages'
-    + ' accessibles en ligne. Ces chiffres ne modifient aucune fiche ni aucun résultat de l\'outil.', '');
+    + ' accessibles en ligne. La moyenne décide de l\'inclusion des candidats (README, « Candidats inclus »),'
+    + ' jamais de leurs positions ni des résultats du parcours.', '');
   const resume = `Sondages (moyenne de ${n} sondage${s}, du ${dateCourte(premier)} au ${dateCourte(dernier)}) : `
     + lignes.map((l) => `${l.candidat} ${nombreFr(l.moyenne)} %`).join(', ');
   return { section: out.join('\n'), resume };

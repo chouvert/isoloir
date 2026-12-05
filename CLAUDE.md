@@ -11,7 +11,7 @@ Ne pas les recopier ici : elles font foi dans les fichiers suivants.
 - `referentiel/dilemmes.md` : 13 dilemmes et **règles de rattachement** (orientation principale,
   départage, position de la campagne, `aucune` / `pas de position`).
 - `referentiel/questions.md` (29 questions-clés), `themes.md`, `preoccupations.md`,
-  `methode-proximite.md`, `faisabilite.md`, `candidats-inclus.md` (12 candidats retenus au 2026-10-28).
+  `methode-proximite.md`, `faisabilite.md`, `candidats-inclus.md` (règle : moyenne des sondages ≥ 2 %, depuis le 2026-12-05).
 - `candidats/_modele.md` : gabarit. Fiches de référence conformes : `tondelier-marine.md`,
   `ruffin-francois.md`, `roussel-fabien.md`.
 
@@ -24,7 +24,7 @@ Ne pas les recopier ici : elles font foi dans les fichiers suivants.
 npm install
 npm run valider          # contrôle des données (0 erreur exigé)
 npm run comparatifs      # régénérer comparatifs/ et donnees/base.json après toute modification de fiche
-node --test tests/*.test.mjs   # ou npm test (186 tests)
+node --test tests/*.test.mjs   # ou npm test (188 tests)
 npm run veille -- --sortie <dossier>   # collecte de veille (le workflow quotidien la lance sur la branche veille)
 npm run sondages         # moyenne des sondages (veille/sondages.json) pour le rapport hebdomadaire
 cd site && npm install && npm run build   # site Astro (lit donnees/base.json et identite/)
@@ -108,7 +108,8 @@ Sinon, reprendre depuis la branche `maj-AAAA-Sxx` si elle existe (les candidats 
 2. **Candidats.** Relever les sondages de premier tour de la semaine (institut, dates de terrain, score), les déclarations,
    retraits et primaires ; appliquer la règle d'inclusion du README.
    - Sortie : fiche conservée, `inclus: non`, candidat déplacé dans « Non inclus » de `candidats-inclus.md` avec la raison ;
-     statut `retiré` s'il renonce. Un candidat dont le parti a un parlementaire ne sort pas sous 2 %.
+     statut `retiré` s'il renonce. Seul critère : la moyenne des sondages (≥ 2 %, au moins deux sondages, sans arrondi ;
+     README), signalée par `npm run sondages` ; les parlementaires du parti ne comptent plus.
    - Entrée : ajout à `candidats-inclus.md` ; fiche dans une PR séparée la même session si le quota le permet (au plus une
      par semaine), sinon signalée dans la PR et rédigée la semaine suivante. **Pas de fiche** tant que le candidat n'a
      publié ni programme (même partiel) ni site de campagne : « fiche en attente » (README) ; vérifier chaque semaine si
@@ -121,7 +122,8 @@ Sinon, reprendre depuis la branche `maj-AAAA-Sxx` si elle existe (les candidats 
      (celle que l'institut met en avant, sinon la plus proche des candidats retenus) et les scores lus, jamais inventés
      (score illisible : laissé de côté). Puis `npm run sondages` : moyenne simple par candidat sur 30 jours (60 si aucun,
      signalé), arrondie au demi-point, nombre de sondages, « testé dans N sondage(s) seulement » sous la moitié. Recopier
-     sa section dans la PR et sa ligne « Résumé » dans le résumé final. Ces chiffres ne modifient aucune fiche ni l'inclusion.
+     sa section dans la PR et sa ligne « Résumé » dans le résumé final. Ces chiffres décident de l'inclusion (entrées et
+     sorties listées sous le tableau, à appliquer dans les fiches et `candidats-inclus.md`), jamais des positions.
 3. **Fiches.** Pour chaque candidat ayant des entrées dans le journal : classer chaque information (nouvelle mesure,
    revirement, annonce dédiée candidate aux phares, sans objet) ; ouvrir au plus **8 liens** retenus, les plus récents et
    les plus importants d'abord (programme, annonce dédiée, revirement), le reste reporté ; appliquer la grille R1 à R5 ;

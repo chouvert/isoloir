@@ -54,11 +54,17 @@ isoloir/
 
 La base retient, selon une règle identique pour tous :
 
-1. **Jusqu'à la publication de la liste officielle** par le Conseil constitutionnel :
-   - les candidats déclarés ou investis par un parti disposant d'au moins un député ou un sénateur ;
-   - les candidats déclarés qui atteignent au moins 2 % des intentions de vote au premier tour
-     dans au moins deux instituts de sondage différents, sur les sondages du dernier mois ; pour chaque
-     institut, il suffit d'atteindre 2 % dans au moins une des hypothèses publiées.
+1. **Jusqu'à la publication de la liste officielle** par le Conseil constitutionnel : les candidats déclarés dont la
+   **moyenne des sondages** de premier tour atteint au moins **2 %** (décision de Julien du 2026-12-05, qui remplace
+   l'ancien double critère « parlementaire du parti ou 2 % chez deux instituts »). Cette moyenne :
+   - est celle de `npm run sondages` : sondages publiés dans les 30 derniers jours (60 s'il n'y en a aucun) par un
+     institut reconnu, relevés dans `veille/sondages.json`, une seule hypothèse par sondage ;
+   - se calcule, pour chaque candidat, sur les seuls sondages où il est testé, et il en faut **au moins deux** ;
+   - est comparée à 2 % **sans arrondi** (1,75 % ne suffit pas, même si le rapport l'affiche « 2 % ») ;
+   - vaut pour tous : avoir des parlementaires ne dispense pas du seuil ; un candidat jamais testé n'est pas retenu.
+
+   La règle s'applique à chaque mise à jour hebdomadaire. Un candidat qui repasse sous le seuil sort (`inclus: non`,
+   fiche conservée) ; il revient s'il le dépasse de nouveau. `npm run sondages` signale les entrées et sorties à faire.
 2. **Après la publication de la liste officielle** : tous les candidats officiels, et eux seuls.
 
 Un candidat qui retire sa candidature passe au statut `retiré` ; sa fiche est conservée.
@@ -67,7 +73,6 @@ même partiel, ou un site de campagne** présentant des propositions : des décl
 suffisent pas à le situer. En attendant, il figure dans `referentiel/candidats-inclus.md` avec la mention
 « fiche en attente » et la veille le suit ; sa fiche est rédigée dès que cette condition est remplie.
 L'application de la règle, candidat par candidat, est tenue dans `referentiel/candidats-inclus.md`.
-La règle est réexaminée à chaque mise à jour importante des sondages.
 
 ## Contrôle de la base
 

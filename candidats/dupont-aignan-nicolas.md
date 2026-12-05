@@ -4,7 +4,7 @@ nom: Nicolas Dupont-Aignan
 parti: Debout la France
 famille_politique: droite à extrême droite
 statut: déclaré
-inclus: oui
+inclus: non
 date_declaration: 2025-03-08
 programme_url: https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/
 programme_version: projet économique 2027 (livret « Nos 30 mesures » et « Cahier rouge » de financement, 2026-11-12) + pages « Projet » de Debout la France (livrets datés de 2025 et 2026 par leur nom de fichier, mise à jour pour 2027 en cours ; quatre pages de plus lues le 2026-11-28) + discours et déclarations de campagne (2025-03-08 à 2026-11-12)

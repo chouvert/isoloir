@@ -4,6 +4,7 @@ nom: Fabien Roussel
 parti: Parti communiste français
 famille_politique: gauche
 statut: déclaré
+inclus: non
 date_declaration: 2026-09-06
 programme_url:
 programme_version: pas de programme publié trouvé au 2026-10-26 ; déclarations et annonces de campagne (2026-09-06 à 2026-11-12)
