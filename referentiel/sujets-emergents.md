@@ -29,7 +29,7 @@ est noté « refusé le AAAA-MM-JJ » dans la colonne décision et n'est plus pr
 | Moratoire sur des règles européennes | europe | 2026-S45 | Mélenchon | D-europe-regles, Q-europe-traites | |
 | Avenir institutionnel de la Nouvelle-Calédonie | instit | 2026-S45 | Mélenchon | non couvert | |
 | Pétitions citoyennes débattues au Parlement | instit | 2026-S45 | Mélenchon | Q-instit-referend | |
-| Prévention et dépistage des cancers, santé environnementale | sante | 2026-S45 | Batho (parti : Génération écologie) | non couvert | |
+| Prévention et dépistage des cancers, santé environnementale | sante | 2026-S45, 2026-S49 | Batho (parti : Génération écologie) ; S49 : Attal (fonds de prévention financé par les taxes sur le tabac et l'alcool, dépistage du cancer du poumon, essais cliniques en 90 jours) | non couvert | |
 | Effectifs de la fonction publique (recrutements ou suppressions de postes) | eco | 2026-S46, 2026-S47, 2026-S48 | Roussel (+500 000), Tondelier (+250 000 à 350 000), Zemmour (−800 000), Attal (−100 000), Mélenchon (22 Md€ pour les services publics) ; déjà dans les fiches Philippe, Retailleau ; S47 : Philippe (−250 000 sur le quinquennat, confirmé), Villepin (« rénovation de la fonction publique », fiche à rédiger) ; S48 : Lisnard (réduction nette d'environ 400 000 postes) | non couvert (en partie D-eco-dette, Q-eco-deficit) | déclencheur « sujet nouveau » atteint : PR « Référentiel : effectifs de la fonction publique » (2026-11-14) |
 | Orientation scolaire et voie professionnelle (collège unique, bac pro) | educ | 2026-S46 | Philippe (orientation dès la 5e), Zemmour (fin du collège unique), Mélenchon (bac pro en 4 ans) | non couvert | déclencheur atteint, reporté (un changement de référentiel par semaine) ; PR « Référentiel » proposée en 2026-S47 |
 | Plan d'investissement de transition chiffré et taxes sur les secteurs émetteurs | env | 2026-S46 | Glucksmann | D-env-rythme, Q-env-climat | |
@@ -71,7 +71,7 @@ est noté « refusé le AAAA-MM-JJ » dans la colonne décision et n'est plus pr
 | Relocalisation industrielle par filière (textile) | eco | 2026-S47 | Mélenchon (plan de LFI) | non couvert | |
 | Intelligence artificielle et droits d'auteur | eco | 2026-S47 | Tondelier (livret culture) | non couvert | |
 | Secret de l'instruction et médias | secu | 2026-S48 | Le Pen (sanctionner le recel de violation du secret par les médias) | non couvert | |
-| Vaccinations obligatoires (papillomavirus) | sante | 2026-S48 | Philippe | non couvert | |
+| Vaccinations obligatoires (papillomavirus) | sante | 2026-S48, 2026-S49 | Philippe ; S49 : Attal (vaccination obligatoire de 11 à 14 ans, filles et garçons) | non couvert | deux candidats, mais un seul par semaine : déclencheur non atteint |
 | Équilibre de l'Assurance maladie, dépassements d'honoraires | sante | 2026-S48 | Philippe | non couvert | |
 | État-providence climatique (congé climatique, catastrophes naturelles) | env | 2026-S48 | Tondelier (journal de campagne ; livret non lu) | D-env-rythme (en partie) | |
 | Prix de l'électricité et des carburants plafonnés ou stables | env | 2026-S48 | Attal (prix de l'électricité stables cinq ans), Mélenchon (carburant plafonné à 1,70 €) | D-eco-pouvoir-achat (en partie) | |
@@ -82,3 +82,6 @@ est noté « refusé le AAAA-MM-JJ » dans la colonne décision et n'est plus pr
 | Taille du gouvernement | instit | 2026-S48 | Lisnard | non couvert | |
 | Naturalisation et nationalité non automatique | immig | 2026-S48 | Philippe | Q-immig-nation | |
 | Investissement des communes | eco | 2026-S48 | Roussel (article non lu) | non couvert | |
+| Reconnaissance de l'État de Palestine | europe | 2026-S49 | Le Pen (revenir sur la reconnaissance tant que le Hamas gouverne) | non couvert | |
+| Accession à la propriété et fiscalité immobilière (plus-values, statut du bailleur) | social | 2026-S49 | Attal (Fédération française du bâtiment) | Q-social-logement (en partie) | |
+| Sortie de l'OTAN et aide à l'Ukraine dans l'accord LFI – Écologistes | europe | 2026-S49 | Mélenchon (accord de coalition, à ratifier) ; Tondelier (signataire, retrait prévu) | D-europe-defense, Q-europe-ukraine | |
