@@ -9,7 +9,7 @@ programme_url:
 programme_version: pas de programme publié au 2026-11-28 ; déclarations de campagne (2026-07-07 à 2026-11-27, meeting d'Orléans et présentation de la réforme des retraites compris) + proposition de loi constitutionnelle « Citoyenneté-Identité-Immigration » (2024-01-25)
 programme_lu:
 programme_lu_le:
-derniere_maj: 2026-11-28
+derniere_maj: 2026-12-05
 ---
 
 # Marine Le Pen
@@ -205,6 +205,7 @@ lancement de La Flèche (2026-07-08) et TF1 (2026-07-07), sans thème unique. --
 | europe-02 | Inscrire la primauté de la Constitution sur les engagements internationaux ; conditionner la participation à l'UE au respect de la Constitution ; interdire aux actes de l'UE de limiter le contrôle des frontières (dans le référendum constitutionnel) | | | dès l'élection | [PPL constitutionnelle n° 2120, 2024-01-25](https://www.assemblee-nationale.fr/dyn/16/textes/l16b2120_proposition-loi.pdf) ; [Sud Radio (AFP), 2026-09-05](https://www.sudradio.fr/societe/en-revisant-la-constitution-par-referendum-le-rn-au-pouvoir-ouvrirait-une-crise-majeure) |
 | europe-03 | Quitter le commandement intégré de l'OTAN, mais pas tant que la guerre en Ukraine se poursuit | | | après la fin de la guerre | [Kyiv Post, 2026-09-24](https://kyivpost.com/post/85353) |
 | europe-04 | Ukraine : maintenir l'aide financière six mois après l'élection puis l'arrêter ; poursuivre la formation des soldats et l'aide militaire | aide financière estimée par la candidate à 6 Md€/an | | arrêt de l'aide financière 6 mois après l'élection | [Euronews, 2026-10-16](https://fr.euronews.com/2026/10/16/marine-le-pen-prete-a-debattre-avec-zelensky-apres-avoir-promis-de-couper-laide-francaise-) ; [Paris Match Belgique (Belga), 2026-10-15](https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/) ; [Kyiv Post, 2026-09-24](https://kyivpost.com/post/85353) |
+| europe-05 | Revenir sur la reconnaissance de l'État de Palestine par la France : « Oui, je dénoncerai la reconnaissance tout en expliquant que je serai la première à défendre l'existence de deux Etats », reconnaissance possible « lorsque cet Etat ne sera plus un Etat terroriste à la main du Hamas » (échange avec l'Association de la presse diplomatique) | | | | [LCP, 2026-12-03](https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d) |
 
 ### educ — Éducation & recherche
 | id      | proposition | chiffrage annoncé | chiffrage indépendant | calendrier | source |

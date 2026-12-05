@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "derniere_maj": "2026-11-28",
+  "derniere_maj": "2026-12-05",
   "referentiel_maj": "2026-11-21",
   "themes": [
     {
@@ -904,7 +904,7 @@
       "date_declaration": "2026-05-22",
       "programme_url": "https://attalpresident.fr/programme",
       "programme_version": "« mes chantiers capitaux » sur attalpresident.fr (173 mesures affichées le 2026-11-28, dont environ 125 pages « mesures » publiées ou modifiées du 2026-11-24 au 2026-11-26) + lettre aux Français (2026-10-15) + déclarations de campagne",
-      "derniere_maj": "2026-11-28",
+      "derniere_maj": "2026-12-05",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -1527,8 +1527,30 @@
       "phares": [
         {
           "rang": 1,
+          "proposition": "sante-02",
+          "motif": "Annonce dédiée la plus récente au contenu vérifiable : propositions sur le cancer présentées devant les centres de lutte contre le cancer (Unicancer), 2026-11-24",
+          "sources": [
+            {
+              "titre": "attalpresident.fr, Unicancer, 2026-11-24",
+              "url": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne"
+            }
+          ]
+        },
+        {
+          "rang": 2,
+          "proposition": "social-10",
+          "motif": "Annonce dédiée : audition devant la Fédération française du bâtiment sur le logement et la construction, 2026-11-19 (page du 2026-11-23)",
+          "sources": [
+            {
+              "titre": "attalpresident.fr, Fédération française du bâtiment, 2026-11-23",
+              "url": "https://attalpresident.fr/actualites/gabriel-attal-federation-francaise-du-batiment-nation-de-proprietaires"
+            }
+          ]
+        },
+        {
+          "rang": 3,
           "proposition": "eco-01",
-          "motif": "Annonce dédiée la plus récente : « lettre aux Français » consacrée aux finances publiques, publiée le 2026-10-15",
+          "motif": "Annonce dédiée : « lettre aux Français » consacrée aux finances publiques, publiée le 2026-10-15",
           "sources": [
             {
               "titre": "attalpresident.fr, lettre aux Français, 2026-10-15",
@@ -1537,32 +1559,6 @@
             {
               "titre": "La Gazette France (AFP), 2026-10-15",
               "url": "https://www.lagazettefrance.fr/article/presidentielle-attal-pour-une-coalition-des-democrates"
-            }
-          ]
-        },
-        {
-          "rang": 2,
-          "proposition": "social-02",
-          "motif": "Annonce dédiée : intervention aux Assises de l'AFER sur l'épargne, la transmission et la capitalisation, 2026-09-29",
-          "sources": [
-            {
-              "titre": "attalpresident.fr, Assises de l'AFER, 2026-09-29",
-              "url": "https://attalpresident.fr/actualites/aux-assises-de-l-afer-gabriel-attal-defend-une-epargne-qui-finance-l-economie-francaise"
-            },
-            {
-              "titre": "France Épargne, Assises de l'AFER",
-              "url": "https://www.france-epargne.fr/news/assurance-vie-aux-assises-de-lafer-sept-camps-presidentiels-promettent-le-statu-quo-fiscal"
-            }
-          ]
-        },
-        {
-          "rang": 3,
-          "proposition": "social-10",
-          "motif": "Annonce dédiée : Grand Oral à Batimat sur le logement et le bâtiment, 2026-09-28",
-          "sources": [
-            {
-              "titre": "attalpresident.fr, Batimat, 2026-09-28",
-              "url": "https://attalpresident.fr/actualites/gabriel-attal-veut-liberer-l-acces-au-logement-et-relancer-le-secteur-du-batiment"
             }
           ]
         }
@@ -1927,14 +1923,18 @@
         {
           "id": "social-10",
           "theme": "social",
-          "proposition": "« une loi de programmation pour le logement sur cinq ans » ; « relancer le marché du logement en levant les freins à la construction et à l'investissement » ; simplifier l'accès au label RGE, avec un contrôle renforcé contre la fraude",
+          "proposition": "« une loi de programmation pour le logement sur cinq ans » ; « relancer le marché du logement en levant les freins à la construction et à l'investissement » ; simplifier l'accès au label RGE, avec un contrôle renforcé contre la fraude ; devant la Fédération française du bâtiment : « une loi de programmation fiscale et normative sur cinq ans » adoptée dès 2027, « une exonération de la taxation des plus-values immobilières pendant deux ans », un silence de l'administration valant acceptation au bout de deux mois, « une limitation à 18 mois de la durée cumulée des recours contre les projets », un statut fiscal du bailleur privé",
           "chiffrage_annonce": "",
           "chiffrage_independant": "",
-          "calendrier": "cinq ans",
+          "calendrier": "cinq ans, dès 2027",
           "sources": [
             {
               "titre": "attalpresident.fr, Batimat, 2026-09-28",
               "url": "https://attalpresident.fr/actualites/gabriel-attal-veut-liberer-l-acces-au-logement-et-relancer-le-secteur-du-batiment"
+            },
+            {
+              "titre": "attalpresident.fr, Fédération française du bâtiment, 2026-11-23",
+              "url": "https://attalpresident.fr/actualites/gabriel-attal-federation-francaise-du-batiment-nation-de-proprietaires"
             }
           ]
         },
@@ -2645,6 +2645,20 @@
             {
               "titre": "Lyon Mag, 2026-10-10",
               "url": "https://www.lyonmag.com/article/154267/presidentielle-2027-a-lyon-gabriel-attal-devoile-son-pacte-pour-la-jeunesse-et-cible-jean-luc-melenchon"
+            }
+          ]
+        },
+        {
+          "id": "sante-02",
+          "theme": "sante",
+          "proposition": "Rendre obligatoire la vaccination contre les papillomavirus de 11 à 14 ans, pour les filles et les garçons ; consacrer 10 % des recettes des taxes sur le tabac et l'alcool à un fonds de prévention garanti cinq ans, sans taxe nouvelle ; faire contacter par les équipes de soins de proximité les personnes qui n'ont pas fait leurs dépistages ; dépistages adaptés au niveau de risque ; scanner à faible dose pour le cancer du poumon ouvert à tous d'ici 2030 ; délai d'inclusion dans un essai clinique ramené de 180 à 90 jours (guichet unique) ; compagnon médical par IA ; accès des chercheurs aux données de santé en 30 jours (hébergement en France, usage commercial ou par les assureurs interdit)",
+          "chiffrage_annonce": "10 % des taxes tabac et alcool",
+          "chiffrage_independant": "",
+          "calendrier": "2030 (dépistage du poumon)",
+          "sources": [
+            {
+              "titre": "attalpresident.fr, Unicancer, 2026-11-24",
+              "url": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne"
             }
           ]
         },
@@ -3548,7 +3562,7 @@
       "date_declaration": "2025-03-08",
       "programme_url": "https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/",
       "programme_version": "projet économique 2027 (livret « Nos 30 mesures » et « Cahier rouge » de financement, 2026-11-12) + pages « Projet » de Debout la France (livrets datés de 2025 et 2026 par leur nom de fichier, mise à jour pour 2027 en cours ; quatre pages de plus lues le 2026-11-28) + discours et déclarations de campagne (2025-03-08 à 2026-11-12)",
-      "derniere_maj": "2026-11-28",
+      "derniere_maj": "2026-12-05",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -6156,7 +6170,7 @@
       "date_declaration": "2026-07-07",
       "programme_url": "",
       "programme_version": "pas de programme publié au 2026-11-28 ; déclarations de campagne (2026-07-07 à 2026-11-27, meeting d'Orléans et présentation de la réforme des retraites compris) + proposition de loi constitutionnelle « Citoyenneté-Identité-Immigration » (2024-01-25)",
-      "derniere_maj": "2026-11-28",
+      "derniere_maj": "2026-12-05",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -7380,6 +7394,20 @@
             {
               "titre": "Kyiv Post, 2026-09-24",
               "url": "https://kyivpost.com/post/85353"
+            }
+          ]
+        },
+        {
+          "id": "europe-05",
+          "theme": "europe",
+          "proposition": "Revenir sur la reconnaissance de l'État de Palestine par la France : « Oui, je dénoncerai la reconnaissance tout en expliquant que je serai la première à défendre l'existence de deux Etats », reconnaissance possible « lorsque cet Etat ne sera plus un Etat terroriste à la main du Hamas » (échange avec l'Association de la presse diplomatique)",
+          "chiffrage_annonce": "",
+          "chiffrage_independant": "",
+          "calendrier": "",
+          "sources": [
+            {
+              "titre": "LCP, 2026-12-03",
+              "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d"
             }
           ]
         },
@@ -9284,7 +9312,7 @@
       "date_declaration": "2026-05-03",
       "programme_url": "https://melenchon2027.fr/programme/livre/",
       "programme_version": "L'Avenir en commun, le programme de la Nouvelle France (5e édition, livre paru le 2026-11-06, 1 069 mesures), version web du livre lue en entier (introduction et 23 chapitres, 24 pages) + orientations budgétaires 2027 (2026-10-15)",
-      "derniere_maj": "2026-11-28",
+      "derniere_maj": "2026-12-05",
       "positions": {
         "Q-eco-impots": {
           "position": "hausse",
@@ -11748,6 +11776,16 @@
       ],
       "evolutions": [
         {
+          "date": "2026-11-30",
+          "description": "accord de coalition entre La France insoumise et Les Écologistes (à ratifier par les adhérents écologistes du 10 au 13 décembre) : soutien des Écologistes à sa candidature, 95 circonscriptions pour eux aux législatives ; l'accord prévoit de soutenir l'Ukraine tant que la guerre dure par une aide financière et des équipements militaires et civils, une « sortie graduelle » de l'OTAN après un vote de l'Assemblée nationale, des décisions « temporairement dérogatoires aux règles européennes » et le 100 % renouvelables « en 2060 », conformes ou proches du programme ; rattachements inchangés, à réexaminer après la ratification (D-europe-defense) [LCP, 2026-12-01](https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les)",
+          "sources": [
+            {
+              "titre": "LCP, 2026-12-01",
+              "url": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les"
+            }
+          ]
+        },
+        {
           "date": "2026-11-06",
           "description": "édition 2026 du programme (lue en entier le 2026-11-25), changements de fond par rapport à l'édition 2025 (connue par le relevé de votons-2027.fr) : SMIC à 1 700 € net au lieu de 1 600 € ; impôt plancher de 2 % étendu des milliardaires aux « centimillionaires » ; plan d'investissements écologiques sans le montant de 200 Md€ ; suppression de toutes les franchises médicales (et non plus de la seule hausse de 2024) ; légalisation du cannabis par un monopole d'État au lieu de la seule dépénalisation de sa consommation ; Palestine : défense de la « souveraineté effective » de l'État de Palestine au lieu de sa reconnaissance ; dons aux partis : « abaisser le plafond », sans le montant de 200 € ; veto sur les élargissements sans la condition d'harmonisation préalable ; la suspension du règlement de Dublin et la renégociation des accords du Touquet n'y figurent plus, remplacées par le refus d'appliquer le pacte européen sur la migration et l'asile ; la condition d'un vote des populations sur toute modification des frontières de l'Ukraine entre dans le programme [AEC 2026, partie 2 ch. 2](https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/) ; [AEC 2026, partie 4 ch. 2](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2/) ; [AEC 2026, partie 3 ch. 1](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/) ; [AEC 2026, partie 4 ch. 4](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4/) ; [AEC 2026, partie 6 ch. 2](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/) ; [AEC 2026, partie 5 ch. 1](https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/) ; [AEC 2026, partie 6 ch. 1](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1/) ; [AEC 2026, partie 6 ch. 3](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3/) ; [AEC 2025](https://melenchon2027.fr/programme2025/livre/) ([relevé](https://votons-2027.fr/candidats/melenchon/programme))",
           "sources": [
@@ -11846,7 +11884,7 @@
       "date_declaration": "2024-09-03",
       "programme_url": "https://www.edouardphilippe.fr/programme",
       "programme_version": "v1 (2026-11-26) — programme en ligne sur edouardphilippe.fr/programme, 18 thématiques, « Mise à jour le 26 novembre 2026 » (index et page Santé ; pages Défense, Immigration, Justice et Sécurité mises à jour le 18 novembre 2026), consulté le 2026-11-28 ; complété par les priorités (non datées) et les déclarations de campagne ; « Le livret du programme, volume 1 » (142 mesures, présenté en conférence de presse le 2026-11-18 ; « D'autres volumes viendront compléter ce programme ») non lu, PDF sans texte lisible par l'outil",
-      "derniere_maj": "2026-11-28",
+      "derniere_maj": "2026-12-05",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -17312,7 +17350,7 @@
       "date_declaration": "2025-10-22",
       "programme_url": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
       "programme_version": "« Pour une prospérité écologique », programme des Écologistes (juillet 2026, 557 mesures) + déclarations et annonces de campagne (2025-10-22 à 2026-11-24), dont le livret culture (novembre 2026) et la présentation du livret « Pour un État-providence climatique » (2026-11-24, livret non lu)",
-      "derniere_maj": "2026-11-28",
+      "derniere_maj": "2026-12-05",
       "positions": {
         "Q-eco-impots": {
           "position": "hausse ciblée sur les plus fortunés, le capital et les plus émetteurs",
@@ -18768,6 +18806,20 @@
             {
               "titre": "Bourse Direct (AFP), 2026-11-18",
               "url": "https://www.boursedirect.fr/fr/actualites/categorie/politique/presidentielle-tondelier-se-dit-prete-a-travailler-a-une-coalition-autour-de-la-candidature-melenchon-afp-1cecdd13b1e68c5d0aa32493219526d668596f70"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "description": "annonce un accord de « coalition gouvernementale, programmatique et législative » avec La France insoumise autour de la candidature de Jean-Luc Mélenchon (95 circonscriptions pour Les Écologistes aux législatives) ; l'accord « doit encore être validé par les adhérents écologistes à la mi-décembre » (vote du 10 au 13 décembre) ; selon l'AFP, après ce vote elle « ne sera officiellement plus candidate ». Candidature maintenue d'ici là ; rattachements inchangés (l'accord est un texte de coalition, pas son programme) [LCP, 2026-12-01](https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les) ; [La Gazette France (AFP), 2026-12-01](https://www.lagazettefrance.fr/article/presidentielle-accord-entre-lfi-et-les-ecologistes-prets-a-soutenir-melenchon)",
+          "sources": [
+            {
+              "titre": "LCP, 2026-12-01",
+              "url": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les"
+            },
+            {
+              "titre": "La Gazette France (AFP), 2026-12-01",
+              "url": "https://www.lagazettefrance.fr/article/presidentielle-accord-entre-lfi-et-les-ecologistes-prets-a-soutenir-melenchon"
             }
           ]
         }
