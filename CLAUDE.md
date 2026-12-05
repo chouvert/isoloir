@@ -10,7 +10,7 @@ Ne pas les recopier ici : elles font foi dans les fichiers suivants.
 - `README.md` : conventions, règle d'inclusion des candidats, sources, propositions phares.
 - `referentiel/dilemmes.md` : 13 dilemmes et **règles de rattachement** (orientation principale,
   départage, position de la campagne, `aucune` / `pas de position`).
-- `referentiel/questions.md` (28 questions-clés), `themes.md`, `preoccupations.md`,
+- `referentiel/questions.md` (29 questions-clés), `themes.md`, `preoccupations.md`,
   `methode-proximite.md`, `faisabilite.md`, `candidats-inclus.md` (12 candidats retenus au 2026-10-28).
 - `candidats/_modele.md` : gabarit. Fiches de référence conformes : `tondelier-marine.md`,
   `ruffin-francois.md`, `roussel-fabien.md`.
@@ -54,10 +54,13 @@ cd site && npm run dev                    # aperçu local sur http://localhost:4
   par le proxy : ne pas contourner ; demander le fichier à Julien (il peut le déposer dans le Project claude.ai).
 - WebFetch tronque les longs PDF (≈ 94 000 caractères) : le signaler (« chapitre N non lu »).
 - **Documents déposés** (toute session) : dossier Google Drive « Isoloir — sources » (connecteur Google Drive, dossier
-  `17TmZ8a3Ot7wowVFimu11rQnJ8UXIn4WS`). Un fichier **à la racine reste à lire**, quelle que soit sa date ; un fichier lu
-  et intégré est **déplacé dans le sous-dossier « Traités »** (le créer s'il n'existe pas ; ne jamais supprimer ni
-  renommer un fichier) et le déplacement est noté dans le corps de la PR. Un document lu en partie (lecture étalée)
-  reste à la racine. Une session dédiée à un candidat cherche aussi dans « Traités » les documents qui le concernent.
+  `17TmZ8a3Ot7wowVFimu11rQnJ8UXIn4WS`), **en lecture seule** : ne jamais déplacer, renommer ni supprimer un fichier
+  (le connecteur ne le peut pas sur les fichiers de Julien). L'état de lecture est tenu dans le registre
+  `veille/drive-lus.md` : un fichier du dossier (sous-dossiers compris) **reste à lire tant que son identifiant Drive
+  n'y figure pas**, ou y figure `en cours`, quelle que soit sa date. Lister le dossier, comparer les identifiants au
+  registre, lire les fichiers manquants ; chaque fichier lu reçoit une ligne (id, nom, candidat(s), source d'origine,
+  état `lu`, `en cours` ou `illisible`, date, PR) dans le commit qui en intègre le contenu. Lecture étalée : `en cours`,
+  la note dit ce qui reste. Une session dédiée à un candidat relit aussi les lignes du registre qui le concernent.
   Citer **la source d'origine** (URL, média, date indiqués dans le document), jamais le fichier déposé ; ne jamais
   recopier ces documents dans le dépôt (dossier privé, droits d'auteur).
 - Jamais citer une page non lue ; guillemets mot pour mot ; ÉlyséeScope exclu ; agrégateurs
@@ -98,9 +101,10 @@ Sinon, reprendre depuis la branche `maj-AAAA-Sxx` si elle existe (les candidats 
    journal : les compenser par une ou deux recherches web chacune. **Candidats sans `programme_url`** : une recherche web
    « programme » + nom + mois chacun (aucune source ne surveille l'apparition de leur programme pour Le Pen, Retailleau
    et Zemmour) ; un programme paru → `programme_url` dans la fiche et source `programme` dans `veille/sources.yml`.
-   **Documents déposés** : lire les fichiers à la racine du dossier Google Drive « Isoloir — sources » (règle « Documents
-   déposés » de la section Recherche web) et les traiter comme des informations du journal (étape 3) ; mettre à jour
-   `veille/a-recuperer.md` (voir étape 6).
+   **Documents déposés** : lire les fichiers du dossier Google Drive « Isoloir — sources » absents de `veille/drive-lus.md`
+   (règle « Documents déposés » de la section Recherche web) et les traiter comme des informations du journal (étape 3) ;
+   mettre à jour le registre et `veille/a-recuperer.md` (voir étape 6). Beaucoup de fichiers nouveaux : lecture étalée,
+   ceux des candidats retenus et liés aux dilemmes d'abord.
 2. **Candidats.** Relever les sondages de premier tour de la semaine (institut, dates de terrain, score), les déclarations,
    retraits et primaires ; appliquer la règle d'inclusion du README.
    - Sortie : fiche conservée, `inclus: non`, candidat déplacé dans « Non inclus » de `candidats-inclus.md` avec la raison ;
@@ -178,7 +182,7 @@ Sujets nouveaux de la semaine :
 À ouvrir puis enregistrer en PDF dans le dossier Drive « Isoloir — sources » (le nom du fichier n'a pas d'importance) :
 | document | lien | pourquoi | ce qu'on en attend |
 Facultatifs (pages non lues, moins importantes) : titre et lien direct.
-Documents déposés lus cette semaine et rangés dans « Traités » : titre, source d'origine, fiche(s) concernée(s) ; restés à la racine (lecture en cours) : titre, ce qui reste.
+Documents déposés lus cette semaine (ajoutés à `veille/drive-lus.md`) : titre, source d'origine, fiche(s) concernée(s), état ; restant à lire : titre, ce qui reste.
 
 ## 4. Sources lues
 | source | pages lues (liens) | ce qui en a été tiré |
