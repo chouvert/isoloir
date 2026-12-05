@@ -2840,7 +2840,7 @@
       "parti": "Génération écologie",
       "famille_politique": "gauche",
       "statut": "déclaré",
-      "inclus": true,
+      "inclus": false,
       "date_declaration": "2025-11-25",
       "programme_url": "",
       "programme_version": "pas de programme publié trouvé au 2026-10-28 ; déclarations de la candidate et textes de Génération écologie (2025-11-25 à 2026-10-26)",
@@ -3589,7 +3589,7 @@
       "parti": "Debout la France",
       "famille_politique": "droite à extrême droite",
       "statut": "déclaré",
-      "inclus": true,
+      "inclus": false,
       "date_declaration": "2025-03-08",
       "programme_url": "https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/",
       "programme_version": "projet économique 2027 (livret « Nos 30 mesures » et « Cahier rouge » de financement, 2026-11-12) + pages « Projet » de Debout la France (livrets datés de 2025 et 2026 par leur nom de fichier, mise à jour pour 2027 en cours ; quatre pages de plus lues le 2026-11-28) + discours et déclarations de campagne (2025-03-08 à 2026-11-12)",
@@ -15559,7 +15559,7 @@
       "parti": "Parti communiste français",
       "famille_politique": "gauche",
       "statut": "déclaré",
-      "inclus": true,
+      "inclus": false,
       "date_declaration": "2026-09-06",
       "programme_url": "",
       "programme_version": "pas de programme publié trouvé au 2026-10-26 ; déclarations et annonces de campagne (2026-09-06 à 2026-11-12)",
@@ -21373,22 +21373,6 @@
             ]
           },
           {
-            "candidat": "dupont-aignan-nicolas",
-            "proposition": "eco-07",
-            "texte": "Réduire les dépenses publiques de 100 milliards d'euros par an au bout de cinq ans",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "présentation du projet économique, 2026-11-12",
-                "url": "https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/"
-              },
-              {
-                "titre": "Cahier rouge, 2026-11-12",
-                "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
-              }
-            ]
-          },
-          {
             "candidat": "le-pen-marine",
             "proposition": "eco-01",
             "texte": "Faire 140 milliards d'euros d'économies par an à la fin du mandat, avec l'essentiel de l'effort les premières années",
@@ -21678,22 +21662,6 @@
         ],
         "C": [
           {
-            "candidat": "dupont-aignan-nicolas",
-            "proposition": "eco-02",
-            "texte": "Baisser le prix des carburants de 40 centimes par litre, notamment en supprimant la TVA perçue sur la taxe sur les carburants",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "Livret, 2026-11-12",
-                "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf"
-              },
-              {
-                "titre": "Cahier rouge, 2026-11-12",
-                "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
-              }
-            ]
-          },
-          {
             "candidat": "le-pen-marine",
             "proposition": "eco-04",
             "texte": "Baisser la TVA à 5,5 % sur l'électricité, le gaz et les carburants",
@@ -21714,26 +21682,6 @@
             ]
           },
           {
-            "candidat": "roussel-fabien",
-            "proposition": "eco-02",
-            "texte": "Ramener la TVA sur les carburants à 5,5 %",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "La Gazette France (AFP), 2026-09-11",
-                "url": "https://www.lagazettefrance.fr/article/prix-de-l-energie-roussel-pcf-appelle-a-se-mobiliser-sur-les-ronds-points"
-              },
-              {
-                "titre": "Connaissance des énergies (AFP), 2026-09-11",
-                "url": "https://www.connaissancedesenergies.org/afp/prix-de-lenergie-roussel-pcf-appelle-a-se-mobiliser-sur-les-ronds-points-260911"
-              },
-              {
-                "titre": "Connaissance des énergies (AFP), 2026-09-19",
-                "url": "https://www.connaissancedesenergies.org/afp/carburants-sur-un-peage-dautoroute-fabien-roussel-pcf-appelle-a-la-mobilisation-260919"
-              }
-            ]
-          },
-          {
             "candidat": "zemmour-eric",
             "proposition": "eco-03",
             "texte": "Baisser d'un tiers la taxe sur les carburants, en finançant cette baisse par des économies",
@@ -21747,18 +21695,6 @@
           }
         ],
         "D": [
-          {
-            "candidat": "batho-delphine",
-            "proposition": "eco-02",
-            "texte": "Verser une aide d'urgence aux ménages les plus vulnérables et aux professions les plus touchées par la hausse du prix des carburants",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "generationecologie.fr, 2026-04-10",
-                "url": "https://www.generationecologie.fr/2026/04/10/prix-de-lessence-a-la-pompe-lurgence-dagir/"
-              }
-            ]
-          },
           {
             "candidat": "melenchon-jean-luc",
             "proposition": "social-05",
@@ -21930,18 +21866,6 @@
             ]
           },
           {
-            "candidat": "dupont-aignan-nicolas",
-            "proposition": "social-02",
-            "texte": "Verser 10 000 euros à la naissance de chaque enfant français, placés dans un fonds public jusqu'à sa retraite, en complément de sa pension",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "Livret, 2026-11-12",
-                "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf"
-              }
-            ]
-          },
-          {
             "candidat": "le-pen-marine",
             "proposition": "social-02",
             "texte": "Ajouter à la retraite par répartition une part de capitalisation obligatoire, financée par des cotisations existantes réorientées",
@@ -22044,18 +21968,6 @@
         ],
         "B": [
           {
-            "candidat": "dupont-aignan-nicolas",
-            "proposition": "social-08",
-            "texte": "Donner accès à un crédit d'études ou de formation aux jeunes qui ont quitté l'école tôt",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "Cahier rouge, 2026-11-12",
-                "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
-              }
-            ]
-          },
-          {
             "candidat": "tondelier-marine",
             "proposition": "social-07",
             "texte": "Proposer aux salariés peu qualifiés une formation rémunérée de plusieurs mois vers un métier de la transition écologique",
@@ -22111,18 +22023,6 @@
               {
                 "titre": "Lyon Mag, 2026-10-10",
                 "url": "https://www.lyonmag.com/article/154267/presidentielle-2027-a-lyon-gabriel-attal-devoile-son-pacte-pour-la-jeunesse-et-cible-jean-luc-melenchon"
-              }
-            ]
-          },
-          {
-            "candidat": "dupont-aignan-nicolas",
-            "proposition": "env-01",
-            "texte": "Accélérer la construction de nouveaux réacteurs nucléaires, grands et petits, pour remplacer les centrales en fin de vie",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "Livret, 2026-11-12",
-                "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf"
               }
             ]
           },
@@ -22231,20 +22131,7 @@
             ]
           }
         ],
-        "D": [
-          {
-            "candidat": "batho-delphine",
-            "proposition": "env-01",
-            "texte": "Diviser par deux la consommation d'énergie, en débattant des besoins avant de décider comment produire",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "generationecologie.fr, 2026-06-22",
-                "url": "https://www.generationecologie.fr/2026/06/22/quelle-politique-energetique-pour-la-france/"
-              }
-            ]
-          }
-        ]
+        "D": []
       },
       "D-env-rythme": {
         "A": [
@@ -22261,18 +22148,6 @@
               {
                 "titre": "DH (AFP), 2026-05-30",
                 "url": "https://www.dhnet.be/dernieres-depeches/2026/05/30/presidentielle-en-meeting-attal-vante-sa-force-dagir-et-expose-sa-promesse-francaise-U2TTRNIMBNBTFDJKTXRIT5IHE4/"
-              }
-            ]
-          },
-          {
-            "candidat": "batho-delphine",
-            "proposition": "env-01",
-            "texte": "Diviser par deux la consommation d'énergie, en ouvrant un débat avant de développer les centres de données ou une nouvelle génération de réseaux mobiles",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "generationecologie.fr, 2026-06-22",
-                "url": "https://www.generationecologie.fr/2026/06/22/quelle-politique-energetique-pour-la-france/"
               }
             ]
           },
@@ -22330,22 +22205,6 @@
         "C": [],
         "D": [
           {
-            "candidat": "dupont-aignan-nicolas",
-            "proposition": "env-03",
-            "texte": "Supprimer plusieurs règles environnementales, dont l'interdiction de vendre des voitures neuves à essence ou diesel à partir de 2035",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "Livret, 2026-11-12",
-                "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf"
-              },
-              {
-                "titre": "Debout la France, discours du 2025-03-08",
-                "url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/"
-              }
-            ]
-          },
-          {
             "candidat": "le-pen-marine",
             "proposition": "env-04",
             "texte": "Supprimer l'objectif de ne plus construire sur de nouvelles terres naturelles ou agricoles et rendre indicatif le classement énergétique des logements",
@@ -22370,26 +22229,6 @@
               {
                 "titre": "La Lettre du Made in France, fichier daté du 2026-05-07",
                 "url": "https://www.institutmolinari.org/wp-content/uploads/2026/05/2026-05-07-LA-LETTRE-DU-MADE-IN-FRANCE.pdf"
-              }
-            ]
-          },
-          {
-            "candidat": "roussel-fabien",
-            "proposition": "eco-02",
-            "texte": "Supprimer immédiatement les certificats d'économie d'énergie appliqués au litre d'essence",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "La Gazette France (AFP), 2026-09-11",
-                "url": "https://www.lagazettefrance.fr/article/prix-de-l-energie-roussel-pcf-appelle-a-se-mobiliser-sur-les-ronds-points"
-              },
-              {
-                "titre": "Connaissance des énergies (AFP), 2026-09-11",
-                "url": "https://www.connaissancedesenergies.org/afp/prix-de-lenergie-roussel-pcf-appelle-a-se-mobiliser-sur-les-ronds-points-260911"
-              },
-              {
-                "titre": "Connaissance des énergies (AFP), 2026-09-19",
-                "url": "https://www.connaissancedesenergies.org/afp/carburants-sur-un-peage-dautoroute-fabien-roussel-pcf-appelle-a-la-mobilisation-260919"
               }
             ]
           },
@@ -22422,18 +22261,6 @@
               {
                 "titre": "NE, sécurité",
                 "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/"
-              }
-            ]
-          },
-          {
-            "candidat": "roussel-fabien",
-            "proposition": "secu-02",
-            "texte": "Recruter 60 000 policiers, gendarmes et douaniers supplémentaires",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "Public Sénat, 2026-11-12",
-                "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
               }
             ]
           },
@@ -22509,22 +22336,6 @@
           }
         ],
         "C": [
-          {
-            "candidat": "dupont-aignan-nicolas",
-            "proposition": "secu-01",
-            "texte": "Doubler la dépense consacrée à la justice par habitant et recruter davantage de magistrats et de greffiers",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "Cahier rouge, 2026-11-12",
-                "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
-              },
-              {
-                "titre": "Debout la France, Justice",
-                "url": "https://www.debout-la-france.fr/projet/justice/"
-              }
-            ]
-          },
           {
             "candidat": "villepin-dominique",
             "proposition": "secu-01",
@@ -22658,20 +22469,7 @@
             ]
           }
         ],
-        "C": [
-          {
-            "candidat": "dupont-aignan-nicolas",
-            "proposition": "social-06",
-            "texte": "Proposer à chaque jeune sans diplôme une formation intensive à un métier, suivie d'un emploi dans un secteur qui manque de main-d'œuvre",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "Livret, 2026-11-12",
-                "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf"
-              }
-            ]
-          }
-        ],
+        "C": [],
         "D": []
       },
       "D-europe-regles": {
@@ -22750,22 +22548,6 @@
         ],
         "D": [
           {
-            "candidat": "dupont-aignan-nicolas",
-            "proposition": "europe-02",
-            "texte": "Faire passer le droit français avant le droit européen",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "Debout la France, 2026-10-20",
-                "url": "https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/"
-              },
-              {
-                "titre": "Debout la France, Justice",
-                "url": "https://www.debout-la-france.fr/projet/justice/"
-              }
-            ]
-          },
-          {
             "candidat": "le-pen-marine",
             "proposition": "europe-02",
             "texte": "Inscrire dans la Constitution qu'elle l'emporte sur les traités internationaux, y compris les règles européennes",
@@ -22822,18 +22604,6 @@
             ]
           },
           {
-            "candidat": "dupont-aignan-nicolas",
-            "proposition": "europe-03",
-            "texte": "Augmenter le budget annuel de la défense de 7 milliards d'euros d'ici la fin du mandat et le mettre à l'abri des baisses",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "Cahier rouge, 2026-11-12",
-                "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
-              }
-            ]
-          },
-          {
             "candidat": "lisnard-david",
             "proposition": "europe-04",
             "texte": "Réduire d'autres dépenses de l'État pour investir dans la défense, la sécurité et la justice",
@@ -22880,22 +22650,6 @@
         ],
         "B": [
           {
-            "candidat": "batho-delphine",
-            "proposition": "europe-01",
-            "texte": "Augmenter le budget de la défense pour construire une défense européenne autonome",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "generationecologie.fr, 2025-12-10",
-                "url": "https://www.generationecologie.fr/2025/12/10/oui-la-defense-contre-les-menaces-du-nouveau-yalta-des-predateurs/"
-              },
-              {
-                "titre": "Datan, votes de la députée",
-                "url": "https://datan.fr/deputes/deux-sevres-79/depute_delphine-batho/votes"
-              }
-            ]
-          },
-          {
             "candidat": "tondelier-marine",
             "proposition": "europe-04",
             "texte": "Créer un commandement militaire européen commun, sous l'autorité des États de l'Union, sans pouvoir de mobiliser directement les armées nationales",
@@ -22925,18 +22679,6 @@
                 "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/"
               }
             ]
-          },
-          {
-            "candidat": "roussel-fabien",
-            "proposition": "europe-01",
-            "texte": "Engager la France dans un effort diplomatique pour obtenir un cessez-le-feu en Ukraine",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "LCP, 2026-09-11",
-                "url": "https://lcp.fr/actualites/presidentielle-a-la-fete-de-l-huma-fabien-roussel-au-defi-de-prouver-l-utilite-d-une"
-              }
-            ]
           }
         ]
       },
@@ -22951,18 +22693,6 @@
               {
                 "titre": "AEC 2026, partie 4 ch. 2",
                 "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2/"
-              }
-            ]
-          },
-          {
-            "candidat": "roussel-fabien",
-            "proposition": "educ-03",
-            "texte": "Lancer un plan de recrutement d'enseignants",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "Public Sénat, 2026-11-12",
-                "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
               }
             ]
           },
@@ -22997,18 +22727,6 @@
               {
                 "titre": "Public Sénat, 2026-11-12",
                 "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
-              }
-            ]
-          },
-          {
-            "candidat": "dupont-aignan-nicolas",
-            "proposition": "educ-01",
-            "texte": "Augmenter de 20 % le salaire de tous les professeurs, puis de 20 % de plus pour ceux qui assurent des heures de soutien aux élèves en difficulté",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "Cahier rouge, 2026-11-12",
-                "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
               }
             ]
           },
@@ -23175,18 +22893,6 @@
         ],
         "B": [
           {
-            "candidat": "dupont-aignan-nicolas",
-            "proposition": "sante-01",
-            "texte": "Verser une bourse aux étudiants en médecine qui s'engagent à exercer cinq ans dans une zone qui manque de médecins",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "Cahier rouge, 2026-11-12",
-                "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
-              }
-            ]
-          },
-          {
             "candidat": "lisnard-david",
             "proposition": "sante-03",
             "texte": "Faire rembourser davantage par la Sécurité sociale les soins des médecins installés dans les zones qui en manquent, sans les obliger à s'y installer",
@@ -23230,18 +22936,6 @@
       },
       "D-instit-participation": {
         "A": [
-          {
-            "candidat": "dupont-aignan-nicolas",
-            "proposition": "instit-01",
-            "texte": "Permettre aux citoyens de déclencher un référendum en réunissant un million de signatures",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "discours de Yerres, 2026-09-19",
-                "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/"
-              }
-            ]
-          },
           {
             "candidat": "lisnard-david",
             "proposition": "instit-04",
