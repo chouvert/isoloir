@@ -1,6 +1,6 @@
 ---
 theme: env
-derniere_maj: 2026-11-28
+derniere_maj: 2026-12-05
 ---
 
 <!-- Fichier généré par `npm run comparatifs` à partir des fiches candidats : ne pas modifier à la main. -->
