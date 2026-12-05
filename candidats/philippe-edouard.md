@@ -9,7 +9,7 @@ programme_url: https://www.edouardphilippe.fr/programme
 programme_version: v1 (2026-11-26) — programme en ligne sur edouardphilippe.fr/programme, 18 thématiques, « Mise à jour le 26 novembre 2026 » (index et page Santé ; pages Défense, Immigration, Justice et Sécurité mises à jour le 18 novembre 2026), consulté le 2026-11-28 ; complété par les priorités (non datées) et les déclarations de campagne ; « Le livret du programme, volume 1 » (142 mesures, présenté en conférence de presse le 2026-11-18 ; « D'autres volumes viendront compléter ce programme ») non lu, PDF sans texte lisible par l'outil
 programme_lu: partiel
 programme_lu_le: 2026-11-28
-derniere_maj: 2026-11-28
+derniere_maj: 2026-12-05
 ---
 
 # Édouard Philippe
@@ -305,8 +305,8 @@ social-01, ancien phare 3). -->
 ## Couverture du programme
 | partie | adresse | lu le | état |
 |--------|---------|-------|------|
-| index du programme (18 thématiques, mis à jour le 2026-11-26) | [page](https://www.edouardphilippe.fr/programme) | 2026-11-28 | lu |
-| Santé (page nouvelle, 2026-11-26) | [page](https://www.edouardphilippe.fr/programme/sante) | 2026-11-28 | lu |
+| index du programme (18 thématiques ; modifié le 2026-11-30, « Mise à jour le 30 novembre 2026 », non relu : page refusée à l'outil le 2026-12-05) | [page](https://www.edouardphilippe.fr/programme) | 2026-11-28 | à relire |
+| Santé (page nouvelle, 2026-11-26 ; modifiée le 2026-11-30, un bloc ajouté et deux retirés, non relue : page refusée à l'outil le 2026-12-05, demandée dans `veille/a-recuperer.md`) | [page](https://www.edouardphilippe.fr/programme/sante) | 2026-11-28 | à relire |
 | Finances publiques | [page](https://www.edouardphilippe.fr/programme/comptes-publics) | 2026-11-14 | lu |
 | Retraites | [page](https://www.edouardphilippe.fr/programme/retraites) | 2026-11-14 | lu |
 | Travail et salaires | [page](https://www.edouardphilippe.fr/programme/travail) | 2026-11-14 | lu |
