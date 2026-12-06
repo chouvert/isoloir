@@ -386,6 +386,7 @@ https://lcp.fr/actualites/malgre-la-polemique-mathilde-panot-appelle-vraiment-le
 https://lcp.fr/actualites/manifestations-du-17-octobre-emmanuel-gregoire-et-gerald-darmanin-au-programme-des
 https://lcp.fr/actualites/motion-de-censure-constructive-renovation-energetique-les-textes-de-la-niche
 https://lcp.fr/actualites/mouvement-lyceen-le-gouvernement-annonce-une-saisine-systematique-de-la-justice-pour-les
+https://lcp.fr/actualites/on-a-perdu-le-controle-pourquoi-la-multiplication-des-datacenters-provoque-la-colere-en
 https://lcp.fr/actualites/on-ne-devrait-pas-avoir-besoin-de-frapper-deux-fois-pour-aller-en-prison-les-deputes-lr
 https://lcp.fr/actualites/panier-alimentaire-a-prix-coutant-cancer-du-sein-esclavage-les-quatre-victoires-des
 https://lcp.fr/actualites/parcoursup-le-defenseur-des-droits-deplore-le-manque-de-transparence-des-algorithmes
@@ -1387,8 +1388,10 @@ https://www.franceinfo.fr/elections/edouard-philippe-et-teddy-riner-dans-les-cor
 https://www.franceinfo.fr/elections/elle-a-choisi-de-tourner-le-dos-a-la-tradition-ecologiste-regrette-raphael-glucksmann-apres-le-rapprochement-de-marine-tondelier-a-la-candidature-de-jean-luc-melenchon_8289584.html
 https://www.franceinfo.fr/elections/glucksmann-en-meeting-hollande-en-embuscade_8315301.html
 https://www.franceinfo.fr/elections/jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche_8313990.html
+https://www.franceinfo.fr/elections/la-campagne-ne-prend-pas-ca-rame-raphael-glucksmann-peut-il-vraiment-compter-sur-ses-allies-du-ps-dans-sa-course-a-l-elysee_8313099.html
 https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html
 https://www.franceinfo.fr/elections/presidentielle
+https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html
 https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html
 https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html
 https://www.franceinfo.fr/elections/presidentielle/jean-noel-barrot-assure-que-la-primaire-du-bloc-central-est-ouverte-jusqu-a-raphael-glucksmann_8238292.html
@@ -1562,6 +1565,7 @@ https://www.franceinfo.fr/replay-jt/france-2/20-heures/journal-de-campagne-la-ba
 https://www.franceinfo.fr/replay-jt/france-2/20-heures/raphael-glucksmann-gagne-la-primaire-de-la-gauche-c-est-la-victoire-de-ceux-qui-croient-qu-il-faut-une-gauche-democratique-dans-notre-pays-declare-le-candidat-a-l-election-presidentielle_8233051.html
 https://www.franceinfo.fr/replay-jt/france-2/20-heures/victoire-de-raphael-glucksmann-des-le-premier-tour-de-la-primaire-de-la-gauche_8232985.html
 https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/primaire-de-la-gauche-raphael-glucksmann-elu-des-le-premier-tour_8233390.html
+https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-dimanche-06-decembre-2026_8285768.html
 https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/presidentielle-2027-je-ne-me-resoudrai-jamais-a-ce-que-marine-le-pen-entre-a-l-elysee-lache-raphael-glucksman-candidat-ps-et-place-publique_8295134.html
 https://www.franceinfo.fr/replay-radio
 https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/prix-des-carburants-taxation-situation-internationale-budget-le-8h30-franceinfo-de-raphael-glucksmann_8180243.html
@@ -1628,6 +1632,7 @@ https://www.franceinfo.fr/societe/harcelement-sexuel
 https://www.franceinfo.fr/societe/immigration
 https://www.franceinfo.fr/societe/ivg
 https://www.franceinfo.fr/societe/justice
+https://www.franceinfo.fr/societe/le-canon-francais
 https://www.franceinfo.fr/societe/manifestations
 https://www.franceinfo.fr/societe/manifestations/direct-greve-et-manifestations-du-17-novembre-suivez-la-journee-de-mobilisation_8285927.html
 https://www.franceinfo.fr/societe/manifestations/direct-manifestations-du-10-novembre-etudiants-lyceens-et-enseignants-appellent-a-une-nouvelle-journee-d-action-mardi_8275703.html
@@ -2048,6 +2053,7 @@ https://www.lagazettefrance.fr/article/a-nesle-le-parlement-numerique-des-hauts-
 https://www.lagazettefrance.fr/article/a-nesle-le-specialiste-meteo-louis-bodin-eclaire-la-nouvelle-scene-de-ses-expertises
 https://www.lagazettefrance.fr/article/a-noel-offrir-peut-aussi-etre-un-acte-de-transmission-les-bons-reflexes-patrimoniaux
 https://www.lagazettefrance.fr/article/a-octeville-sur-mer-leader-group-celebre-40-ans-au-service-des-pompiers
+https://www.lagazettefrance.fr/article/a-paris-raphael-glucksmann-joue-gros-pour-son-premier-meeting
 https://www.lagazettefrance.fr/article/a-remilly-la-premiere-pierre-du-nouveau-college-lucien-pougue-a-ete-posee
 https://www.lagazettefrance.fr/article/a-rogerville-derniere-semaine-de-concertation-sur-le-projet-methavert
 https://www.lagazettefrance.fr/article/a-rouen-deux-ateliers-sur-les-risques-industriels-dans-le-quartier-flaubert
@@ -2115,6 +2121,7 @@ https://www.lagazettefrance.fr/article/beauvais-les-ovalies-unilasalle-reversent
 https://www.lagazettefrance.fr/article/beauvais-reseau-entreprendre-picardie-se-penche-sur-les-techniques-de-vente
 https://www.lagazettefrance.fr/article/belgique-google-affirme-avoir-suspendu-la-construction-d-un-data-center-faute-de-permis
 https://www.lagazettefrance.fr/article/berlin-et-unicredit-s-accordent-sur-l-avenir-de-commerzbank
+https://www.lagazettefrance.fr/article/bfmtv-interrompt-le-discours-de-melenchon-apres-des-critiques-envers-la-chaine
 https://www.lagazettefrance.fr/article/bhv-marais-plusieurs-offres-de-reprise-deposees
 https://www.lagazettefrance.fr/article/blendecques-le-groupe-italien-cartiere-carrara-acquiert-une-friche-industrielle
 https://www.lagazettefrance.fr/article/bolbec-1-24-million-d-euros-investis-dans-une-academie-dediee-a-l-hydrogene
@@ -2151,6 +2158,7 @@ https://www.lagazettefrance.fr/article/choose-france-trois-entreprises-de-seine-
 https://www.lagazettefrance.fr/article/clayrton-s-a-choisi-le-site-de-la-lainiere-pour-poursuivre-son-expansion-a-roubaix
 https://www.lagazettefrance.fr/article/clermont-le-labopera-fait-chanter-du-mozart-en-francais-aux-lyceens
 https://www.lagazettefrance.fr/article/climat-la-cop31-au-bord-de-l-impasse-au-moment-decisif
+https://www.lagazettefrance.fr/article/collectes-tries-recycles-les-jouets-usages-visent-le-zero-dechet
 https://www.lagazettefrance.fr/article/compiegne-en-12-ans-le-tigre-attire-et-genere-des-millions-de-retombees-economiques
 https://www.lagazettefrance.fr/article/compiegne-le-groupe-lenormant-ouvre-un-point-s-et-accelere-sa-diversification
 https://www.lagazettefrance.fr/article/compiegne-le-paris-roubaix-engendre-un-impact-benefique-pour-la-ville
@@ -2364,6 +2372,7 @@ https://www.lagazettefrance.fr/article/le-creusot-un-batiment-industriel-centena
 https://www.lagazettefrance.fr/article/le-depute-insoumis-sebastien-delogu-annonce-une-serie-de-plaintes-pour-menaces
 https://www.lagazettefrance.fr/article/le-domaine-de-la-klauss-ouvre-sa-patisserie-salon-de-the-avec-angelo-musa
 https://www.lagazettefrance.fr/article/le-fonds-edii-de-la-bpalc-cible-trois-structures-de-l-agglomeration-nanceienne
+https://www.lagazettefrance.fr/article/le-french-tech-tour-fait-etape-dans-la-metropole-dijonnaise
 https://www.lagazettefrance.fr/article/le-garage-solidaire-de-lorraine-lance-la-collecte-de-vehicules-en-meurthe-et-moselle
 https://www.lagazettefrance.fr/article/le-geant-chinois-huawei-reconnu-coupable-de-vol-de-secrets-industriels-aux-etats-unis
 https://www.lagazettefrance.fr/article/le-grand-est-a-inaugure-son-premier-monde-regional-forindustrie-a-jarny
@@ -2433,6 +2442,7 @@ https://www.lagazettefrance.fr/article/lorraine-the-pool-et-le-village-by-ca-ass
 https://www.lagazettefrance.fr/article/luneray-arn-creation-inaugure-de-nouveaux-locaux-et-developpe-ses-activites
 https://www.lagazettefrance.fr/article/lvmh-remanie-la-direction-de-louis-vuitton-dans-un-marche-du-luxe-qui-ralentit
 https://www.lagazettefrance.fr/article/lyceen-poignarde-en-seine-saint-denis-le-suspect-mis-en-examen-et-place-sous-controle-judiciaire
+https://www.lagazettefrance.fr/article/macon-209-enfants-de-0-a-3-ans-ont-explore-l-installation-tutomouves
 https://www.lagazettefrance.fr/article/macon-accueille-une-grande-etape-du-telethon-2026-avec-un-defi-de-40-metres
 https://www.lagazettefrance.fr/article/macon-devoile-le-programme-de-son-festival-contes-et-lumieres
 https://www.lagazettefrance.fr/article/maconnais-beaujolais-agglomeration-met-en-avant-trois-startups-innovantes-au-salon-des-maires
@@ -2443,6 +2453,7 @@ https://www.lagazettefrance.fr/article/made-in-france-un-salon-record-pour-la-sc
 https://www.lagazettefrance.fr/article/maitre-pierre-jean-meyssan-est-elu-president-du-conseil-superieur-du-notariat
 https://www.lagazettefrance.fr/article/malgre-sa-mefiance-envers-l-allemagne-melenchon-se-rend-a-berlin
 https://www.lagazettefrance.fr/article/manifestation-et-banquet-du-canon-francais-samedi-sous-tension-a-vannes
+https://www.lagazettefrance.fr/article/marine-le-pen-a-rome-pour-nouer-de-nouvelles-alliances-europeennes
 https://www.lagazettefrance.fr/article/marine-le-pen-et-la-diplomatie-des-interviews
 https://www.lagazettefrance.fr/article/maxeville-le-medef-54-organise-une-matinale-sur-la-protection-du-patrimoine-numerique
 https://www.lagazettefrance.fr/article/maxeville-le-medef-54-organise-une-matinale-sur-la-protection-du-patrimoine-numerique-des-entreprises
@@ -2531,6 +2542,7 @@ https://www.lagazettefrance.fr/article/presidentielle-l-ordre-des-medecins-fait-
 https://www.lagazettefrance.fr/article/presidentielle-la-pression-monte-pour-trouver-un-candidat-de-droite-et-du-centre-d-ici-janvier
 https://www.lagazettefrance.fr/article/presidentielle-le-medef-reunit-entrepreneurs-et-representants-des-candidats
 https://www.lagazettefrance.fr/article/presidentielle-le-neophyte-riner-commence-sa-campagne-par-l-hopital
+https://www.lagazettefrance.fr/article/presidentielle-le-pen-ne-se-representera-plus-si-elle-est-battue-au-printemps
 https://www.lagazettefrance.fr/article/presidentielle-les-deputes-qui-soutiennent-lfi-se-sont-mis-en-dehors-du-parti-dit-le-pcf
 https://www.lagazettefrance.fr/article/presidentielle-marylise-leon-appelle-a-changer-la-date-pour-eviter-un-second-tour-le-2-mai
 https://www.lagazettefrance.fr/article/presidentielle-sans-les-juger-roussel-cherche-a-convaincre-les-electeurs-qui-voteraient-rn
@@ -2577,6 +2589,7 @@ https://www.lagazettefrance.fr/article/saint-pierre-de-varengeville-reamenage-so
 https://www.lagazettefrance.fr/article/saint-quentin-atelier-pangea-propose-une-decoration-unique-en-marqueterie-de-bois
 https://www.lagazettefrance.fr/article/saint-quentin-brille-change-de-gerants-et-elargit-son-offre
 https://www.lagazettefrance.fr/article/saint-quentin-euratechnologies-organise-une-journee-gratuite-pour-les-entrepreneurs-de-la-tech
+https://www.lagazettefrance.fr/article/saint-quentin-illuminations-marche-de-noel-et-spectacles-au-programme-des-fetes-de-fin-d-annee
 https://www.lagazettefrance.fr/article/saint-quentin-l-attrape-charme-ouvre-en-centre-ville
 https://www.lagazettefrance.fr/article/saint-quentin-le-buffet-de-la-gare-ouvre-ses-portes
 https://www.lagazettefrance.fr/article/saint-quentin-le-temple-du-carton-ouvre-sa-boutique-de-jeux
@@ -2726,6 +2739,7 @@ https://www.lagazettefrance.fr/series
 https://www.lagazettefrance.fr/series/creation-d-entreprise
 https://www.lagazettefrance.fr/series/economie-des-fetes
 https://www.lagazettefrance.fr/series/le-made-in-france-au-coeur-du-reacteur
+https://www.lagazettefrance.fr/tag/agriculture
 https://www.lagazettefrance.fr/tag/bourse
 https://www.lagazettefrance.fr/tag/budget
 https://www.lagazettefrance.fr/tag/climat
@@ -9482,6 +9496,8 @@ https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-londres
 https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-londres/calendar.ics
 https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-paris-centre
 https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-paris-centre/calendar.ics
+https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-philippines-manille
+https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-philippines-manille/calendar.ics
 https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-puy-de-dome-clermont-ferrand
 https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-puy-de-dome-clermont-ferrand/calendar.ics
 https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-senegal-saly-portudal
@@ -9496,6 +9512,8 @@ https://www.unenouvelleenergie.fr/event/apero-rencontre-nouvelle-energie-israel-
 https://www.unenouvelleenergie.fr/event/apero-rencontre-nouvelle-energie-israel-tel-aviv/calendar.ics
 https://www.unenouvelleenergie.fr/event/beaujolais-jeunes-energies-gard
 https://www.unenouvelleenergie.fr/event/beaujolais-jeunes-energies-gard/calendar.ics
+https://www.unenouvelleenergie.fr/event/cocktail-nouvelle-energie-israel-hadera
+https://www.unenouvelleenergie.fr/event/cocktail-nouvelle-energie-israel-hadera/calendar.ics
 https://www.unenouvelleenergie.fr/event/conference-et-afterwork-des-jeunes-energies-angers-2026-12-05
 https://www.unenouvelleenergie.fr/event/conference-et-afterwork-des-jeunes-energies-angers-2026-12-05/calendar.ics
 https://www.unenouvelleenergie.fr/event/conference-nouvelle-energie-ain-la-ruralite
@@ -9572,6 +9590,8 @@ https://www.unenouvelleenergie.fr/event/reunion-publique-nouvelle-energie-mosell
 https://www.unenouvelleenergie.fr/event/reunion-publique-nouvelle-energie-moselle-thionville/calendar.ics
 https://www.unenouvelleenergie.fr/event/reunion-publique-nouvelle-energie-savoie-landry
 https://www.unenouvelleenergie.fr/event/reunion-publique-nouvelle-energie-savoie-landry/calendar.ics
+https://www.unenouvelleenergie.fr/event/reunion-publique-secteur-de-moulins-moulins-yzeure-2026-12-07
+https://www.unenouvelleenergie.fr/event/reunion-publique-secteur-de-moulins-moulins-yzeure-2026-12-07/calendar.ics
 https://www.unenouvelleenergie.fr/event/soiree-beaujolais-nouveau-nouvelle-energie-gironde-la-teste-de-buch
 https://www.unenouvelleenergie.fr/event/soiree-beaujolais-nouveau-nouvelle-energie-gironde-la-teste-de-buch/calendar.ics
 https://www.unenouvelleenergie.fr/event/tour-de-la-gagne-angers
