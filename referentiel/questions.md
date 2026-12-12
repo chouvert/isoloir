@@ -29,6 +29,7 @@ contient la valeur annoncée et la colonne `détail` les conditions.
 | Q-social-smic     | social | Revalorisation du SMIC au-delà de l'indexation légale ?               | fermée   | actif  |
 | Q-social-chomage  | social | Évolution des règles d'indemnisation du chômage ?                     | ouverte  | actif  |
 | Q-social-logement | social | Mesures principales sur le logement ?                                 | ouverte  | actif  |
+| Q-social-famille  | social | Politique familiale (allocations, fiscalité des familles, congés après une naissance, garde des jeunes enfants) ? | ouverte  | actif  |
 | Q-env-nuc         | env    | Développement du nucléaire civil ?                                    | fermée   | actif  |
 | Q-env-renouv      | env    | Développement de l'éolien et du solaire ?                             | fermée   | actif  |
 | Q-env-climat      | env    | Maintien de l'objectif de neutralité carbone en 2050 ?                | fermée   | actif  |

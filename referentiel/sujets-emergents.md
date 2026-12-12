@@ -52,7 +52,7 @@ est noté « refusé le AAAA-MM-JJ » dans la colonne décision et n'est plus pr
 | Retraites : âge, durée, capitalisation | social | 2026-S46, 2026-S47, 2026-S48, 2026-S50 | Philippe, Lisnard (S46) ; Le Pen (capitalisation obligatoire, départ de 60 à 62 ans), Philippe (livret du 2026-11-18), Lisnard (tribune non lue) (S47) ; S48 : Lisnard (tribune lue : capitalisation collective obligatoire), Attal (durée de cotisation plutôt qu'âge légal, page non lue) ; S50 : Retailleau (programme : mesures d'âge et capitalisation), Lisnard (capitalisation, environ 40 % des retraites à terme), Attal (moitié de l'intéressement vers l'épargne retraite, titre) | D-social-retraites, Q-social-retraite |  |
 | Gestion des retraites par les partenaires sociaux | social | 2026-S46 | Philippe | non couvert | |
 | Chômage et RSA, apprentissage | social | 2026-S46 | Philippe, Zemmour | D-social-chomage, Q-social-chomage | |
-| Congés et temps partiel après une naissance | social | 2026-S46 | Philippe | non couvert | |
+| Congés et temps partiel après une naissance | social | 2026-S46 | Philippe | Q-social-famille | |
 | Salaire net : financement de la protection sociale | eco | 2026-S46 | Philippe | D-eco-pouvoir-achat, Q-social-smic | |
 | Aides énergie aux ménages (chèque, électrification, véhicule électrique) | env | 2026-S46 | Glucksmann, Philippe | D-eco-pouvoir-achat (en partie) | |
 | Nucléaire et renouvelables | env | 2026-S46 | Philippe | D-env-electricite, Q-env-nuc, Q-env-renouv | |
@@ -65,7 +65,7 @@ est noté « refusé le AAAA-MM-JJ » dans la colonne décision et n'est plus pr
 | Culture | non classé | 2026-S46, 2026-S47 | Tondelier (S46 : propositions non lues ; S47 : livret lu, +1 Md€ pour la culture) | non couvert | |
 | Régularisation des travailleurs sans papiers | immig | 2026-S47 | Glucksmann (proposition de loi PS reprise dans son programme) | D-immig-travail | |
 | Vidéoprotection algorithmique et reconnaissance faciale | secu | 2026-S47 | Philippe | non couvert | |
-| Aides à la famille et à la naissance (allocation dès le premier enfant, prêt à taux zéro) | social | 2026-S47, 2026-S48 | Philippe ; S48 : Attal (1 000 € par nouveau-né, livret garde d'enfant, pensions alimentaires ; pages en partie non lues) | non couvert (en partie D-eco-pouvoir-achat) |  |
+| Aides à la famille et à la naissance (allocation dès le premier enfant, prêt à taux zéro) | social | 2026-S47, 2026-S48, 2026-S50 | Philippe ; S48 : Attal (1 000 € par nouveau-né, livret garde d'enfant, pensions alimentaires ; pages en partie non lues) ; S50 : Lisnard (relance de la politique familiale, déplafonnement du quotient familial, accueil, logement familial), Retailleau (« revenu familial » remplaçant 12 dispositifs, doublé au troisième enfant, congé de naissance de six mois ; « pacte famille »), Attal (page « 1 000 € de l'État à chaque nouveau-né » modifiée) | Q-social-famille | déclencheur « sujet nouveau » atteint : PR « Référentiel : politique familiale » (2026-12-12) |
 | Zéro artificialisation nette | env | 2026-S47 | Philippe (suppression) | non couvert | |
 | Pauvreté : garantie d'autonomie, blocage des prix et des loyers | social | 2026-S47, 2026-S48 | Mélenchon (plan de LFI) ; S48 : Mélenchon (plan lu : garantie d'autonomie, interdiction des coupures d'énergie) | D-eco-pouvoir-achat (en partie) |  |
 | Relocalisation industrielle par filière (textile) | eco | 2026-S47 | Mélenchon (plan de LFI) | non couvert | |

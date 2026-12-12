@@ -33,6 +33,7 @@ derniere_maj:            # AAAA-MM-JJ
 | Q-social-smic     |          |        |        |
 | Q-social-chomage  |          |        |        |
 | Q-social-logement |          |        |        |
+| Q-social-famille  |          |        |        |
 | Q-env-nuc         |          |        |        |
 | Q-env-renouv      |          |        |        |
 | Q-env-climat      |          |        |        |
