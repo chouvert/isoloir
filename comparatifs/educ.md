@@ -1,6 +1,6 @@
 ---
 theme: educ
-derniere_maj: 2026-12-05
+derniere_maj: 2026-12-12
 ---
 
 <!-- Fichier généré par `npm run comparatifs` à partir des fiches candidats : ne pas modifier à la main. -->
@@ -49,13 +49,14 @@ Le détail et les sources de chaque position sont dans les fiches.
 | Nicolas Dupont-Aignan | educ-03 | Porter l'effort de recherche à 3 % du PIB dès 2029 et rétablir un commissariat au Plan (Livret, mesure 30) | 2 | — |
 | Raphaël Glucksmann | educ-01 | Augmenter de 10 % la rémunération de tous les enseignants, jusqu'à 25 % selon la progression de carrière | 6 Md€ (périodicité non précisée) | — |
 | Marine Le Pen | educ-01 | Maintenir le budget de l'éducation malgré la baisse démographique, pour financer plus d'enseignants et des salaires plus élevés | budget maintenu (pas de montant) | — |
+| David Lisnard | educ-01 | « Il faut abroger la carte scolaire » ; « Nous proposons un droit réel au libre choix de l’école », avec « l’instauration progressive d’un crédit scolarité : un financement public équivalent » dans le public ou le privé (NE ; « chèque-éducation » jusqu'au 2026-12-11) ; libre choix gagé par « le développement des bourses sociales et au mérite » (NE) ; sur France 2 (2026-12-10, rédaction du site du parti) : suppression de la carte scolaire en milieu urbain et crédit éducation majoré pour les familles modestes | mesure présentée comme « Neutre financièrement pour les budgets publics » (NE, version lue avant le 2026-12-11) | — |
 | David Lisnard | educ-03 | « Nous proposons une augmentation de 20 % des rémunérations en cinq ans », conditionnée à plus d'autonomie, de présence dans l'établissement, une formation continue obligatoire et une évaluation régulière (NE) | non chiffré en euros | — |
 | Jean-Luc Mélenchon | educ-02 | « Assurer la gratuité réelle de l'éducation publique, y compris de la cantine, du transport, des activités périscolaires, des manuels et des fournitures » | 3,6 Md€ (cantine) | — |
 | Jean-Luc Mélenchon | educ-06 | Ouvrir 250 000 places à l'université | 3,5 Md€ | — |
 | Jean-Luc Mélenchon | educ-07 | Créer 10 000 postes dans l'éducation | 0,5 Md€ | — |
 | Édouard Philippe | educ-01 | « Augmenter de 20 % en moyenne le salaire des enseignants pendant le quinquennat. » | « près de 7 000 euros annuels de plus » par enseignant à la fin du quinquennat ; coût total non annoncé | — |
-| Bruno Retailleau | educ-01 | Revaloriser significativement les salaires des enseignants, pour rapprocher leur rémunération de la moyenne européenne (formulation de Public Sénat) ; « réformer en profondeur les règles d'affectation et de progression de carrière » | non chiffré | — |
-| Bruno Retailleau | educ-07 | Filière professionnelle en alternance, confiée aux régions plutôt qu'à l'Éducation nationale (formulation de Public Sénat) ; opposition à l'objectif de « 85 % d'une classe d'âge au bac » (débat HEC Débats, 2026-10-27) ; transfert de la formation professionnelle aux régions, compté pour 6 Md€ d'économies dans le plan du 2026-10-12 | 6 Md€ cumulés (non annuel), plan du 2026-10-12 | — |
+| Bruno Retailleau | educ-01 | Revaloriser significativement les salaires des enseignants, pour rapprocher leur rémunération de la moyenne européenne (formulation de Public Sénat) ; « réformer en profondeur les règles d'affectation et de progression de carrière » ; programme : « 135 euros nets de plus par mois en début de carrière, jusqu’à 300 euros en milieu », sur le traitement et non les primes ; « pas un centime d’économie sur l’école » | « plus de 3 milliards d’euros par an en fin de quinquennat », libérés par la baisse du nombre d'élèves | — |
+| Bruno Retailleau | educ-07 | Filière professionnelle en alternance, confiée aux régions plutôt qu'à l'Éducation nationale (formulation de Public Sénat) ; opposition à l'objectif de « 85 % d'une classe d'âge au bac » (débat HEC Débats, 2026-10-27) ; transfert de la formation professionnelle aux régions, compté pour 6 Md€ d'économies dans le plan du 2026-10-12 ; programme : voie professionnelle « Confiée aux régions et aux entreprises, avec l’apprentissage dès quatorze ans » | 6 Md€ cumulés (non annuel), plan du 2026-10-12 | — |
 | Fabien Roussel | educ-01 | « Nous avons besoin de plus d'enseignants pour faire reculer les inégalités » ; la baisse démographique « ne doit pas être utilisée pour faire des économies » ; « faire de l'accès aux connaissances et aux savoirs la priorité du quinquennat à venir » (lettre aux enseignants, non datée, mise en ligne fin août 2026, avant l'investiture) | non chiffré | — |
 | Fabien Roussel | educ-02 | Appel aux forces républicaines pour un budget 2027 qui « garantisse qu'il y ait un professeur dans chaque classe » ; « augmenter le budget de l'Éducation nationale » (2026-10-04) | non chiffré | — |
 | Fabien Roussel | educ-03 | Abroger la réforme Blanquer et lancer un vaste plan de recrutement d'enseignants (grand oral de Radio France, propos paraphrasés par Public Sénat) | non chiffré | — |

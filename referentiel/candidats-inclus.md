@@ -2,7 +2,7 @@
 
 Règle : README, « Candidats inclus » : depuis le **2026-12-05** (décision de Julien), un candidat déclaré est retenu si
 sa moyenne des sondages de premier tour (`npm run sondages`, 30 jours, sondages où il est testé, au moins deux, sans
-arrondi) atteint **2 %** ; le critère des parlementaires du parti est abandonné. Situation au **2026-12-05**, réexaminée
+arrondi) atteint **2 %** ; le critère des parlementaires du parti est abandonné. Situation au **2026-12-12**, réexaminée
 à chaque mise à jour hebdomadaire.
 
 Fiches en attente (README, « Candidats inclus ») : un candidat retenu n'a sa fiche qu'après avoir publié un programme,
@@ -17,6 +17,19 @@ publiés du 9 novembre au 1er décembre (`veille/sondages.json`) : **sortie de N
 Batho** (testée dans aucun sondage de la période ; incluse au titre de son mandat de députée) : fiches conservées,
 `inclus: non`. Restent, de justesse, Marine Tondelier (2,11 %) et Dominique de Villepin (2,00 %, 5 sondages). Aucune
 entrée : Natacha Polony (1,5 %, 2 sondages) et François Asselineau (1,5 %, 1 sondage) restent sous le seuil.
+
+Contrôle du **2026-12-12** (mise à jour 2026-S50) : aucune entrée ni sortie. Moyenne de 11 sondages publiés du 12 novembre
+au 10 décembre (`veille/sondages.json`, 4 sondages ajoutés : Ipsos bva pour le CEVIPOF, la Fondation Jean-Jaurès, l'Institut
+Montaigne et Le Monde, 26 nov. – 3 déc. ; Toluna Harris Interactive pour M6, RTL et L'Express, 2 – 3 déc. ; Odoxa pour la
+presse régionale, Public Sénat et Le Nouvel Obs, 2 – 3 déc. ; Ifop-Fiducial pour LCI et Sud Radio, 7 – 9 déc.). Restent de
+justesse : **Dominique de Villepin** (2,00 % exactement, 7 sondages), Marine Tondelier (2,05 %) et Teddy Riner (2,06 %,
+8 sondages ; fiche toujours en attente : aucun programme ni site de campagne trouvé par une recherche du 2026-12-12).
+Le baromètre Présitrack OpinionWay pour Les Echos et Radio Classique (vague 5, 10 déc.) n'a pas pu être relevé (PDF refusé à
+l'outil, page de l'institut en fourchettes) : demandé dans `veille/a-recuperer.md`, il peut faire passer Villepin sous le seuil.
+**Marine Tondelier** : le vote des adhérents des Écologistes sur l'accord avec LFI se poursuit jusqu'au dimanche 13 décembre
+([LCP, 2026-12-10](https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-votent-jusqu-a-dimanche-pour-valider-l-accord-avec), titre relevé par la veille) : sortie à la mise à jour du 2026-12-19 si l'accord est validé.
+**Marine Le Pen** : selon le titre de LCP du 2026-12-11 relevé par la veille (page non lue), la Cour de cassation pourrait se
+prononcer sur son pourvoi « début avril ».
 
 Contrôle du **2026-12-05** (mise à jour 2026-S49) : aucune entrée ni sortie. **Marine Tondelier** a annoncé le 2026-11-30
 un accord de coalition avec La France insoumise autour de la candidature de Jean-Luc Mélenchon ; l'accord « doit encore être
@@ -93,6 +106,10 @@ deux instituts, jusqu'au 2026-12-05) ; la moyenne qui décide désormais se calc
 | OpinionWay | CNews | 25 – 26 nov. | 912 inscrits | 1 | [notice 10400](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf) |
 | Cluster17 | Politico | 24 – 26 nov. | 1 534 inscrits | 5 | [rapport Cluster17](https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf) |
 | Ifop-Fiducial | LCI, Le Figaro, Sud Radio | 27 – 30 nov. | 1 694 inscrits | 7 | [rapport Ifop, vague 8](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf) |
+| Ipsos bva | CEVIPOF, Fondation Jean-Jaurès, Institut Montaigne, Le Monde | 26 nov. – 3 déc. | 12 490 inscrits | 5 | [rapport Ipsos, vague 4](https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf) |
+| Toluna Harris Interactive | M6, RTL, L'Express | 2 – 3 déc. | 2 103 inscrits | 6 | [rapport Toluna, vague 11](https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf) |
+| Odoxa | presse régionale, Public Sénat, Le Nouvel Obs | 2 – 3 déc. | 1 202 inscrits | 3 | [rapport Odoxa](https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf) |
+| Ifop-Fiducial | LCI, Sud Radio | 7 – 9 déc. | 1 884 inscrits | 5 | [notice 10423](https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf) |
 
 Sept instituts distincts : Cluster17, Elabe, Ifop, Ipsos bva, OpinionWay, Toluna Harris Interactive, YouGov (ajouté le
 2026-11-21 ; les fourchettes du tableau suivant n'ont été mises à jour que pour les candidats dont l'inclusion change
@@ -100,25 +117,25 @@ ou se confirme : Villepin, Riner).
 
 ## Inclus au titre des sondages (moyenne d'au moins 2 %)
 
-Moyenne de `npm run sondages` au 2026-12-05 : 9 sondages publiés du 9 novembre au 1er décembre 2026, une hypothèse
+Moyenne de `npm run sondages` au 2026-12-12 : 11 sondages publiés du 12 novembre au 10 décembre 2026, une hypothèse
 par sondage, sur les seuls sondages où le candidat est testé ; moyenne exacte, au centième.
 
 | candidat              | parti              | moyenne | sondages | fiche |
 |-----------------------|--------------------|---------|----------|-------|
-| Marine Le Pen         | RN                 | 32,33 % | 9 | `le-pen-marine` |
-| Jean-Luc Mélenchon    | LFI                | 18,33 % | 9 | `melenchon-jean-luc` |
-| David Lisnard         | Nouvelle Énergie   | 10,56 % | 9 | `lisnard-david` |
-| Raphaël Glucksmann    | Place publique     | 10,00 % | 9 | `glucksmann-raphael` |
-| Édouard Philippe      | Horizons           | 9,83 %  | 9 | `philippe-edouard` |
-| Bruno Retailleau      | LR                 | 4,44 %  | 9 | `retailleau-bruno` |
-| Gabriel Attal         | Renaissance        | 3,79 %  | 7 | `attal-gabriel` |
-| Éric Zemmour          | Reconquête         | 2,78 %  | 9 | `zemmour-eric` |
-| Teddy Riner           | sans étiquette     | 2,38 %  | 4 | fiche en attente (`riner-teddy`) : ni programme ni site de campagne au 2026-12-05 (README) |
-| Marine Tondelier      | Les Écologistes    | 2,11 %  | 9 | `tondelier-marine` ; sortie prévue après le vote des adhérents (10 – 13 déc.) sur l'accord avec LFI |
-| Dominique de Villepin | La France humaniste | 2,00 % | 5 | `villepin-dominique` |
+| Marine Le Pen         | RN                 | 31,68 % | 11 | `le-pen-marine` |
+| Jean-Luc Mélenchon    | LFI                | 18,00 % | 11 | `melenchon-jean-luc` |
+| David Lisnard         | Nouvelle Énergie   | 12,73 % | 11 | `lisnard-david` |
+| Raphaël Glucksmann    | Place publique     | 9,95 %  | 11 | `glucksmann-raphael` |
+| Édouard Philippe      | Horizons           | 8,41 %  | 11 | `philippe-edouard` |
+| Bruno Retailleau      | LR                 | 3,90 %  | 10 | `retailleau-bruno` |
+| Gabriel Attal         | Renaissance        | 3,75 %  | 10 | `attal-gabriel` |
+| Éric Zemmour          | Reconquête         | 3,05 %  | 11 | `zemmour-eric` |
+| Teddy Riner           | sans étiquette     | 2,06 %  | 8 | fiche en attente (`riner-teddy`) : ni programme ni site de campagne au 2026-12-12 (README) |
+| Marine Tondelier      | Les Écologistes    | 2,05 %  | 11 | `tondelier-marine` ; sortie prévue après le vote des adhérents (10 – 13 déc.) sur l'accord avec LFI |
+| Dominique de Villepin | La France humaniste | 2,00 % | 7 | `villepin-dominique` |
 
-Autres candidats testés : Nicolas Dupont-Aignan 1,67 % (9 sondages), Fabien Roussel 1,56 % (9), Natacha Polony
-1,5 % (2), François Asselineau 1,5 % (1), Nathalie Arthaud 0,78 % (9). Delphine Batho n'est testée dans aucun.
+Autres candidats testés : Nicolas Dupont-Aignan 1,59 % (11 sondages), Fabien Roussel 1,55 % (11), François Asselineau
+1,5 % (1), Natacha Polony 1,25 % (4), Nathalie Arthaud 0,75 % (10). Delphine Batho n'est testée dans aucun.
 
 ## Non inclus à ce jour
 
