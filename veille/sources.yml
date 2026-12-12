@@ -207,6 +207,14 @@
   categorie: campagne
   candidats: [philippe-edouard]
 
+- id: retailleau-programme
+  nom: Bruno Retailleau — projet
+  type: programme
+  url: https://www.avecretailleau.fr/projet
+  prefixes: [/projet]   # ajouté le 2026-12-12 (programme_url de la fiche) ; livrets PDF sous /api/media/file/
+  categorie: campagne
+  candidats: [retailleau-bruno]
+
 - id: ruffin-programme
   nom: François Ruffin — cahiers de campagne
   type: programme
