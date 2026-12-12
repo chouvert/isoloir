@@ -17,6 +17,7 @@ Le détail et les sources de chaque position sont dans les fiches.
 - **Q-social-smic** : Revalorisation du SMIC au-delà de l'indexation légale ?
 - **Q-social-chomage** : Évolution des règles d'indemnisation du chômage ?
 - **Q-social-logement** : Mesures principales sur le logement ?
+- **Q-social-famille** : Politique familiale (allocations, fiscalité des familles, congés après une naissance, garde des jeunes enfants) ?
 
 | question | attal-gabriel | batho-delphine | dupont-aignan-nicolas | glucksmann-raphael | le-pen-marine | lisnard-david | melenchon-jean-luc | philippe-edouard | retailleau-bruno | roussel-fabien | ruffin-francois | tondelier-marine | villepin-dominique | zemmour-eric |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -24,6 +25,7 @@ Le détail et les sources de chaque position sont dans les fiches.
 | Q-social-smic | pas de position | pas de position | nuancé | pas de position | pas de position | pas de position | pour | pas de position | pas de position | pas de position | pour | pour | nuancé | pas de position |
 | Q-social-chomage | reprise de la réforme de 2024 | pas de position | pas de position | pas de position | pas de position | pas de position | abrogation des réformes récentes | réduction de la durée d'indemnisation | réduction de la durée et du montant de certaines indemnités | pas de position | pas de position | abrogation des réformes récentes, indexation des allocations | sécurité sociale professionnelle | pas de position |
 | Q-social-logement | relance de la construction | isolation des logements face aux canicules, sans chiffrage | baisse des droits sur l'achat, suppression du seuil de DPE | pas de position | « priorité nationale » et assouplissement des règles d'urbanisme | suppression de l'obligation SRU, révision du ZAN | construction de logements publics | aide aux familles | assouplissement des règles d'urbanisme et de location | construction plutôt que priorité nationale ; TVA sur l'énergie à 5,5 % | production publique, encadrement des loyers, rénovation | encadrement des loyers, logement social et rénovation | 500 000 logements par an | pas de position |
+| Q-social-famille | 1 000 € par nouveau-né, garde d'enfant, parents seuls | pas de position | capital de naissance pour la retraite | statut des familles monoparentales | pas de position | allocations, déplafonnement du quotient familial, accueil, logement | hausse des allocations familiales, service public de la petite enfance | allocation unique dès le premier enfant, prêt à taux zéro, temps partiel après la naissance | allocation unique remplaçant 12 aides, dès le premier enfant, congé de naissance de six mois | pas de position | pas de position | même allocation dès le premier enfant, congés de naissance égaux, petite enfance, statut des familles monoparentales | service public de la petite enfance, statut des familles monoparentales | pas de position |
 
 ## Dilemmes du thème
 
