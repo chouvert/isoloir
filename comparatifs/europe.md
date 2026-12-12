@@ -1,6 +1,6 @@
 ---
 theme: europe
-derniere_maj: 2026-12-05
+derniere_maj: 2026-12-12
 ---
 
 <!-- Fichier généré par `npm run comparatifs` à partir des fiches candidats : ne pas modifier à la main. -->
@@ -66,7 +66,7 @@ Le détail et les sources de chaque position sont dans les fiches.
 | Marine Le Pen | europe-01 | Réduire la contribution nette de la France au budget de l'UE | chiffres divergents selon les comptes rendus : « 9 milliards d'euros sur notre contribution » (parti : Jordan Bardella, président du RN, Public Sénat), −8,9 Md€ nets (AFP), contribution nette ramenée à 5 Md€ (Brussels Signal) ; plafonnement à 5 Md€ promis au meeting d'Orléans (2026-10-25, selon la SRF citée par Brussels Signal) | — |
 | Marine Le Pen | europe-04 | Ukraine : maintenir l'aide financière six mois après l'élection puis l'arrêter ; poursuivre la formation des soldats et l'aide militaire | aide financière estimée par la candidate à 6 Md€/an | — |
 | David Lisnard | europe-04 | Défense : l'État doit couper « ses dépenses inutiles pour mieux investir dans la sécurité, la justice et la défense » (2026-10-23) ; « Nous devons rester alliés des États-Unis sans nous aligner sur toutes leurs positions » ; après « Les impasses des projets franco-allemands d’avion de combat et de char du futur », partir « des besoins militaires et des intérêts industriels pour bâtir des coopérations solides » (2026-10-15) | aucun objectif chiffré | — |
-| Bruno Retailleau | europe-04 | Réduire l'aide au développement | inclus dans 23 Md€ cumulés de fins ou réductions de programmes (non annuel) | — |
+| Bruno Retailleau | europe-04 | Réduire l'aide au développement | 3,5 Md€ en 2032 (« Coopération », fiches presse) | — |
 | Dominique de Villepin | europe-01 | « Pérenniser l'effort de la Loi de Programmation Militaire » et préparer la LPM 2031-2036 « visant les 3,5 % du PIB consacrés à la défense », conditionnée à la croissance et à la crédibilité des comptes publics (P. 50) | non chiffré | — |
 | Dominique de Villepin | europe-02 | « Conclure un Pacte de souveraineté européen pour créer un conseil de sécurité européen » avec l'Allemagne, l'Espagne, l'Italie et la Pologne, votant en commun sur les enjeux de souveraineté (P. 87) | non chiffré | — |
 | Dominique de Villepin | europe-03 | « Réformer l'Organisation du Traité de l'Atlantique Nord pour y inscrire un pilier de défense » européen, avec un état-major européen (P. 88) | non chiffré | — |

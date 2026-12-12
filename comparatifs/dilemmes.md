@@ -1,5 +1,5 @@
 ---
-derniere_maj: 2026-12-05
+derniere_maj: 2026-12-12
 ---
 
 <!-- Fichier généré par `npm run comparatifs` à partir des fiches candidats : ne pas modifier à la main. -->
@@ -21,12 +21,12 @@ Ces réponses alimentent le calcul de proximité (`referentiel/methode-proximite
 | D-env-electricite | A | D | A | C | A | A | B | A | A | pas de position | D | D | C | A |
 | D-env-rythme | A | A | D | B | D | D | B | pas de position | D | D | B | B | A | D |
 | D-secu-budget | B | pas de position | C | pas de position | pas de position | A | D | B | B | A | pas de position | A | C | B |
-| D-immig-travail | A | pas de position | C | B | aucune | A | B | A | pas de position | pas de position | B | B | pas de position | aucune |
+| D-immig-travail | A | pas de position | C | B | aucune | A | B | A | A | pas de position | B | B | C | aucune |
 | D-europe-regles | B | pas de position | D | pas de position | D | C | D | pas de position | C | pas de position | B | B | B | D |
 | D-europe-defense | A | B | A | B | D | A | D | A | pas de position | D | B | B | A | pas de position |
 | D-educ-niveau | B | pas de position | B | B | B | C | A | B | B | A | pas de position | A | B | D |
 | D-sante-deserts | pas de position | pas de position | B | pas de position | pas de position | B | A | A | pas de position | pas de position | pas de position | A | D | C |
-| D-instit-participation | D | pas de position | A | C | B | A | A | pas de position | A | pas de position | A | A | A | pas de position |
+| D-instit-participation | D | pas de position | A | B | B | A | A | aucune | A | pas de position | A | A | A | pas de position |
 
 ## Couverture par candidat
 
@@ -39,12 +39,12 @@ Ces réponses alimentent le calcul de proximité (`referentiel/methode-proximite
 | Marine Le Pen | 9 | 1 | 3 |
 | David Lisnard | 12 | 1 | 0 |
 | Jean-Luc Mélenchon | 13 | 0 | 0 |
-| Édouard Philippe | 10 | 0 | 3 |
-| Bruno Retailleau | 10 | 0 | 3 |
+| Édouard Philippe | 10 | 1 | 2 |
+| Bruno Retailleau | 11 | 0 | 2 |
 | Fabien Roussel | 5 | 0 | 8 |
 | François Ruffin | 8 | 0 | 5 |
 | Marine Tondelier | 13 | 0 | 0 |
-| Dominique de Villepin | 12 | 0 | 1 |
+| Dominique de Villepin | 13 | 0 | 0 |
 | Éric Zemmour | 9 | 1 | 3 |
 
 ## Économie & fiscalité
@@ -131,12 +131,12 @@ Ces réponses alimentent le calcul de proximité (`referentiel/methode-proximite
 
 > Certains secteurs manquent de main-d'œuvre (bâtiment, restauration, soins). Quelle réponse privilégier ?
 
-- **A** — Faciliter l'immigration de travail dans ces métiers : Attal, Lisnard, Philippe
+- **A** — Faciliter l'immigration de travail dans ces métiers : Attal, Lisnard, Philippe, Retailleau
 - **B** — Régulariser les travailleurs sans titre de séjour déjà en emploi : Glucksmann, Mélenchon, Ruffin, Tondelier
-- **C** — Former et orienter en priorité les demandeurs d'emploi vers ces métiers : Dupont-Aignan
+- **C** — Former et orienter en priorité les demandeurs d'emploi vers ces métiers : Dupont-Aignan, de Villepin
 - **D** — Augmenter les salaires dans ces métiers pour attirer des candidats : —
 - *aucune* : Le Pen, Zemmour
-- *pas de position* : Batho, Retailleau, Roussel, de Villepin
+- *pas de position* : Batho, Roussel
 
 ## Europe & international
 
@@ -191,7 +191,8 @@ Ces réponses alimentent le calcul de proximité (`referentiel/methode-proximite
 > Pour que les citoyens pèsent davantage sur les décisions, quelle réforme privilégier ?
 
 - **A** — Créer un référendum d'initiative citoyenne : Dupont-Aignan, Lisnard, Mélenchon, Retailleau, Ruffin, Tondelier, de Villepin
-- **B** — Introduire la proportionnelle aux élections législatives : Le Pen
-- **C** — Généraliser les conventions de citoyens tirés au sort : Glucksmann
+- **B** — Introduire la proportionnelle aux élections législatives : Glucksmann, Le Pen
+- **C** — Généraliser les conventions de citoyens tirés au sort : —
 - **D** — Garder les institutions actuelles et en améliorer le fonctionnement : Attal
-- *pas de position* : Batho, Philippe, Roussel, Zemmour
+- *aucune* : Philippe
+- *pas de position* : Batho, Roussel, Zemmour

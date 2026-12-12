@@ -1,6 +1,6 @@
 ---
 theme: instit
-derniere_maj: 2026-12-05
+derniere_maj: 2026-12-12
 ---
 
 <!-- Fichier généré par `npm run comparatifs` à partir des fiches candidats : ne pas modifier à la main. -->
@@ -19,25 +19,26 @@ Le détail et les sources de chaque position sont dans les fiches.
 
 | question | attal-gabriel | batho-delphine | dupont-aignan-nicolas | glucksmann-raphael | le-pen-marine | lisnard-david | melenchon-jean-luc | philippe-edouard | retailleau-bruno | roussel-fabien | ruffin-francois | tondelier-marine | villepin-dominique | zemmour-eric |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Q-instit-scrutin | pas de position | pas de position | pas de position | pas de position | pour | pas de position | pour | pas de position | pas de position | pas de position | pas de position | pour | pas de position | pas de position |
-| Q-instit-referend | extension : référendums réguliers | pas de position | RIC à un million de signatures, RIC constituant | pas de position | référendums à l'initiative du président | extension, dont référendum d'initiative populaire | RIC | recours ponctuel | extension du champ du référendum | pas de position | extension : RIC et référendums sur des mesures de la Convention citoyenne pour le climat | extension : RIC propositionnel ou abrogatif | référendum citoyen, référendums réguliers | référendum sur l'immigration |
-| Q-instit-constit | règle d'or budgétaire | abolition du présidentialisme ; principe d'habitabilité dans la Constitution | primauté du droit national, réduction du Parlement, vote blanc | « République écologique » | révision par référendum (article 11) | septennat, référendum, contrôle de constitutionnalité, provinces | nouvelle Constitution | règle d'or budgétaire | référendum, règle d'or, principe de précaution, « bouclier constitutionnel » | pas de position | révisions ciblées | nouvelle Constitution | droits sociaux et neutralité carbone dans la Constitution | primauté du droit national (article 55) |
+| Q-instit-scrutin | pas de position | pas de position | pas de position | pour | pour | pas de position | pour | pas de position | pas de position | pas de position | pas de position | pour | pas de position | pas de position |
+| Q-instit-referend | extension : référendums réguliers | pas de position | RIC à un million de signatures, RIC constituant | extension (référendum d'initiative citoyenne et délibératif) | référendums à l'initiative du président | extension, dont référendum d'initiative populaire | RIC | votations annuelles ; recours ponctuel | extension du champ du référendum | pas de position | extension : RIC et référendums sur des mesures de la Convention citoyenne pour le climat | extension : RIC propositionnel ou abrogatif | référendum citoyen, référendums réguliers | référendum sur l'immigration |
+| Q-instit-constit | règle d'or budgétaire ; moins de parlementaires | abolition du présidentialisme ; principe d'habitabilité dans la Constitution | primauté du droit national, réduction du Parlement, vote blanc | « République écologique » ; vote de confiance, censure constructive, fin du 49.3 | révision par référendum (article 11) | septennat, référendum, contrôle de constitutionnalité, provinces | nouvelle Constitution | règle d'or budgétaire ; article 11 bis | référendum, règle d'or, principe de précaution, « bouclier constitutionnel » | pas de position | révisions ciblées | nouvelle Constitution | droits sociaux et neutralité carbone dans la Constitution | primauté du droit national (article 55) |
 
 ## Dilemmes du thème
 
 | dilemme | attal-gabriel | batho-delphine | dupont-aignan-nicolas | glucksmann-raphael | le-pen-marine | lisnard-david | melenchon-jean-luc | philippe-edouard | retailleau-bruno | roussel-fabien | ruffin-francois | tondelier-marine | villepin-dominique | zemmour-eric |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| D-instit-participation | D | pas de position | A | C | B | A | A | pas de position | A | pas de position | A | A | A | pas de position |
+| D-instit-participation | D | pas de position | A | B | B | A | A | aucune | A | pas de position | A | A | A | pas de position |
 
 ### D-instit-participation
 
 > Pour que les citoyens pèsent davantage sur les décisions, quelle réforme privilégier ?
 
 - **A** — Créer un référendum d'initiative citoyenne : Dupont-Aignan, Lisnard, Mélenchon, Retailleau, Ruffin, Tondelier, de Villepin
-- **B** — Introduire la proportionnelle aux élections législatives : Le Pen
-- **C** — Généraliser les conventions de citoyens tirés au sort : Glucksmann
+- **B** — Introduire la proportionnelle aux élections législatives : Glucksmann, Le Pen
+- **C** — Généraliser les conventions de citoyens tirés au sort : —
 - **D** — Garder les institutions actuelles et en améliorer le fonctionnement : Attal
-- *pas de position* : Batho, Philippe, Roussel, Zemmour
+- *aucune* : Philippe
+- *pas de position* : Batho, Roussel, Zemmour
 
 ## Coûts des propositions du thème
 
