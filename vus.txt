@@ -6,6 +6,7 @@ https://attalpresident.fr/actualites/gabriel-attal-bfm-tv-seule-primaire-peut-pe
 https://attalpresident.fr/actualites/gabriel-attal-bretagne-deux-jours-rencontre-territoire
 https://attalpresident.fr/actualites/gabriel-attal-dans-le-parisien-rassemblement-jeunesse-et-dette
 https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges
+https://attalpresident.fr/actualites/gabriel-attal-empreintes-le-figaro
 https://attalpresident.fr/actualites/gabriel-attal-en-meeting-a-lyon-un-pacte-pour-la-jeunesse
 https://attalpresident.fr/actualites/gabriel-attal-face-aux-lyceens-il-faut-un-president-qui-comprenne-la-jeunesse
 https://attalpresident.fr/actualites/gabriel-attal-federation-francaise-du-batiment-nation-de-proprietaires
@@ -16,6 +17,7 @@ https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia
 https://attalpresident.fr/actualites/gabriel-attal-grande-primaire-rassembler-democrates-face-extremes
 https://attalpresident.fr/actualites/gabriel-attal-granville-coeur-militants-extreme-gauche
 https://attalpresident.fr/actualites/gabriel-attal-granville-commercants
+https://attalpresident.fr/actualites/gabriel-attal-hec-debats-etudiants
 https://attalpresident.fr/actualites/gabriel-attal-heure-de-verite-temps-d-avance-france
 https://attalpresident.fr/actualites/gabriel-attal-hommage-ginette-kolinka
 https://attalpresident.fr/actualites/gabriel-attal-justice-violences-sexuelles-enfants
@@ -135,6 +137,7 @@ https://attalpresident.fr/programme/mesures/depistage-adapte-au-risque
 https://attalpresident.fr/programme/mesures/depistage-cancer-du-poumon
 https://attalpresident.fr/programme/mesures/depistage-cancer-equipe-de-soins
 https://attalpresident.fr/programme/mesures/depistage-pfas-captages
+https://attalpresident.fr/programme/mesures/deux-ans-sans-impot-plus-value-immobiliere
 https://attalpresident.fr/programme/mesures/diagnostic-preimplantatoire-aneuploidies-dpi-a
 https://attalpresident.fr/programme/mesures/dissoudre-plus-vite-associations-hostiles-republique
 https://attalpresident.fr/programme/mesures/diviser-par-deux-accidents-du-travail
@@ -167,10 +170,12 @@ https://attalpresident.fr/programme/mesures/fiscalite-assurance-vie-stable
 https://attalpresident.fr/programme/mesures/fiscalite-portage-foncier
 https://attalpresident.fr/programme/mesures/fonds-investissement-defense
 https://attalpresident.fr/programme/mesures/former-200000-professionnels-petite-enfance
+https://attalpresident.fr/programme/mesures/former-hauts-fonctionnaires-realites-ultramarines
 https://attalpresident.fr/programme/mesures/former-professeurs-neutralite-politique
 https://attalpresident.fr/programme/mesures/former-tous-enseignants-ia
 https://attalpresident.fr/programme/mesures/former-tous-francais-ia
 https://attalpresident.fr/programme/mesures/fusion-nucleaire-europe
+https://attalpresident.fr/programme/mesures/garantie-universelle-des-loyers
 https://attalpresident.fr/programme/mesures/horaires-adaptes-vie-de-famille
 https://attalpresident.fr/programme/mesures/ia-savoirs-fondamentaux
 https://attalpresident.fr/programme/mesures/ia-souveraine-policiers-hors-des-bureaux
@@ -194,6 +199,7 @@ https://attalpresident.fr/programme/mesures/matieres-premieres-diplomatie
 https://attalpresident.fr/programme/mesures/methode-singapour
 https://attalpresident.fr/programme/mesures/mille-euros-par-nouveau-ne
 https://attalpresident.fr/programme/mesures/ministere-de-l-eau
+https://attalpresident.fr/programme/mesures/ministre-d-etat-charge-des-outre-mer
 https://attalpresident.fr/programme/mesures/moins-d-echelons-chefs-de-terrain
 https://attalpresident.fr/programme/mesures/mois-engagement-civique-jeunes
 https://attalpresident.fr/programme/mesures/operations-coup-de-poing-frontieres-ports-aeroports
@@ -268,8 +274,10 @@ https://attalpresident.fr/programme/mesures/schengen-aucune-regularisation-massi
 https://attalpresident.fr/programme/mesures/semaine-quatre-jours
 https://attalpresident.fr/programme/mesures/simplifier-forages-geothermiques
 https://attalpresident.fr/programme/mesures/simplifier-label-rge-artisans
+https://attalpresident.fr/programme/mesures/simplifier-normes-de-construction
 https://attalpresident.fr/programme/mesures/stabilite-prix-electricite
 https://attalpresident.fr/programme/mesures/statut-auto-tpe
+https://attalpresident.fr/programme/mesures/statut-du-bailleur-prive
 https://attalpresident.fr/programme/mesures/statut-psychologues-mon-soutien-psy
 https://attalpresident.fr/programme/mesures/suppression-juge-application-peines
 https://attalpresident.fr/programme/mesures/supprimer-juge-application-peines
@@ -422,6 +430,7 @@ https://lafranceinsoumise.fr/2026/12/09/apres-le-fiasco-a69-le-gouvernement-pers
 https://lafranceinsoumise.fr/2026/12/10/extension-de-roissy-le-gouvernement-choisit-les-avions-plutot-que-le-climat
 https://lafranceinsoumise.fr/2026/12/10/mayotte-soutenir-les-eleves-nest-pas-une-faute-non-a-la-sanction-de-lenseignante-mobilisee
 https://lafranceinsoumise.fr/2026/12/11/onu-la-france-ne-doit-pas-soutenir-la-candidature-de-lana-nusseibeh
+https://lafranceinsoumise.fr/2026/12/13/la-france-insoumise-salue-le-choix-historique-des-ecologistes-pour-2027
 https://lcp.fr/actualites
 https://lcp.fr/actualites/100000-boursiers-de-plus-60000-places-supplementaires-dans-le-superieur-le-plan-de
 https://lcp.fr/actualites/17-octobre-dans-cet-echec-il-y-a-des-reussites-estime-le-prefet-de-police-de-paris
@@ -616,6 +625,7 @@ https://lcp.fr/actualites/presidentielle-2027-jusqu-a-quand-les-dates-de-l-elect
 https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et
 https://lcp.fr/actualites/presidentielle-2027-l-ukraine-ce-n-est-pas-notre-guerre-declare-teddy-riner-445612
 https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932
+https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france
 https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-votent-jusqu-a-dimanche-pour-valider-l-accord-avec
 https://lcp.fr/actualites/presidentielle-2027-malgre-les-critiques-le-gouvernement-maintient-a-ce-stade-le-second
 https://lcp.fr/actualites/presidentielle-2027-marc-fesneau-plaide-pour-une-primaire-large-de-bruno-retailleau-a
@@ -819,6 +829,7 @@ https://lesecologistes.fr/posts/46QFuzVgUpeoYU0JV8lihB/l-europe-qu-il-nous-faut
 https://lesecologistes.fr/posts/4b3Vl4nRDOZk4nuMvI4eKa/nos-propositions-pour-un-travail-emancipateur-ecologique-et-democratique
 https://lesecologistes.fr/posts/4v4F2io2Hm9HATnDcH1FIk/violences-sexistes-et-sexuelles-a-l-hopital-les-internes-et-etudiantoes-en-sante-doivent-etre-proteges
 https://lesecologistes.fr/posts/51XJQ45dCDdjCt2GXxBPkr/midterms-une-defaite-de-l-extreme-droite-et-un-renouveau-politique-aux-etats-unis
+https://lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise
 https://lesecologistes.fr/posts/5M6yhArgCKTJjvPNACI2U9/prix-sakharov-2026-a-la-cpi-defendre-la-justice-internationale-c-est-refuser-l-impunite-des-puissants
 https://lesecologistes.fr/posts/5RR4osi6bTrxBHJCioXqfG/soutien-a-sandrine-rousseau-aymeric-caron-assa-traore-et-david-guiraud
 https://lesecologistes.fr/posts/5ZbnEgSZj2eKDWDcKD9gTK/bien-manger-ne-doit-pas-etre-un-luxe
@@ -1097,6 +1108,8 @@ https://republicains.fr/politique-de-confidentialite
 https://republicains.fr/qui-sommes-nous
 https://www.avecretailleau.fr/projet
 https://www.avecretailleau.fr/projet/mesure/equiper-les-entreprises-francaises-en-intelligence
+https://www.avecretailleau.fr/projet/theme/immigration
+https://www.avecretailleau.fr/projet/theme/institutions
 https://www.commission-des-sondages.fr/hist/communiques/index.htm
 https://www.commission-des-sondages.fr/medias/dossiers/view/2016
 https://www.commission-des-sondages.fr/medias/dossiers/view/2017
@@ -1737,6 +1750,7 @@ https://www.franceinfo.fr/monde/espagne
 https://www.franceinfo.fr/monde/europe
 https://www.franceinfo.fr/monde/europe/allemagne
 https://www.franceinfo.fr/monde/europe/belgique
+https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie
 https://www.franceinfo.fr/monde/europe/la-grande-bretagne-et-l-ue
 https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine
 https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-la-russie-estime-que-la-presence-de-soldats-francais-sur-le-terrain-equivaut-a-une-participation-directe-au-conflit_8286344.html
@@ -2306,6 +2320,7 @@ https://www.lagazettefrance.fr/article/a-gauchy-la-nuit-de-l-orientation-pour-ai
 https://www.lagazettefrance.fr/article/a-laon-l-orgue-de-la-cathedrale-se-trouve-au-c-ur-d-un-vaste-programme-de-restauration
 https://www.lagazettefrance.fr/article/a-macon-le-departement-rend-hommage-a-74-agents-partis-a-la-retraite
 https://www.lagazettefrance.fr/article/a-maisnieres-en-vimeu-marche-trail-et-vtt-au-programme-du-telethon
+https://www.lagazettefrance.fr/article/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron
 https://www.lagazettefrance.fr/article/a-metz-la-cci-moselle-transfere-une-partie-de-ses-equipes-avenue-foch
 https://www.lagazettefrance.fr/article/a-metz-le-centre-commercial-muse-se-prepare-a-faire-vivre-la-magie-de-noel
 https://www.lagazettefrance.fr/article/a-metz-les-associations-sensibilisent-aux-gestes-qui-sauvent-jusqu-au-23-decembre
@@ -2371,6 +2386,7 @@ https://www.lagazettefrance.fr/article/armada-de-rouen-2027-une-neuvieme-edition
 https://www.lagazettefrance.fr/article/arras-et-les-7-vallees-cles-en-main-pour-le-grand-plan-d-electrification
 https://www.lagazettefrance.fr/article/artfx-ouvre-ses-admissions-pour-la-rentree-2027-et-presente-les-courts-metrages-de-sa-derniere-promotion
 https://www.lagazettefrance.fr/article/artisans-d-art-des-rencontres-fructueuses
+https://www.lagazettefrance.fr/article/atlantic-investit-140-millions-d-euros-dans-une-usine-de-pompes-a-chaleur-en-saone-et-loire
 https://www.lagazettefrance.fr/article/attendu-aux-antilles-macron-reconnait-un-bilan-pas-a-la-hauteur
 https://www.lagazettefrance.fr/article/au-havre-alceane-engage-la-renovation-de-566-logements-pour-25-6-millions-d-euros
 https://www.lagazettefrance.fr/article/au-havre-l-armateur-newtowt-devient-anemos-et-poursuit-le-fret-a-la-voile
@@ -2682,6 +2698,7 @@ https://www.lagazettefrance.fr/article/la-maison-paix-dieu-revient-a-lille-pour-
 https://www.lagazettefrance.fr/article/la-marque-savoir-faire-100-cote-d-or-depasse-les-550-agrees
 https://www.lagazettefrance.fr/article/la-meurthe-et-moselle-mise-sur-duoday-pour-stimuler-l-entrepreneuriat-et-l-emploi-inclusif
 https://www.lagazettefrance.fr/article/la-meurthe-et-moselle-soutient-les-missions-locales-face-aux-baisses-de-subventions
+https://www.lagazettefrance.fr/article/la-miss-nord-pas-de-calais-shana-mendes-devient-a-19-ans-miss-france-2027
 https://www.lagazettefrance.fr/article/la-mission-locale-de-dijon-alerte-sur-la-baisse-potentielle-des-financements-de-l-etat
 https://www.lagazettefrance.fr/article/la-nouvelle-vie-de-l-hotel-cosmos-a-contrexeville
 https://www.lagazettefrance.fr/article/la-paralysie-budgetaire-guette-a-nouveau-les-etats-unis
@@ -2728,6 +2745,7 @@ https://www.lagazettefrance.fr/article/le-garage-solidaire-de-lorraine-lance-la-
 https://www.lagazettefrance.fr/article/le-geant-chinois-huawei-reconnu-coupable-de-vol-de-secrets-industriels-aux-etats-unis
 https://www.lagazettefrance.fr/article/le-gouvernement-abaisse-sa-prevision-de-croissance-a-0-2-en-2026-et-0-5-en-2027-lescure
 https://www.lagazettefrance.fr/article/le-grand-est-a-inaugure-son-premier-monde-regional-forindustrie-a-jarny
+https://www.lagazettefrance.fr/article/le-groupe-bordet-developpe-de-nouveaux-usages-du-carbone-vegetal
 https://www.lagazettefrance.fr/article/le-groupe-rouennais-matmut-lance-sa-filiale-de-reassurance-en-janvier-2027
 https://www.lagazettefrance.fr/article/le-havre-25-entreprises-reunies-autour-du-velo-professionnel
 https://www.lagazettefrance.fr/article/le-havre-alceane-signe-la-charte-xpfr-pour-renforcer-l-insertion-professionnelle-des-jeunes
@@ -2738,6 +2756,7 @@ https://www.lagazettefrance.fr/article/le-havre-une-conference-sur-les-enjeux-ge
 https://www.lagazettefrance.fr/article/le-medef-71-lance-son-comex-40-pour-rapprocher-les-jeunes-entrepreneurs
 https://www.lagazettefrance.fr/article/le-medef-saone-et-loire-a-bruxelles-pour-mieux-comprendre-les-enjeux-europeens
 https://www.lagazettefrance.fr/article/le-musee-de-picardie-prepare-un-parcours-renouvele-de-ses-collections
+https://www.lagazettefrance.fr/article/le-nouveau-parcours-au-musee-de-picardie-met-en-lumiere-le-travail-des-restaurateurs
 https://www.lagazettefrance.fr/article/le-parc-eolien-dieppe-le-treport-debloque-500-000-euros-pour-soutenir-les-projets-locaux
 https://www.lagazettefrance.fr/article/le-patron-du-medef-salue-la-philosophie-liberale-de-david-lisnard
 https://www.lagazettefrance.fr/article/le-pen-affirme-que-sa-reforme-des-retraites-sera-engagee-des-son-arrivee-au-pouvoir-et-sera-appliquee-au-1er-janvier-2028
@@ -2862,6 +2881,7 @@ https://www.lagazettefrance.fr/article/muse-fete-ses-9-ans-a-metz-voici-les-anim
 https://www.lagazettefrance.fr/article/nancy-fanny-taillandier-recoit-le-prix-metropolitain-du-reseau-stan-2026-le-15-decembre
 https://www.lagazettefrance.fr/article/nancy-lyne-ragot-remporte-le-prix-de-l-engagement-etudiant-2026-de-la-fondation-id-lorraine
 https://www.lagazettefrance.fr/article/nathalie-koenders-succede-a-francois-rebsamen-a-la-presidence-de-dijon-metropole
+https://www.lagazettefrance.fr/article/nimes-une-marche-non-autorisee-pour-valentin-rassemble-des-centaines-de-personnes
 https://www.lagazettefrance.fr/article/nimesis-la-pepite-mosellane-du-spatial-ouvre-son-capital-au-grand-public
 https://www.lagazettefrance.fr/article/noel-2026-compiegne-propose-des-animations-et-lance-son-marche-d-artisans
 https://www.lagazettefrance.fr/article/noel-2026-les-commercants-de-meurthe-et-moselle-ripostent-face-au-recul-des-budgets
@@ -2922,12 +2942,15 @@ https://www.lagazettefrance.fr/article/pour-emmanuel-macron-une-regle-d-or-a-con
 https://www.lagazettefrance.fr/article/pour-l-acte-v-du-mouvement-social-samedi-des-mobilisations-aux-revendications-variees
 https://www.lagazettefrance.fr/article/pour-la-sortie-de-son-programme-melenchon-veut-faire-une-nouvelle-demonstration-de-force-au-bourget
 https://www.lagazettefrance.fr/article/pour-marine-le-pen-il-n-y-a-pas-de-discriminations-en-france
+https://www.lagazettefrance.fr/article/pour-ou-contre-un-ralliement-a-melenchon-les-ecologistes-dans-l-attente
+https://www.lagazettefrance.fr/article/pour-villepin-le-phenomene-lisnard-est-un-malentendu
 https://www.lagazettefrance.fr/article/premier-deplacement-de-campagne-de-riner-dans-un-hopital-de-saint-denis
 https://www.lagazettefrance.fr/article/premiere-mondiale-urgo-reussit-a-creer-de-la-peau-artificielle-vivante
 https://www.lagazettefrance.fr/article/pres-de-200-artistes-ouvrent-leurs-ateliers-dans-la-metropole-de-rouen
 https://www.lagazettefrance.fr/article/pres-de-50-ans-apres-la-mort-de-robert-boulin-le-corps-de-l-ancien-ministre-exhume-pour-etre-autopsie
 https://www.lagazettefrance.fr/article/presente-dans-12-pays-cette-entreprise-lorraine-teste-son-premier-magasin-a-thionville
 https://www.lagazettefrance.fr/article/presidentielle-2027-des-comites-avec-edouard-essaiment-en-moselle
+https://www.lagazettefrance.fr/article/presidentielle-apres-l-heure-de-verite-lisnard-compte-ses-troupes-a-lyon
 https://www.lagazettefrance.fr/article/presidentielle-edouard-philippe-et-ses-potes-de-droite
 https://www.lagazettefrance.fr/article/presidentielle-en-france-rsf-dresse-dix-priorites-pour-le-droit-a-l-information
 https://www.lagazettefrance.fr/article/presidentielle-en-recul-dans-les-sondages-philippe-mise-sur-un-projet-radical-et-serieux
@@ -3035,6 +3058,7 @@ https://www.lagazettefrance.fr/article/seine-maritime-un-nouveau-centre-de-radio
 https://www.lagazettefrance.fr/article/semaine-de-l-industrie-les-entreprises-de-seine-maritime-a-la-rencontre-du-public
 https://www.lagazettefrance.fr/article/sept-tonnes-de-cocaine-saisies-dans-l-atlantique-coup-majeur-porte-aux-narcotrafiquants-selon-macron
 https://www.lagazettefrance.fr/article/sergic-ouvre-sa-premiere-agence-regionale-dans-la-capitale-des-flandres
+https://www.lagazettefrance.fr/article/shana-mendes-miss-nord-pas-de-calais-elue-miss-france-2027
 https://www.lagazettefrance.fr/article/si-elle-est-elue-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-des-enquetes
 https://www.lagazettefrance.fr/article/six-semaines-apres-l-incendie-une-reprise-entre-joie-et-tension-au-lycee-mandela
 https://www.lagazettefrance.fr/article/six-viticulteurs-de-cote-d-or-en-lice-pour-le-trophee-jeunes-talents-du-gjpv
@@ -3057,6 +3081,7 @@ https://www.lagazettefrance.fr/article/tenir-la-barre-sans-s-epuiser-le-dojo-eco
 https://www.lagazettefrance.fr/article/toma-interim-s-implante-dans-l-espace-industriel-nord-d-amiens
 https://www.lagazettefrance.fr/article/tourisme-en-baie-de-somme-vers-un-bilan-2026-stable-et-des-projets-pour-reguler-les-flux
 https://www.lagazettefrance.fr/article/tourisme-la-metropole-de-rouen-confirme-son-attractivite-en-2026
+https://www.lagazettefrance.fr/article/tourisme-qui-sont-les-visiteurs-qui-choisissent-la-seine-maritime
 https://www.lagazettefrance.fr/article/transport-transmanche-p-o-ferries-devant-la-justice-francaise-pour-concurrence-deloyale
 https://www.lagazettefrance.fr/article/transports-le-maire-de-rouen-veut-revoir-le-versement-mobilite-dans-huit-territoires
 https://www.lagazettefrance.fr/article/tricea-invite-le-public-a-decouvrir-les-coulisses-du-tri
@@ -9757,6 +9782,7 @@ https://www.pourlecologie.fr/journal-de-campagne/lyon-innovation
 https://www.pourlecologie.fr/journal-de-campagne/mobilisation-5-novembre
 https://www.pourlecologie.fr/journal-de-campagne/nos-services-publics
 https://www.pourlecologie.fr/journal-de-campagne/panier-sain
+https://www.pourlecologie.fr/journal-de-campagne/pour-l-ecologie-pour-l-union
 https://www.pourlecologie.fr/journal-de-campagne/pour-une-culture-vivante
 https://www.pourlecologie.fr/journal-de-campagne/precarite-energetique
 https://www.pourlecologie.fr/journal-de-campagne/salon-made-in-france
@@ -9765,12 +9791,15 @@ https://www.pourlecologie.fr/journal-de-campagne/soutenir-kylian-mbappe
 https://www.pourlecologie.fr/journal-de-campagne/soutenir-kylian-mbappe-ae97n
 https://www.pourlecologie.fr/journal-de-campagne/trappes-debout
 https://www.pourlecologie.fr/journal-de-campagne?offset=1792658992504
+https://www.pourlecologie.fr/journal-de-campagne?offset=1792832495035
 https://www.pourlecologie.fr/la-campagne
 https://www.pourlecologie.fr/le-programme
 https://www.pourlecologie.fr/lelivre
 https://www.pourlecologie.fr/manifeste
 https://www.pourlecologie.fr/mes-publications
 https://www.pourlecologie.fr/mobilisation
+https://www.pourlecologie.fr/nos-propositions
+https://www.pourlecologie.fr/notre-campagne
 https://www.pourlecologie.fr/podcast-marine-tondelier-tenez-bon-nous-arrivons
 https://www.pourlecologie.fr/politique-confidentialite
 https://www.publicsenat.fr/Comite-dethique
@@ -9820,6 +9849,7 @@ https://www.publicsenat.fr/actualites/politique/budget-2027-sebastien-lecornu-ap
 https://www.publicsenat.fr/actualites/politique/budget-2027-sebastien-lecornu-pret-a-avoir-recours-au-49-3
 https://www.publicsenat.fr/actualites/politique/budget-2027-un-premier-round-de-negociations-avec-sebastien-lecornu-laisse-les-parlementaires-socialistes-sur-leur-faim
 https://www.publicsenat.fr/actualites/politique/budget-de-fin-de-gestion-pour-2026-le-senat-adopte-le-texte-qui-prevoit-des-credits-pour-les-agriculteurs-ou-pour-pallier-les-consequences-de-la-crise-au-moyen-orient
+https://www.publicsenat.fr/actualites/politique/budget-europeen-pourquoi-ca-bloque
 https://www.publicsenat.fr/actualites/politique/budget-hormis-les-5-de-deficit-et-la-stabilite-fiscale-tout-est-negociable-estime-le-porte-parole-du-gouvernement
 https://www.publicsenat.fr/actualites/politique/budget-jai-fait-mon-job-pour-faire-baisser-la-dette-estime-bruno-le-maire
 https://www.publicsenat.fr/actualites/politique/budget-le-rn-pourrait-ne-pas-censurer-le-gouvernement-en-cas-de-budget-reversible
@@ -9866,6 +9896,7 @@ https://www.publicsenat.fr/actualites/politique/hec-debats-public-senat-suivez-l
 https://www.publicsenat.fr/actualites/politique/heures-supplementaires-defiscalisees-mis-en-minorite-au-senat-le-gouvernement-veut-un-nouveau-vote
 https://www.publicsenat.fr/actualites/politique/il-est-lheure-de-tout-changer-au-bourget-lfi-met-en-scene-sa-nouvelle-france
 https://www.publicsenat.fr/actualites/politique/jai-toujours-eu-ce-reve-francais-pas-americain-hiba-tawaji
+https://www.publicsenat.fr/actualites/politique/je-ne-pense-pas-que-jean-luc-melenchon-soit-antisemite-marine-tondelier-defend-son-alliance-avec-lfi
 https://www.publicsenat.fr/actualites/politique/justice-le-senat-adopte-les-credits-en-hausse-la-gauche-denonce-le-manque-de-moyens-alloues-a-laide-juridictionnelle-et-a-la-mise-en-oeuvre-de-la-loi-integrale
 https://www.publicsenat.fr/actualites/politique/la-febrilite-est-de-leur-cote-pas-du-sien-sous-pression-du-camp-attal-et-retailleau-edouard-philippe-reste-droit-dans-ses-bottes-et-refuse-la-primaire
 https://www.publicsenat.fr/actualites/politique/la-fracture-raphael-glucksmann-la-construite-lui-meme-laccord-entre-les-ecologistes-et-lfi-complique-le-pari-du-candidat-ps-place-publique
@@ -9902,6 +9933,7 @@ https://www.publicsenat.fr/actualites/politique/pouvoir-dachat-sebastien-lecornu
 https://www.publicsenat.fr/actualites/politique/presidentielle-2027-adopter-les-codes-de-la-jeunesse-utiliser-tik-tok-na-rien-a-voir-avec-lidee-de-sadresser-a-la-jeunesse
 https://www.publicsenat.fr/actualites/politique/presidentielle-2027-arretez-de-jouer-avec-les-stylos-et-les-crayons-lance-jerome-durain-aux-candidats-qui-veulent-redecouper-la-carte-des-regions
 https://www.publicsenat.fr/actualites/politique/presidentielle-2027-avec-la-nouvelle-france-jean-luc-melenchon-fait-de-lecologie-la-cle-de-voute-de-son-programme
+https://www.publicsenat.fr/actualites/politique/presidentielle-2027-ca-fout-les-jetons-richard-gotainer
 https://www.publicsenat.fr/actualites/politique/presidentielle-2027-la-participation-deric-zemmour-flinguerait-la-primaire-estime-bruno-retailleau
 https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-calendrier-judiciaire-de-marine-le-pen-laisse-au-conseil-constitutionnel-le-soin-de-trancher-la-question-de-son-ineligibilite
 https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats
@@ -9912,6 +9944,7 @@ https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient
 https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique
 https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
 https://www.publicsenat.fr/actualites/politique/presidentielle-2027-teddy-riner-au-defi-de-transformer-son-capital-sympathie-en-capital-electoral
+https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon
 https://www.publicsenat.fr/actualites/politique/presidentielle-emmanuel-macron-estime-quil-battrait-marine-le-pen-sans-aucun-doute-sil-pouvait-se-presenter-en-2027-et-ouvre-la-porte-a-un-retour
 https://www.publicsenat.fr/actualites/politique/presidentielle-jai-mon-plan-qui-est-prevu-depuis-le-depart-de-facon-minutieuse-defend-david-lisnard
 https://www.publicsenat.fr/actualites/politique/presidentielle-les-candidats-pro-ukraine-cibles-par-plus-de-200-fake-news-en-cinq-mois-par-la-russie
@@ -9955,6 +9988,7 @@ https://www.publicsenat.fr/emission/bonjour-chez-vous/bonjour-chez-vous-26-12-03
 https://www.publicsenat.fr/emission/bonjour-chez-vous/colombe-brossel-il-y-a-des-propositions-sur-la-table-bravo-aux-lyceens-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/dominique-santoni-on-ne-peut-pas-vivre-plus-longtemps-et-travailler-moins-longtemps-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/edouard-philippe-peut-il-rebondir-e0
+https://www.publicsenat.fr/emission/bonjour-chez-vous/eric-coquerel-il-faut-arreter-ce-cirque-budgetaire-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/exclusif-le-rapport-du-senat-sur-laudiovisuel-public-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/frederique-puissat-il-faut-trouver-le-bon-equilibre-pour-ne-pas-casser-la-restauration-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/gerard-larcher-va-t-il-departager-les-candidats-du-bloc-central-e0
@@ -10023,6 +10057,8 @@ https://www.unenouvelleenergie.fr/event/afterwork-a-creon
 https://www.unenouvelleenergie.fr/event/afterwork-a-creon/calendar.ics
 https://www.unenouvelleenergie.fr/event/afterwork-a-marly-le-roi-2026-12-11
 https://www.unenouvelleenergie.fr/event/afterwork-a-marly-le-roi-2026-12-11/calendar.ics
+https://www.unenouvelleenergie.fr/event/afterwork-adherents-et-sympathisants-savines-le-lac-et-alentours-2026-12-14
+https://www.unenouvelleenergie.fr/event/afterwork-adherents-et-sympathisants-savines-le-lac-et-alentours-2026-12-14/calendar.ics
 https://www.unenouvelleenergie.fr/event/afterwork-adherents-ne-a-porto
 https://www.unenouvelleenergie.fr/event/afterwork-adherents-ne-a-porto/calendar.ics
 https://www.unenouvelleenergie.fr/event/afterwork-adherents-ne-thailande
@@ -10093,6 +10129,8 @@ https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-senegal-saly-
 https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-senegal-saly-portudal/calendar.ics
 https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-suisse-lausanne
 https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-suisse-lausanne/calendar.ics
+https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-tchequie-prague
+https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-tchequie-prague/calendar.ics
 https://www.unenouvelleenergie.fr/event/afterwork-poitiers-2026-12-10
 https://www.unenouvelleenergie.fr/event/afterwork-poitiers-2026-12-10/calendar.ics
 https://www.unenouvelleenergie.fr/event/aperitif-afterwork-des-adherents-a-vaux-sur-mer-2026-11-26
@@ -10125,6 +10163,8 @@ https://www.unenouvelleenergie.fr/event/diffusion-du-meeting-de-lyon-angers-2026
 https://www.unenouvelleenergie.fr/event/diffusion-du-meeting-de-lyon-angers-2026-12-13/calendar.ics
 https://www.unenouvelleenergie.fr/event/diffusion-meeting-de-david-lisnard-a-lyon-caen-2026-12-13
 https://www.unenouvelleenergie.fr/event/diffusion-meeting-de-david-lisnard-a-lyon-caen-2026-12-13/calendar.ics
+https://www.unenouvelleenergie.fr/event/entreprendre-dans-les-vosges-remunerer-recruter-et-transmettre-la-bresse-2026-12-14
+https://www.unenouvelleenergie.fr/event/entreprendre-dans-les-vosges-remunerer-recruter-et-transmettre-la-bresse-2026-12-14/calendar.ics
 https://www.unenouvelleenergie.fr/event/fan-zone-parisienne-pour-le-grand-meeting-de-david-lisnard-a-lyon-paris-2026-12-13
 https://www.unenouvelleenergie.fr/event/fan-zone-parisienne-pour-le-grand-meeting-de-david-lisnard-a-lyon-paris-2026-12-13/calendar.ics
 https://www.unenouvelleenergie.fr/event/foire-des-herolles-2026-11-29
@@ -10213,6 +10253,8 @@ https://www.unenouvelleenergie.fr/event/reunion-publique-secteur-de-moulins-moul
 https://www.unenouvelleenergie.fr/event/reunion-publique-secteur-de-moulins-moulins-yzeure-2026-12-07/calendar.ics
 https://www.unenouvelleenergie.fr/event/soiree-beaujolais-nouveau-nouvelle-energie-gironde-la-teste-de-buch
 https://www.unenouvelleenergie.fr/event/soiree-beaujolais-nouveau-nouvelle-energie-gironde-la-teste-de-buch/calendar.ics
+https://www.unenouvelleenergie.fr/event/soiree-de-lancement-nouvelle-energie-en-pologne-varsovie-2026-12-14
+https://www.unenouvelleenergie.fr/event/soiree-de-lancement-nouvelle-energie-en-pologne-varsovie-2026-12-14/calendar.ics
 https://www.unenouvelleenergie.fr/event/tour-de-la-gagne-angers
 https://www.unenouvelleenergie.fr/event/tour-de-la-gagne-angers/calendar.ics
 https://www.unenouvelleenergie.fr/event/tour-de-la-gagne-troyes
