@@ -49,7 +49,7 @@ est noté « refusé le AAAA-MM-JJ » dans la colonne décision et n'est plus pr
 | Effectifs de police et de gendarmerie | secu | 2026-S46 | Roussel, Glucksmann | D-secu-budget, Q-secu-effectifs | |
 | LBD et polices municipales | secu | 2026-S46 | Roussel | non couvert | |
 | Déserts médicaux : installation, délégation de tâches | sante | 2026-S46, 2026-S48 | Tondelier, Zemmour ; S48 : Philippe (semaine de solidarité, régulation en dernier recours) | D-sante-deserts, Q-sante-acces |  |
-| Retraites : âge, durée, capitalisation | social | 2026-S46, 2026-S47, 2026-S48, 2026-S50 | Philippe, Lisnard (S46) ; Le Pen (capitalisation obligatoire, départ de 60 à 62 ans), Philippe (livret du 2026-11-18), Lisnard (tribune non lue) (S47) ; S48 : Lisnard (tribune lue : capitalisation collective obligatoire), Attal (durée de cotisation plutôt qu'âge légal, page non lue) ; S50 : Retailleau (programme : mesures d'âge et capitalisation), Lisnard (capitalisation, environ 40 % des retraites à terme), Attal (moitié de l'intéressement vers l'épargne retraite, titre) | D-social-retraites, Q-social-retraite |  |
+| Retraites : âge, durée, capitalisation | social | 2026-S46, 2026-S47, 2026-S48, 2026-S50, 2026-S51 | Philippe, Lisnard (S46) ; Le Pen (capitalisation obligatoire, départ de 60 à 62 ans), Philippe (livret du 2026-11-18), Lisnard (tribune non lue) (S47) ; S48 : Lisnard (tribune lue : capitalisation collective obligatoire), Attal (durée de cotisation plutôt qu'âge légal, page non lue) ; S50 : Retailleau (programme : mesures d'âge et capitalisation), Lisnard (capitalisation, environ 40 % des retraites à terme), Attal (moitié de l'intéressement vers l'épargne retraite, titre) ; S51 : Lisnard (meeting de Lyon : étage de capitalisation « obligatoire et individuel », choix de l'âge de départ) | D-social-retraites, Q-social-retraite |  |
 | Gestion des retraites par les partenaires sociaux | social | 2026-S46 | Philippe | non couvert | |
 | Chômage et RSA, apprentissage | social | 2026-S46 | Philippe, Zemmour | D-social-chomage, Q-social-chomage | |
 | Congés et temps partiel après une naissance | social | 2026-S46 | Philippe | Q-social-famille | |
@@ -80,7 +80,7 @@ est noté « refusé le AAAA-MM-JJ » dans la colonne décision et n'est plus pr
 | Sortie de la PAC, prix agricoles garantis | env | 2026-S48 | Dupont-Aignan (parti) | non couvert | |
 | Conseil des territoires, pouvoir des élus locaux | instit | 2026-S48 | Glucksmann (article non lu), Attal (suppression d'un échelon) | D-instit-participation (en partie) | |
 | Taille du gouvernement | instit | 2026-S48 | Lisnard | non couvert | |
-| Naturalisation et nationalité non automatique | immig | 2026-S48 | Philippe | Q-immig-nation | |
+| Naturalisation et nationalité non automatique ; déchéance de nationalité | immig | 2026-S48, 2026-S51 | Philippe ; S51 : Lisnard (déchéance étendue aux crimes et délits graves et répétés des naturalisés récents, RTL et meeting de Lyon) | Q-immig-nation | |
 | Investissement des communes | eco | 2026-S48 | Roussel (article non lu) | non couvert | |
 | Reconnaissance de l'État de Palestine | europe | 2026-S49 | Le Pen (revenir sur la reconnaissance tant que le Hamas gouverne) | non couvert | |
 | Accession à la propriété et fiscalité immobilière (plus-values, statut du bailleur) | social | 2026-S49 | Attal (Fédération française du bâtiment) | Q-social-logement (en partie) | |
@@ -90,5 +90,5 @@ est noté « refusé le AAAA-MM-JJ » dans la colonne décision et n'est plus pr
 | Assurance maladie : mise en concurrence avec des assureurs | sante | 2026-S50 | Lisnard (libre choix « dès le premier euro » dans un panier de soins garanti, France 2) | non couvert | |
 | Immigration de travail : système à points, métiers en tension | immig | 2026-S50 | Retailleau (système à points, quotas, saisonniers), Villepin (contrats territoriaux sur les métiers en tension) | D-immig-travail | |
 | Libre choix de l'école, carte scolaire, financement par élève | educ | 2026-S50 | Lisnard (abrogation de la carte scolaire, crédit scolarité) | D-educ-niveau (en partie) | |
-| Violences sexuelles sur les enfants | secu | 2026-S50 | Attal (plan du 2026-12-11, page non lue) | non couvert | |
+| Violences sexuelles sur les enfants ; protection de l'enfance | secu | 2026-S50, 2026-S51 | Attal (plan du 2026-12-11, page non lue) ; S51 : Retailleau (thème « Protéger nos enfants » du 2026-12-15 : contrôle annuel des adultes au contact d'enfants, prévention du passage à l'acte, aide sociale à l'enfance) | non couvert | 2 candidats, un par semaine : déclencheur non atteint selon la lecture retenue (voir PR 2026-S51, « À arbitrer ») |
 | Laïcité (loi de 1905) | instit | 2026-S50 | Attal (vidéo du 2026-12-09, page non lue) | non couvert | |
