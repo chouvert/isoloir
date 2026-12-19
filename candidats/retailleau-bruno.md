@@ -6,10 +6,10 @@ famille_politique: droite
 statut: déclaré
 date_declaration: 2026-02-12
 programme_url: https://www.avecretailleau.fr/projet
-programme_version: « Mon projet pour la France » sur avecretailleau.fr (13 thèmes publiés sur 19, 144 mesures ; livrets de décembre 2025 à novembre 2026, pages « Retraites » du 2026-10-15 ; relevé du 2026-12-05) + déclarations de campagne
+programme_version: « Mon projet pour la France » sur avecretailleau.fr (14 thèmes publiés sur 20, 150 mesures au relevé du 2026-12-19, dont « Protéger nos enfants » le 2026-12-15 ; livrets de décembre 2025 à novembre 2026, pages « Retraites » du 2026-10-15 ; relevé du 2026-12-05) + déclarations de campagne
 programme_lu: partiel
 programme_lu_le: 2026-12-12
-derniere_maj: 2026-12-12
+derniere_maj: 2026-12-19
 ---
 
 # Bruno Retailleau
@@ -146,12 +146,14 @@ X du 2026-11-16 (centres de retour au Rwanda), réaction d'actualité ; pages «
 de publication inconnue ; présentation sur LCI le 2026-09-22, intervention non dédiée) ; livrets Manifeste et Éducation
 (septembre 2026), IA (juillet 2026), Électricité et Logement (mai 2026), Famille (avril 2026), Agriculture (février 2026),
 Travail (décembre 2025, avant la candidature) et visite au SPACE (septembre 2026), plus anciens que les trois retenus ;
-livret Entreprises, non daté. Anciens phares : eco-01 (maintenu), env-05 (SPACE) et social-07 (pouvoir d'achat, 2026-09-15). -->
+livret Entreprises, non daté. Anciens phares : eco-01 (maintenu), env-05 (SPACE) et social-07 (pouvoir d'achat, 2026-09-15).
+Mise à jour du 2026-12-19 : thème « Protéger nos enfants » (plan présenté le 2026-12-15) retenu en n° 1 ; eco-01 (plan
+d'économies, 2026-10-12) sort, devenu la quatrième annonce dédiée. Non retenu : l'entretien au Grand Continent (2026-12-14). -->
 | rang | proposition | motif | source |
 |------|-------------|-------|--------|
-| 1 | educ-06 | Annonce dédiée la plus récente : livret « Rendre à l’université sa grandeur » (novembre 2026), présenté dans un entretien à l'AFP rapporté le 2026-11-27 ; mesure principale : la première des « huit mesures », « Une orientation à l’entrée de chaque cycle », avec la sélection mise en avant par le titre de l'AFP | [livret « Rendre à l’université sa grandeur », novembre 2026](https://www.avecretailleau.fr/api/media/file/LR_Rendre%20%C3%A0%20luniversit%C3%A9%20sa%20grandeur.pdf) ; [La Gazette France (AFP), 2026-11-27](https://www.lagazettefrance.fr/article/suppression-de-parcoursup-durcissement-de-la-selection-retailleau-devoile-son-programme-pour-l-enseignement-superieur) |
-| 2 | immig-03 | Annonce dédiée : livret « Reprendre le contrôle de l’immigration » (novembre 2026, version du 11 novembre selon le nom du fichier) ; mesure principale : proposition 1, « Réduire les aides sociales accessibles aux étrangers » (cinq ans de séjour et de travail, premier poste chiffré : 3,6 Md€) | [livret « Reprendre le contrôle de l’immigration », novembre 2026](https://www.avecretailleau.fr/api/media/file/LR_Reprendre%20le%20contro%CC%82le%20de%20l'immigration%20v111126-3.pdf) |
-| 3 | eco-01 | Annonce dédiée : plan d'économies présenté en conférence de presse au siège des Républicains le 2026-10-12 (fiches presse « Comptes publics ») | [fiches presse « Rétablir l’ordre dans les comptes publics », 2026-10-12](https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20%281%29.pdf) ; [LCP (AFP), 2026-10-12](https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de) |
+| 1 | secu-07 | Annonce dédiée la plus récente : plan de protection de l'enfance présenté le 2026-12-15 et publié comme thème « Protéger nos enfants » (7 mesures) ; mesure principale : la première, « 100 % des adultes contrôlés chaque année. » | [mesure n° 144, mise à jour le 2026-12-15](https://www.avecretailleau.fr/projet/mesure/autour-de-l-ecole-100-des-adultes-controles-chaque-annee) ; [Enfance Jeunesse Infos, 2026-12-16](https://www.enfancejeunesseinfos.fr/aide-sociale-a-lenfance-bruno-retailleau-veut-en-finir-avec-une-loterie-territoriale/) |
+| 2 | educ-06 | Annonce dédiée : livret « Rendre à l’université sa grandeur » (novembre 2026), présenté dans un entretien à l'AFP rapporté le 2026-11-27 ; mesure principale : la première des « huit mesures », « Une orientation à l’entrée de chaque cycle », avec la sélection mise en avant par le titre de l'AFP | [livret « Rendre à l’université sa grandeur », novembre 2026](https://www.avecretailleau.fr/api/media/file/LR_Rendre%20%C3%A0%20luniversit%C3%A9%20sa%20grandeur.pdf) ; [La Gazette France (AFP), 2026-11-27](https://www.lagazettefrance.fr/article/suppression-de-parcoursup-durcissement-de-la-selection-retailleau-devoile-son-programme-pour-l-enseignement-superieur) |
+| 3 | immig-03 | Annonce dédiée : livret « Reprendre le contrôle de l’immigration » (novembre 2026, version du 11 novembre selon le nom du fichier) ; mesure principale : proposition 1, « Réduire les aides sociales accessibles aux étrangers » (cinq ans de séjour et de travail, premier poste chiffré : 3,6 Md€) | [livret « Reprendre le contrôle de l’immigration », novembre 2026](https://www.avecretailleau.fr/api/media/file/LR_Reprendre%20le%20contro%CC%82le%20de%20l'immigration%20v111126-3.pdf) |
 
 ## Propositions par thème
 <!-- Identifiants <theme>-<nn>, jamais réutilisés. Chiffrages en Md€/an sauf mention. -->
@@ -213,6 +215,7 @@ livret Entreprises, non daté. Anciens phares : eco-01 (maintenu), env-05 (SPACE
 | secu-04 | Narcotrafic : « instaurer un état d'urgence » ; interception des messageries cryptées | | | | [Europe 1, 2026-06-01](https://www.europe1.fr/node/940817) |
 | secu-05 | Accélérer les procédures et diversifier le recrutement des magistrats | | | | [Europe 1, 2026-06-01](https://www.europe1.fr/node/940817) |
 | secu-06 | Charte républicaine dans la Constitution : « droit à la sécurité », « peines minimales obligatoires pour les infractions les plus graves, majorité pénale abaissée à quinze ans », rétention de sûreté pour les terroristes en fin de peine | | | référendum à l'automne 2027 | [livret « Manifeste du peuple souverain », septembre 2026](https://www.avecretailleau.fr/api/media/file/Manifeste%20du%20peuple%20souverain%20v280826%20F.pdf) |
+| secu-07 | Protection de l'enfance (thème « Protéger nos enfants », présenté le 2026-12-15) : « 100 % des adultes contrôlés chaque année. » (mesure n° 144) : « Un contrôle obligatoire et renouvelé chaque année pour tous les adultes au contact d'enfants », par un fichier national unique, avec une attestation obligatoire à l'embauche ; autres mesures du thème (titres, page lue par extraits) : sanction des dirigeants de plateformes qui savaient et n'ont pas agi, allocations familiales et autorité parentale qui suivent le mineur, prévention du passage à l'acte pédocriminel, formation des professionnels (« la fin de la loi du silence »), retrait des mineurs placés en situation de prostitution, une « Maison des enfants » par tribunal judiciaire ; selon Enfance Jeunesse Infos, réduire de 15 % le nombre de mineurs confiés à l'aide sociale à l'enfance « au cours d'un quinquennat », « par de la prévention » | | | | [mesure n° 144, mise à jour le 2026-12-15](https://www.avecretailleau.fr/projet/mesure/autour-de-l-ecole-100-des-adultes-controles-chaque-annee) ; [thème « Protéger nos enfants »](https://www.avecretailleau.fr/projet/theme/proteger-nos-enfants) ; [Enfance Jeunesse Infos, 2026-12-16](https://www.enfancejeunesseinfos.fr/aide-sociale-a-lenfance-bruno-retailleau-veut-en-finir-avec-une-loterie-territoriale/) |
 
 ### immig — Immigration
 | id       | proposition | chiffrage annoncé | chiffrage indépendant | calendrier | source |
@@ -273,7 +276,7 @@ livret Entreprises, non daté. Anciens phares : eco-01 (maintenu), env-05 (SPACE
 ## Couverture du programme
 | partie | adresse | lu le | état |
 |--------|---------|-------|------|
-| page « Le projet » (accroche, liste des thèmes et des 12 premières mesures) | [projet](https://www.avecretailleau.fr/projet) | 2026-12-12 | lu |
+| page « Le projet » (accroche, liste des thèmes et des 12 premières mesures ; relue le 2026-12-19 : 20 thèmes, 150 mesures, 14 thèmes publiés, Justice toujours « à venir ») | [projet](https://www.avecretailleau.fr/projet) | 2026-12-19 | lu |
 | synthèse des « 3 ambitions » (texte non rendu à l'outil) | [synthèse](https://www.avecretailleau.fr/projet?niveau=synthese) |  | non lu |
 | 1. Pour le peuple et par le peuple : livret « Manifeste du peuple souverain » | [livret « Manifeste du peuple souverain », septembre 2026](https://www.avecretailleau.fr/api/media/file/Manifeste%20du%20peuple%20souverain%20v280826%20F.pdf) | 2026-12-12 | lu |
 | 2. Éducation : livret (introduction, sommaire, « dix mesures », proposition 1 lus) | [livret Éducation, septembre 2026](https://www.avecretailleau.fr/api/media/file/LR_Ecole_vF.pdf) | 2026-12-12 | à relire |
@@ -288,6 +291,7 @@ livret Entreprises, non daté. Anciens phares : eco-01 (maintenu), env-05 (SPACE
 | 11. Immigration : livret (introduction, sommaire, propositions 1, 6, 7 et 10, calendrier, annexe 2 lus) | [livret « Reprendre le contrôle de l’immigration », novembre 2026](https://www.avecretailleau.fr/api/media/file/LR_Reprendre%20le%20contro%CC%82le%20de%20l'immigration%20v111126-3.pdf) | 2026-12-12 | à relire |
 | 12. Retraites : 7 pages « mesure » | [page « Retraites », mise à jour le 2026-10-15](https://www.avecretailleau.fr/projet/theme/retraites) | 2026-12-12 | lu |
 | 13. Enseignement supérieur : livret (« huit mesures », propositions 1 et 8 lues) | [livret « Rendre à l’université sa grandeur », novembre 2026](https://www.avecretailleau.fr/api/media/file/LR_Rendre%20%C3%A0%20luniversit%C3%A9%20sa%20grandeur.pdf) | 2026-12-12 | à relire |
+| 15. Protéger nos enfants : page du thème (7 mesures, lue par extraits) et mesure n° 144 | [thème « Protéger nos enfants »](https://www.avecretailleau.fr/projet/theme/proteger-nos-enfants) | 2026-12-19 | à relire |
 | FAQ (60 questions) et simulateurs | [FAQ](https://www.avecretailleau.fr/projet/faq) |  | non lu |
 
 ## Analyse de faisabilité (Claude)
