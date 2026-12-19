@@ -9,7 +9,7 @@ programme_url: https://www.edouardphilippe.fr/programme
 programme_version: v1 (2026-11-26) — programme en ligne sur edouardphilippe.fr/programme, 18 thématiques, « Mise à jour le 26 novembre 2026 » (index et page Santé ; pages Défense, Immigration, Justice et Sécurité mises à jour le 18 novembre 2026), consulté le 2026-11-28 ; complété par les priorités (non datées) et les déclarations de campagne ; « Le livret du programme, volume 1 » (142 mesures, présenté en conférence de presse le 2026-11-18 ; « D'autres volumes viendront compléter ce programme ») non lu, PDF sans texte lisible par l'outil (version redéposée le 2026-12-05, toujours sans texte) ; page Santé mise à jour le 30 novembre 2026, relue le 2026-12-12
 programme_lu: partiel
 programme_lu_le: 2026-12-12
-derniere_maj: 2026-12-12
+derniere_maj: 2026-12-19
 ---
 
 # Édouard Philippe
@@ -181,7 +181,11 @@ l’Assurance maladie sans nouvel impôt. » en première mesure (phare 1 inchan
 entretien sur BFMTV (2026-12-09, multi-thèmes : votations, 35 heures, retraites, État, école) ; entretien au Parisien sur le
 pouvoir d'achat (relayé par le site le 2026-12-08, page non lue : absente des résultats de recherche, donc non ouverte) ;
 questions-réponses « santé » du site (2026-12-10, page non lue pour la même raison ; reprend a priori la page « Santé »).
-Phares inchangés. -->
+Phares inchangés.
+Revue du 2026-12-19 : aucune annonce dédiée ; écartés, les entretiens relayés par le site les 2026-12-14 et 15 (BFMTV sur la
+dissuasion nucléaire et face à Apolline de Malherbe, « C à vous », « Franc jeu » sur France Inter et France 2, franceinfo sur
+les services publics, RTL ; pages absentes des résultats de recherche, donc non ouvertes) et l'échange avec des résidents
+d'EHPAD (Public Sénat, 2026-12-16, sur son refus d'une primaire). Phares inchangés. -->
 | rang | proposition | motif | source |
 |------|-------------|-------|--------|
 | 1 | sante-02 | Annonce dédiée la plus récente : page « Santé » du programme, publiée le 2026-11-26 (seule page nouvelle signalée par la veille ce jour-là, à confirmer) (« Dernière mise à jour le 26 novembre 2026 », puis le 30 novembre 2026), consacrée tout entière à la santé ; mesure principale, la première présentée dans les deux versions : « Investir plus pour la santé, remettre à l’équilibre l’Assurance maladie sans nouvel impôt. » | [Programme « Santé »](https://www.edouardphilippe.fr/programme/sante) |
