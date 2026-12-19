@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "derniere_maj": "2026-12-12",
+  "derniere_maj": "2026-12-19",
   "referentiel_maj": "2026-12-12",
   "themes": [
     {
@@ -918,7 +918,7 @@
       "date_declaration": "2026-05-22",
       "programme_url": "https://attalpresident.fr/programme",
       "programme_version": "page programme d'attalpresident.fr « mis à jour le 27 novembre 2026 » (173 titres de mesures, lue en entier le 2026-12-12), restructurée le 2026-12-10 en quatre priorités (non lue) + livret « Prenons un temps d'avance » (74 engagements, 2026-12-02, non lu) + lettre aux Français (2026-10-15) + déclarations de campagne",
-      "derniere_maj": "2026-12-12",
+      "derniere_maj": "2026-12-19",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -8365,7 +8365,7 @@
       "date_declaration": "2026-03-31",
       "programme_url": "https://www.unenouvelleenergie.fr/notre-programme/",
       "programme_version": "« Le programme de David Lisnard pour 2027 » sur unenouvelleenergie.fr (pages non datées, lues en entier dans leur version de début décembre 2026, passages modifiés les 2026-12-10 et 11 vérifiés le 2026-12-12) + discours et annonces de campagne (2026-03-31 à 2026-12-11)",
-      "derniere_maj": "2026-12-12",
+      "derniere_maj": "2026-12-19",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -8620,7 +8620,7 @@
         },
         "Q-immig-nation": {
           "position": "fin de l'automaticité du droit du sol",
-          "detail": "« Mettre fin à l’automaticité du droit du sol » (NE) ; retrait de la nationalité à certains binationaux récemment naturalisés auteurs de délits graves ou répétés (rédaction du site du parti, 2026-12-11)",
+          "detail": "« Mettre fin à l’automaticité du droit du sol » (NE) ; retrait de la nationalité à certains binationaux récemment naturalisés auteurs de délits graves ou répétés (rédaction du site du parti, 2026-12-11) ; sur RTL (2026-12-15) : l'article 25 du Code civil sur la déchéance de nationalité « peut et doit être étendu à des actes criminels et délictuels répétitifs et graves »",
           "sources": [
             {
               "titre": "NE, immigration",
@@ -8629,6 +8629,10 @@
             {
               "titre": "Nouvelle Énergie, L'Heure de vérité, 2026-12-11",
               "url": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/"
+            },
+            {
+              "titre": "LCP, 2026-12-16",
+              "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur"
             }
           ]
         },
@@ -9390,7 +9394,7 @@
         {
           "id": "social-10",
           "theme": "social",
-          "proposition": "Tribune sur les retraites : « Un étage de capitalisation collective obligatoire doit compléter une répartition réformée et une capitalisation libre » ; « La transition devra être financée car les pensions resteront dues pendant que les actifs constitueront leur épargne » ; « faire converger les règles de retraite entre le public et le privé et de mettre fin aux régimes spéciaux », en reconnaissant l'usure de certains métiers ; « nous pourrons certaines années désindexer les pensions les plus élevées et revenir sur l’abattement fiscal de 10 % » ; contre la hausse de la CSG des retraités : « aligner le taux de la CSG activité sur le taux médian des retraités » ; « une allocation sociale unique devra garantir un gain de revenu disponible à la reprise d’un emploi »",
+          "proposition": "Tribune sur les retraites : « Un étage de capitalisation collective obligatoire doit compléter une répartition réformée et une capitalisation libre » ; « La transition devra être financée car les pensions resteront dues pendant que les actifs constitueront leur épargne » ; « faire converger les règles de retraite entre le public et le privé et de mettre fin aux régimes spéciaux », en reconnaissant l'usure de certains métiers ; « nous pourrons certaines années désindexer les pensions les plus élevées et revenir sur l’abattement fiscal de 10 % » ; contre la hausse de la CSG des retraités : « aligner le taux de la CSG activité sur le taux médian des retraités » ; « une allocation sociale unique devra garantir un gain de revenu disponible à la reprise d’un emploi » ; au meeting de Lyon (2026-12-13), « un étage de capitalisation obligatoire et individuel », avec un socle de répartition conservé et le choix de l'âge de départ (LCP)",
           "chiffrage_annonce": "non chiffré (« Je présenterai bientôt les modalités de cette transition. »)",
           "chiffrage_independant": "",
           "calendrier": "",
@@ -9398,6 +9402,10 @@
             {
               "titre": "Le Figaro, tribune, 2026-11-17",
               "url": "https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations"
+            },
+            {
+              "titre": "LCP, 2026-12-13",
+              "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel"
             }
           ]
         },
@@ -10316,6 +10324,20 @@
             {
               "titre": "Nouvelle Énergie, L'Heure de vérité, 2026-12-11",
               "url": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "description": "au meeting de Lyon, l'étage de capitalisation obligatoire est dit « individuel », alors que la tribune du 2026-11-17 parlait d'un « étage de capitalisation collective obligatoire » ; précision ou changement à confirmer par le programme (bloc retraites modifié le 2026-12-18, non relu) [LCP, 2026-12-13](https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel) ; [Le Figaro, tribune, 2026-11-17](https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations)",
+          "sources": [
+            {
+              "titre": "LCP, 2026-12-13",
+              "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel"
+            },
+            {
+              "titre": "Le Figaro, tribune, 2026-11-17",
+              "url": "https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations"
             }
           ]
         }
@@ -12928,7 +12950,7 @@
       "date_declaration": "2024-09-03",
       "programme_url": "https://www.edouardphilippe.fr/programme",
       "programme_version": "v1 (2026-11-26) — programme en ligne sur edouardphilippe.fr/programme, 18 thématiques, « Mise à jour le 26 novembre 2026 » (index et page Santé ; pages Défense, Immigration, Justice et Sécurité mises à jour le 18 novembre 2026), consulté le 2026-11-28 ; complété par les priorités (non datées) et les déclarations de campagne ; « Le livret du programme, volume 1 » (142 mesures, présenté en conférence de presse le 2026-11-18 ; « D'autres volumes viendront compléter ce programme ») non lu, PDF sans texte lisible par l'outil (version redéposée le 2026-12-05, toujours sans texte) ; page Santé mise à jour le 30 novembre 2026, relue le 2026-12-12",
-      "derniere_maj": "2026-12-12",
+      "derniere_maj": "2026-12-19",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -15131,8 +15153,8 @@
       "inclus": true,
       "date_declaration": "2026-02-12",
       "programme_url": "https://www.avecretailleau.fr/projet",
-      "programme_version": "« Mon projet pour la France » sur avecretailleau.fr (13 thèmes publiés sur 19, 144 mesures ; livrets de décembre 2025 à novembre 2026, pages « Retraites » du 2026-10-15 ; relevé du 2026-12-05) + déclarations de campagne",
-      "derniere_maj": "2026-12-12",
+      "programme_version": "« Mon projet pour la France » sur avecretailleau.fr (14 thèmes publiés sur 20, 150 mesures au relevé du 2026-12-19, dont « Protéger nos enfants » le 2026-12-15 ; livrets de décembre 2025 à novembre 2026, pages « Retraites » du 2026-10-15 ; relevé du 2026-12-05) + déclarations de campagne",
+      "derniere_maj": "2026-12-19",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -15797,8 +15819,23 @@
       "phares": [
         {
           "rang": 1,
+          "proposition": "secu-07",
+          "motif": "Annonce dédiée la plus récente : plan de protection de l'enfance présenté le 2026-12-15 et publié comme thème « Protéger nos enfants » (7 mesures) ; mesure principale : la première, « 100 % des adultes contrôlés chaque année. »",
+          "sources": [
+            {
+              "titre": "mesure n° 144, mise à jour le 2026-12-15",
+              "url": "https://www.avecretailleau.fr/projet/mesure/autour-de-l-ecole-100-des-adultes-controles-chaque-annee"
+            },
+            {
+              "titre": "Enfance Jeunesse Infos, 2026-12-16",
+              "url": "https://www.enfancejeunesseinfos.fr/aide-sociale-a-lenfance-bruno-retailleau-veut-en-finir-avec-une-loterie-territoriale/"
+            }
+          ]
+        },
+        {
+          "rang": 2,
           "proposition": "educ-06",
-          "motif": "Annonce dédiée la plus récente : livret « Rendre à l’université sa grandeur » (novembre 2026), présenté dans un entretien à l'AFP rapporté le 2026-11-27 ; mesure principale : la première des « huit mesures », « Une orientation à l’entrée de chaque cycle », avec la sélection mise en avant par le titre de l'AFP",
+          "motif": "Annonce dédiée : livret « Rendre à l’université sa grandeur » (novembre 2026), présenté dans un entretien à l'AFP rapporté le 2026-11-27 ; mesure principale : la première des « huit mesures », « Une orientation à l’entrée de chaque cycle », avec la sélection mise en avant par le titre de l'AFP",
           "sources": [
             {
               "titre": "livret « Rendre à l’université sa grandeur », novembre 2026",
@@ -15811,28 +15848,13 @@
           ]
         },
         {
-          "rang": 2,
+          "rang": 3,
           "proposition": "immig-03",
           "motif": "Annonce dédiée : livret « Reprendre le contrôle de l’immigration » (novembre 2026, version du 11 novembre selon le nom du fichier) ; mesure principale : proposition 1, « Réduire les aides sociales accessibles aux étrangers » (cinq ans de séjour et de travail, premier poste chiffré : 3,6 Md€)",
           "sources": [
             {
               "titre": "livret « Reprendre le contrôle de l’immigration », novembre 2026",
               "url": "https://www.avecretailleau.fr/api/media/file/LR_Reprendre%20le%20contro%CC%82le%20de%20l'immigration%20v111126-3.pdf"
-            }
-          ]
-        },
-        {
-          "rang": 3,
-          "proposition": "eco-01",
-          "motif": "Annonce dédiée : plan d'économies présenté en conférence de presse au siège des Républicains le 2026-10-12 (fiches presse « Comptes publics »)",
-          "sources": [
-            {
-              "titre": "fiches presse « Rétablir l’ordre dans les comptes publics », 2026-10-12",
-              "url": "https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20%281%29.pdf"
-            },
-            {
-              "titre": "LCP (AFP), 2026-10-12",
-              "url": "https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de"
             }
           ]
         }
@@ -16639,6 +16661,28 @@
             {
               "titre": "livret « Manifeste du peuple souverain », septembre 2026",
               "url": "https://www.avecretailleau.fr/api/media/file/Manifeste%20du%20peuple%20souverain%20v280826%20F.pdf"
+            }
+          ]
+        },
+        {
+          "id": "secu-07",
+          "theme": "secu",
+          "proposition": "Protection de l'enfance (thème « Protéger nos enfants », présenté le 2026-12-15) : « 100 % des adultes contrôlés chaque année. » (mesure n° 144) : « Un contrôle obligatoire et renouvelé chaque année pour tous les adultes au contact d'enfants », par un fichier national unique, avec une attestation obligatoire à l'embauche ; autres mesures du thème (titres, page lue par extraits) : sanction des dirigeants de plateformes qui savaient et n'ont pas agi, allocations familiales et autorité parentale qui suivent le mineur, prévention du passage à l'acte pédocriminel, formation des professionnels contre la loi du silence, retrait des mineurs placés en situation de prostitution, une « Maison des enfants » par tribunal judiciaire ; selon Enfance Jeunesse Infos, réduire de 15 % le nombre de mineurs confiés à l'aide sociale à l'enfance « au cours d'un quinquennat », « par de la prévention »",
+          "chiffrage_annonce": "",
+          "chiffrage_independant": "",
+          "calendrier": "",
+          "sources": [
+            {
+              "titre": "mesure n° 144, mise à jour le 2026-12-15",
+              "url": "https://www.avecretailleau.fr/projet/mesure/autour-de-l-ecole-100-des-adultes-controles-chaque-annee"
+            },
+            {
+              "titre": "thème « Protéger nos enfants »",
+              "url": "https://www.avecretailleau.fr/projet/theme/proteger-nos-enfants"
+            },
+            {
+              "titre": "Enfance Jeunesse Infos, 2026-12-16",
+              "url": "https://www.enfancejeunesseinfos.fr/aide-sociale-a-lenfance-bruno-retailleau-veut-en-finir-avec-une-loterie-territoriale/"
             }
           ]
         },
@@ -19157,12 +19201,12 @@
       "nom": "Marine Tondelier",
       "parti": "Les Écologistes",
       "famille_politique": "centre gauche à gauche",
-      "statut": "déclaré",
-      "inclus": true,
+      "statut": "retiré",
+      "inclus": false,
       "date_declaration": "2025-10-22",
       "programme_url": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
       "programme_version": "« Pour une prospérité écologique », programme des Écologistes (juillet 2026, 557 mesures) + déclarations et annonces de campagne (2025-10-22 à 2026-11-24), dont le livret culture (novembre 2026) et la présentation du livret « Pour un État-providence climatique » (2026-11-24, livret non lu)",
-      "derniere_maj": "2026-12-05",
+      "derniere_maj": "2026-12-19",
       "positions": {
         "Q-eco-impots": {
           "position": "hausse ciblée sur les plus fortunés, le capital et les plus émetteurs",
@@ -20662,6 +20706,20 @@
               "url": "https://www.lagazettefrance.fr/article/presidentielle-accord-entre-lfi-et-les-ecologistes-prets-a-soutenir-melenchon"
             }
           ]
+        },
+        {
+          "date": "2026-12-13",
+          "description": "les adhérents approuvent l'accord de coalition avec La France insoumise (67 % des suffrages exprimés, participation de 75 %) ; elle « renonce à se présenter en 2027 au profit de Jean-Luc Mélenchon » et reste secrétaire nationale ; fiche conservée, statut `retiré`, `inclus: non` [LCP, 2026-12-13](https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france) ; [Public Sénat, 2026-12-13](https://publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon)",
+          "sources": [
+            {
+              "titre": "LCP, 2026-12-13",
+              "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france"
+            },
+            {
+              "titre": "Public Sénat, 2026-12-13",
+              "url": "https://publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
+            }
+          ]
         }
       ],
       "faisabilite": null
@@ -20672,7 +20730,7 @@
       "parti": "La France humaniste",
       "famille_politique": "",
       "statut": "déclaré",
-      "inclus": true,
+      "inclus": false,
       "date_declaration": "2026-11-20",
       "programme_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
       "programme_version": "v1 (2026-11-20), programme « Réussir à nouveau », 258 propositions en 25 chapitres, et pages « 20 propositions » du site de campagne",
@@ -23238,55 +23296,13 @@
                 "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
               }
             ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "eco-05",
-            "texte": "Supprimer en cinq ans toutes les réductions et exonérations d'impôts et de cotisations, en consacrant une partie des recettes à réduire le déficit",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 5",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html"
-              }
-            ]
           }
         ],
-        "C": [
-          {
-            "candidat": "tondelier-marine",
-            "proposition": "eco-06",
-            "texte": "Renégocier avec l'Union européenne le rythme de réduction du déficit public et ne plus y compter les investissements pour la transition écologique",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "P, juillet 2026, p. 65, 67-69",
-                "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
-              }
-            ]
-          }
-        ],
+        "C": [],
         "D": []
       },
       "D-eco-pouvoir-achat": {
-        "A": [
-          {
-            "candidat": "tondelier-marine",
-            "proposition": "social-01",
-            "texte": "Porter à 2 000 euros brut par mois le salaire minimum, avec des aides pour les petites et moyennes entreprises et les associations",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "marinetondelier.fr, 21 priorités, 2026-04-17",
-                "url": "https://marinetondelier.fr/blog/21-priorites-gouverner-ensemble-demain"
-              },
-              {
-                "titre": "P, juillet 2026, p. 56",
-                "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
-              }
-            ]
-          }
-        ],
+        "A": [],
         "B": [
           {
             "candidat": "attal-gabriel",
@@ -23401,22 +23417,6 @@
               {
                 "titre": "livret « Le travail gagnant », décembre 2025",
                 "url": "https://www.avecretailleau.fr/api/media/file/Livret_Travail.pdf"
-              }
-            ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "eco-01",
-            "texte": "Transférer une grande partie des cotisations prélevées sur les salaires vers la contribution sociale généralisée, pour augmenter le salaire net d'environ 200 euros par mois",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 12",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
-              },
-              {
-                "titre": "20 propositions économie",
-                "url": "https://lafrancehumaniste.fr/programme/economie.html"
               }
             ]
           }
@@ -23573,20 +23573,7 @@
             ]
           }
         ],
-        "B": [
-          {
-            "candidat": "tondelier-marine",
-            "proposition": "social-02",
-            "texte": "Augmenter chaque année pendant le mandat les cotisations pour la retraite, afin de financer le retour de l'âge légal à 62 ans",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "P, juillet 2026, p. 117-118",
-                "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
-              }
-            ]
-          }
-        ],
+        "B": [],
         "C": [
           {
             "candidat": "melenchon-jean-luc",
@@ -23661,18 +23648,6 @@
                 "url": "https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite"
               }
             ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "social-01",
-            "texte": "Ajouter aux retraites par répartition une retraite par capitalisation publique à rendement fixe, financée à hauteur de 15 milliards d'euros par an",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 16",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
-              }
-            ]
           }
         ]
       },
@@ -23743,36 +23718,7 @@
             ]
           }
         ],
-        "B": [
-          {
-            "candidat": "tondelier-marine",
-            "proposition": "social-07",
-            "texte": "Proposer aux salariés peu qualifiés une formation rémunérée de plusieurs mois vers un métier de la transition écologique",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "P, juillet 2026, p. 56, 59 et 126",
-                "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
-              }
-            ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "social-02",
-            "texte": "Créer une sécurité sociale professionnelle qui verse un revenu de transition et ouvre un droit à se former vers des métiers d'avenir",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 16",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
-              },
-              {
-                "titre": "20 propositions justice sociale",
-                "url": "https://lafrancehumaniste.fr/programme/justice-sociale.html"
-              }
-            ]
-          }
-        ],
+        "B": [],
         "C": [
           {
             "candidat": "melenchon-jean-luc",
@@ -23890,24 +23836,7 @@
             ]
           }
         ],
-        "C": [
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "env-01",
-            "texte": "Construire six nouveaux réacteurs nucléaires et développer l'éolien en mer pour remplacer les énergies fossiles",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 1",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
-              },
-              {
-                "titre": "20 propositions économie",
-                "url": "https://lafrancehumaniste.fr/programme/economie.html"
-              }
-            ]
-          }
-        ],
+        "C": [],
         "D": []
       },
       "D-env-rythme": {
@@ -23925,18 +23854,6 @@
               {
                 "titre": "DH (AFP), 2026-05-30",
                 "url": "https://www.dhnet.be/dernieres-depeches/2026/05/30/presidentielle-en-meeting-attal-vante-sa-force-dagir-et-expose-sa-promesse-francaise-U2TTRNIMBNBTFDJKTXRIT5IHE4/"
-              }
-            ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "env-02",
-            "texte": "Augmenter chaque année d'environ 4,5 milliards d'euros le budget de lutte contre le réchauffement, avec une taxe qui encadre le prix des énergies fossiles",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 1",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
               }
             ]
           }
@@ -23963,18 +23880,6 @@
               {
                 "titre": "AEC 2026, partie 1 ch. 1",
                 "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1/"
-              }
-            ]
-          },
-          {
-            "candidat": "tondelier-marine",
-            "proposition": "env-03",
-            "texte": "Créer des impôts sur les entreprises du pétrole, du gaz et du charbon et sur les ménages qui émettent le plus de carbone",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "P, juillet 2026, p. 17, 19 et 67",
-                "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
               }
             ]
           }
@@ -24052,22 +23957,6 @@
                 "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/"
               }
             ]
-          },
-          {
-            "candidat": "tondelier-marine",
-            "proposition": "secu-02",
-            "texte": "Créer une police nationale de proximité et augmenter en priorité le nombre de policiers sur le terrain, formés à la médiation et à la prévention",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "marinetondelier.fr, 21 priorités, 2026-04-17",
-                "url": "https://marinetondelier.fr/blog/21-priorites-gouverner-ensemble-demain"
-              },
-              {
-                "titre": "P, juillet 2026, p. 147 et 165-166",
-                "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
-              }
-            ]
           }
         ],
         "B": [
@@ -24124,20 +24013,7 @@
             ]
           }
         ],
-        "C": [
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "secu-01",
-            "texte": "Recruter des magistrats pour rattraper en dix ans la moyenne européenne du nombre de magistrats par habitant",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 3",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html"
-              }
-            ]
-          }
-        ],
+        "C": [],
         "D": [
           {
             "candidat": "melenchon-jean-luc",
@@ -24248,42 +24124,9 @@
                 "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3/"
               }
             ]
-          },
-          {
-            "candidat": "tondelier-marine",
-            "proposition": "immig-01",
-            "texte": "Régulariser les travailleurs étrangers sans papiers, avec des titres de séjour de plusieurs années renouvelés automatiquement",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "marinetondelier.fr, 21 priorités, 2026-04-17",
-                "url": "https://marinetondelier.fr/blog/21-priorites-gouverner-ensemble-demain"
-              },
-              {
-                "titre": "La Gazette France (AFP), 2026-04-17",
-                "url": "https://www.lagazettefrance.fr/article/presidentielle-tondelier-propose-un-socle-programmatique-aux-autres-partis-de-gauche"
-              },
-              {
-                "titre": "P, juillet 2026, p. 179",
-                "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
-              }
-            ]
           }
         ],
-        "C": [
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "social-06",
-            "texte": "Recenser localement les métiers qui manquent de main-d'œuvre et organiser les formations correspondantes, avec un engagement d'embauche des entreprises",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 23",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html"
-              }
-            ]
-          }
-        ],
+        "C": [],
         "D": []
       },
       "D-europe-regles": {
@@ -24302,18 +24145,6 @@
               {
                 "titre": "La Gazette France (AFP), 2026-09-17",
                 "url": "https://www.lagazettefrance.fr/article/gabriel-attal-plaide-pour-des-etats-unis-d-europe-le-projet-d-une-generation"
-              }
-            ]
-          },
-          {
-            "candidat": "tondelier-marine",
-            "proposition": "europe-01",
-            "texte": "Réviser les traités européens pour garantir le respect des limites écologiques de la planète et construire peu à peu un État social européen",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "P, juillet 2026, p. 8 et 191",
-                "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
               }
             ]
           }
@@ -24452,38 +24283,9 @@
                 "url": "https://www.edouardphilippe.fr/programme/defense"
               }
             ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "europe-01",
-            "texte": "Porter progressivement la dépense de défense à 3,5 % de la richesse nationale, selon la croissance et l'état des comptes publics",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 6",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
-              }
-            ]
           }
         ],
-        "B": [
-          {
-            "candidat": "tondelier-marine",
-            "proposition": "europe-04",
-            "texte": "Créer un commandement militaire européen commun, sous l'autorité des États de l'Union, sans pouvoir de mobiliser directement les armées nationales",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "P, juillet 2026, p. 194-196",
-                "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
-              },
-              {
-                "titre": "La Gazette France (AFP), 2026-07-13",
-                "url": "https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne"
-              }
-            ]
-          }
-        ],
+        "B": [],
         "C": [],
         "D": [
           {
@@ -24511,18 +24313,6 @@
               {
                 "titre": "AEC 2026, partie 4 ch. 2",
                 "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2/"
-              }
-            ]
-          },
-          {
-            "candidat": "tondelier-marine",
-            "proposition": "educ-02",
-            "texte": "Réduire le nombre d'élèves par classe à 19, et à moins encore dans les établissements d'éducation prioritaire",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "P, juillet 2026, p. 91",
-                "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
               }
             ]
           }
@@ -24623,18 +24413,6 @@
                 "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-refonder-lecole-autour-de-quatre-axes-principaux"
               }
             ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "educ-01",
-            "texte": "Augmenter d'au moins 10 % la rémunération des enseignants et des autres métiers de l'enseignement",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 20",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html"
-              }
-            ]
           }
         ],
         "C": [
@@ -24695,22 +24473,6 @@
                 "url": "https://www.edouardphilippe.fr/programme/sante"
               }
             ]
-          },
-          {
-            "candidat": "tondelier-marine",
-            "proposition": "sante-01",
-            "texte": "Soumettre l'installation des médecins libéraux à une autorisation, accordée d'office là où les médecins manquent et, ailleurs, seulement quand un médecin cesse son activité",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "P, juillet 2026, p. 115 et 152",
-                "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
-              },
-              {
-                "titre": "Public Sénat, 2026-11-12",
-                "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
-              }
-            ]
           }
         ],
         "B": [
@@ -24741,20 +24503,7 @@
             ]
           }
         ],
-        "D": [
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "sante-01",
-            "texte": "Recourir davantage aux consultations médicales à distance pour garantir à chacun un accès rapide à un professionnel de santé",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 13",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html"
-              }
-            ]
-          }
-        ]
+        "D": []
       },
       "D-instit-participation": {
         "A": [
@@ -24803,34 +24552,6 @@
               {
                 "titre": "Public Sénat, 2026-09-03 (réforme constitutionnelle)",
                 "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle"
-              }
-            ]
-          },
-          {
-            "candidat": "tondelier-marine",
-            "proposition": "instit-05",
-            "texte": "Permettre aux citoyens de déclencher un référendum pour proposer ou supprimer une loi, après vérification qu'il respecte la Constitution",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "P, juillet 2026, p. 162",
-                "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
-              }
-            ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "instit-01",
-            "texte": "Permettre aux citoyens de déclencher un référendum en réunissant 5 millions de signatures",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 8",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html"
-              },
-              {
-                "titre": "20 propositions institutions",
-                "url": "https://lafrancehumaniste.fr/programme/institutions.html"
               }
             ]
           }

@@ -1,6 +1,6 @@
 ---
 theme: secu
-derniere_maj: 2026-12-12
+derniere_maj: 2026-12-19
 ---
 
 <!-- Fichier généré par `npm run comparatifs` à partir des fiches candidats : ne pas modifier à la main. -->
