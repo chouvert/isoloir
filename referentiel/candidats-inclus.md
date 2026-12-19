@@ -6,10 +6,10 @@ arrondi) atteint **2 %** ; le critère des parlementaires du parti est abandonn�
 à chaque mise à jour hebdomadaire.
 
 Fiches en attente (README, « Candidats inclus ») : un candidat retenu n'a sa fiche qu'après avoir publié un programme,
-même partiel, ou un site de campagne. Au **2026-12-05** (Teddy Riner n'est plus retenu depuis le 2026-12-19, voir ci-dessous) : Teddy Riner (déclaré le 2026-11-09 ; programme et équipe
+même partiel, ou un site de campagne. Au **2026-12-05** : Teddy Riner (déclaré le 2026-11-09 ; programme et équipe
 annoncés « dans les semaines qui suivent » ; aucun programme ni site de campagne trouvé dans une page lue le 2026-12-05 ;
 il maintient sa candidature malgré plusieurs départs de son équipe, [LCP, 2026-12-01](https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152)). Dominique de Villepin, qui a présenté 258 propositions le 2026-11-20, a
-sa fiche.
+sa fiche. Depuis le 2026-12-19, Teddy Riner n'est plus retenu (moyenne sous 2 %, voir ci-dessous) : aucune fiche en attente.
 
 Changement de règle du **2026-12-05** : seuil de 2 % sur la moyenne des sondages, pour tous. Moyenne de 9 sondages
 publiés du 9 novembre au 1er décembre (`veille/sondages.json`) : **sortie de Nicolas Dupont-Aignan** (1,67 % sur
@@ -28,7 +28,7 @@ statut `retiré`, `inclus: non` (sa moyenne, 1,90 % sur 10 sondages, est aussi s
 1,95 % sur 10 sondages (2,00 % la semaine précédente) ; `inclus: non`, fiche conservée. **Teddy Riner** (fiche en attente) n'est
 plus retenu : 1,85 % sur 10 sondages. Le Présitrack OpinionWay (vague 5, terrain du 8 au 9 décembre) n'a toujours pas pu être
 relevé ; il ne peut pas faire repasser Villepin au-dessus de 2 % (score de 1 à 2 % selon un agrégateur ; avec 2 %, la moyenne
-resterait de 1,95 %). **Bernard Cazeneuve** soutient Raphaël Glucksmann (titre de LCP du 2026-12-18, page non lue). **Marine Le
+resterait de 1,95 %). Bernard Cazeneuve soutiendrait Raphaël Glucksmann selon un titre de LCP du 2026-12-18 relevé par la veille (page non lue, à vérifier). **Marine Le
 Pen** : le 2026-12-16, la Cour de cassation a écarté ses questions prioritaires de constitutionnalité ; le pourvoi sera examiné
 le 4 mars, décision attendue environ un mois plus tard ([LCP, 2026-12-16](https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort)).
 Primaire de la droite et du centre : elle n'aura pas lieu ; Gabriel Attal maintient sa candidature (titres de LCP du 2026-12-14
@@ -164,7 +164,7 @@ Autres candidats testés : Dominique de Villepin 1,95 % (10 sondages), Marine To
 | Delphine Batho | Testée dans aucun sondage de la période ; incluse jusque-là au titre de son mandat de députée (Génération écologie), critère abandonné le 2026-12-05 ; fiche `batho-delphine` conservée, `inclus: non` | `veille/sondages.json` |
 | François Ruffin | Retrait de sa candidature le 2026-11-21 (statut `retiré`, fiche `ruffin-francois` conservée) ; Debout ! remplissait le critère des parlementaires | [Orange Actualités (L'Express), 2026-11-21](https://actu.orange.fr/politique/presidentielle-2027-francois-ruffin-annonce-le-retrait-de-sa-candidature-l-express-via-6medias-CNT000002tWgKp.html) |
 | Olivier Becht          | Non testé dans les sondages ; député, candidat indépendant (« Mon parti, ce sont les Français ») | [Parlons Politique](https://www.parlons-politique.fr/elections/candidature-presidentielle-2027-olivier-becht-mise-sur-lindependance-pour-convaincre-les-electeurs-eloignes-des-partis_27747/) |
-| Bernard Cazeneuve      | Non candidat : soutient Raphaël Glucksmann (titre de LCP du 2026-12-18, page non lue) ; non testé en premier tour | [LCP, 2026-12-18](https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael) (titre) ; [La Gazette France, 2026-04-23](https://www.lagazettefrance.fr/article/bernard-cazeneuve-affiche-sa-determination-totale-pour-2027) ; [LCP, liste des candidats](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373) |
+| Bernard Cazeneuve      | Candidature non déclarée et non testé en premier tour ; soutien à Raphaël Glucksmann selon un titre de LCP du 2026-12-18 relevé par la veille (page non lue, à vérifier) | [La Gazette France, 2026-04-23](https://www.lagazettefrance.fr/article/bernard-cazeneuve-affiche-sa-determination-totale-pour-2027) ; [LCP, liste des candidats](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373) |
 | Xavier Bertrand        | Pas encore déclaré ; annonce une candidature indépendante | [LCP, 2026-08-27](https://lcp.fr/actualites/2027-figure-de-la-droite-xavier-bertrand-confirme-qu-il-sera-candidat-a-l-election) |
 | Lydie Massard          | Union démocratique bretonne : non testée dans les sondages | [Wikipédia](https://en.wikipedia.org/wiki/Lydie_Massard) |
 | Nathalie Arthaud, François Asselineau, Clara Egger, Francis Lalanne, Antoine Mikolajczak, Florian Philippot, Natacha Polony et les autres candidats déclarés | Moyenne des sondages sous 2 % ou non testés (au 2026-12-05 : Polony 1,5 % sur 2 sondages, Asselineau 1,5 % sur 1, Arthaud 0,78 %) | [LCP, liste des candidats](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373) ; [Élections 2027](https://elections2027.com/sondages) |
