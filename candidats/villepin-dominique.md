@@ -4,7 +4,7 @@ nom: Dominique de Villepin
 parti: La France humaniste
 famille_politique:
 statut: déclaré
-inclus: oui
+inclus: non
 date_declaration: 2026-11-20
 programme_url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/
 programme_version: v1 (2026-11-20), programme « Réussir à nouveau », 258 propositions en 25 chapitres, et pages « 20 propositions » du site de campagne
@@ -21,7 +21,9 @@ derniere_maj: 2026-12-12
   présente comme un « gaulliste de gauche » (LCP, 2026-11-20) ; Public Sénat situe son électorat au centre et à la gauche
   sociale-démocrate. Champ laissé vide tant qu'aucune source ne classe le parti (point à arbitrer).
 - Statut : candidature annoncée le 2026-11-20 en conférence de presse à la Maison de l'Amérique latine (Public Sénat,
-  LCP) ; lettre « Paris, le 20 novembre 2026 » sur villepin.fr. Inclusion au titre des sondages (referentiel/candidats-inclus.md).
+  LCP) ; lettre « Paris, le 20 novembre 2026 » sur villepin.fr. Inclusion au titre des sondages (referentiel/candidats-inclus.md)
+  jusqu'au 2026-12-19 : moyenne de 1,95 % sur 10 sondages (`npm run sondages`, 12 sondages publiés du 19/11 au 17/12),
+  sous le seuil de 2 % : `inclus: non`, fiche conservée.
 - Programme : « Réussir à nouveau », 258 propositions, publié sur le site de La France humaniste, parti qu'il a fondé et
   qui porte sa candidature ; pages non datées (« © 2026 »), présentées le 2026-11-20 (LCP). Chapitres lus par l'outil de
   lecture, qui ne restitue que des extraits de moins de 125 caractères : les citations de la fiche sont ces extraits ;
