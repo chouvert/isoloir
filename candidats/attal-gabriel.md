@@ -9,7 +9,7 @@ programme_url: https://attalpresident.fr/programme
 programme_version: page programme d'attalpresident.fr « mis à jour le 27 novembre 2026 » (173 titres de mesures, lue en entier le 2026-12-12), restructurée le 2026-12-10 en quatre priorités (non lue) + livret « Prenons un temps d'avance » (74 engagements, 2026-12-02, non lu) + lettre aux Français (2026-10-15) + déclarations de campagne
 programme_lu: partiel
 programme_lu_le: 2026-12-12
-derniere_maj: 2026-12-12
+derniere_maj: 2026-12-19
 ---
 
 # Gabriel Attal
@@ -165,7 +165,14 @@ contenu vérifié (pages du site refusées à l'outil, aucune reprise trouvée d
 sexuelles sur les enfants (page du 2026-12-11), le plan sur l'intelligence artificielle et les salaires (2026-12-10), la vidéo
 sur la laïcité (2026-12-09) et le Salon des maires (2026-11-25). Non retenus : les entretiens à franceinfo (2026-12-09), à La
 Manche Libre (2026-12-10) et à Aktionnaire (2026-12-02), et le déplacement dans la Manche (2026-12-10 et 11), présenté comme
-une rencontre des acteurs économiques du territoire ; phares inchangés. -->
+une rencontre des acteurs économiques du territoire ; phares inchangés.
+Mise à jour du 2026-12-19 : annonces dédiées postérieures aux phares, non retenues faute de contenu vérifié (pages du site
+refusées à l'outil, absentes des moteurs de recherche ; aucune reprise de presse trouvée) : le plan pour les salaires (page du
+2026-12-14), le projet pour l'École (page du 2026-12-18 ; les reprises trouvées datent du 2026-08-25 et du 2026-12-02 et ne
+décrivent pas cette annonce), les propositions sur la fusion nucléaire (2026-12-15) et sur les réseaux sociaux (référendum
+sur leur interdiction avant 15 ans, 2026-12-17, titre seulement). Non retenus : les entretiens au Figaro (2026-12-14) et à RTL
+(2026-12-15) sur le maintien de sa candidature, la primaire de la droite et du centre n'ayant pas lieu, et le déplacement en
+Ukraine (2026-12-17) ; phares inchangés. -->
 | rang | proposition | motif | source |
 |------|-------------|-------|--------|
 | 1 | sante-02 | Annonce dédiée la plus récente au contenu vérifiable : propositions sur le cancer présentées devant les centres de lutte contre le cancer (Unicancer), 2026-11-24 | [attalpresident.fr, Unicancer, 2026-11-24](https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne) |
@@ -308,7 +315,7 @@ une rencontre des acteurs économiques du territoire ; phares inchangés. -->
 ## Couverture du programme
 | partie | adresse | lu le | état |
 |--------|---------|-------|------|
-| page d'accueil du programme, version « Mis à jour le 27 novembre 2026 » (édito, « mes chantiers capitaux », liste des 173 titres de mesures et textes de présentation par thème) ; lue en entier le 2026-12-12 dans une impression déposée ; page modifiée les 2026-12-10 et 11 (« Mes priorités », quatre priorités) | [programme](https://attalpresident.fr/programme) | 2026-12-12 | à relire |
+| page d'accueil du programme, version « Mis à jour le 27 novembre 2026 » (édito, « mes chantiers capitaux », liste des 173 titres de mesures et textes de présentation par thème) ; lue en entier le 2026-12-12 dans une impression déposée ; page modifiée les 2026-12-10 et 11 (« Mes priorités », quatre priorités), puis les 2026-12-14, 16 et 18 (blocs « Prenons un temps d'avance » et « Ouverture »), non relue (page refusée à l'outil) | [programme](https://attalpresident.fr/programme) | 2026-12-12 | à relire |
 | chantier « dette de l'État » | [page](https://attalpresident.fr/programme/dette-de-letat) | 2026-11-28 | lu |
 | chantier « dette écologique » | [page](https://attalpresident.fr/programme/dette-ecologique) | 2026-11-28 | lu |
 | chantier « éducation » | [page](https://attalpresident.fr/programme/education) | 2026-11-28 | lu |
