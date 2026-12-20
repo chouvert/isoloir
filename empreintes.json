@@ -279,7 +279,7 @@
       "feb84cb49c",
       "ff8d92712a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -291,15 +291,15 @@
       "0fab8acd99",
       "37855f6d4f",
       "3e6aaa3253",
+      "679ec0ffb8",
       "967cf33b53",
       "99c2022001",
       "b12a388563",
       "b4f558e6d8",
       "e51f11347c",
-      "ebaa262ab3",
       "ff380ded61"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -519,6 +519,7 @@
       "411dae34f9",
       "5d3361aea3",
       "61403c45f4",
+      "679ec0ffb8",
       "689b09beb9",
       "6b739b0392",
       "8fba4210b2",
@@ -530,10 +531,9 @@
       "da93ffb67f",
       "e2430f21a1",
       "e4bfd8012f",
-      "ebaa262ab3",
       "f6cc977235"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -883,25 +883,25 @@
       "abbad5fc1a",
       "ac9898585d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/aesh-cent-euros-corps-dedie": {
     "source": "attal-programme",
-    "titre": "Revaloriser les AESH | Gabriel Attal 2027",
+    "titre": "Revalorisation des AESH : la mesure proposée | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
       "09b50be6ca",
       "0fab8acd99",
-      "1b77e786cd",
       "219b07f0f4",
       "253ecce59b",
       "298d192808",
       "3e6aaa3253",
       "51771c0f88",
       "59e267c823",
+      "679ec0ffb8",
       "6b602f5877",
       "7bda6d2cba",
       "85fb952714",
@@ -912,7 +912,7 @@
       "d9ab73d6fb",
       "e0c1108560"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -932,13 +932,13 @@
       "b30145f9ee",
       "e53d11e13a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/aide-professionnels-vehicule": {
     "source": "attal-programme",
-    "titre": "Aide aux métiers dépendants du véhicule | Gabriel Attal 2027",
+    "titre": "Aide financière pour les pros dépendants d'un véhicule",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -946,13 +946,13 @@
       "253ecce59b",
       "3e6aaa3253",
       "3ec92d4368",
+      "679ec0ffb8",
       "88dba0589d",
       "967cf33b53",
       "97769a3529",
       "a78b1262ab",
       "abbad5fc1a",
       "be1e03ac7c",
-      "c03dc76778",
       "c13383d3b3",
       "c1859d77e3",
       "caabeb4e24",
@@ -962,13 +962,13 @@
       "ef4f807143",
       "fc824f22d9"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes": {
     "source": "attal-programme",
-    "titre": "Aides directes pour le pouvoir d'achat | Gabriel Attal 2027",
+    "titre": "Aides directes ciblées et pouvoir d'achat | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0d8b85c808",
@@ -976,6 +976,7 @@
       "253ecce59b",
       "3e6aaa3253",
       "3ec92d4368",
+      "679ec0ffb8",
       "88dba0589d",
       "89e7f6267b",
       "967cf33b53",
@@ -983,7 +984,6 @@
       "b5148922e2",
       "bc272e8d09",
       "be1e03ac7c",
-      "c03dc76778",
       "c13383d3b3",
       "c1859d77e3",
       "d7509f073b",
@@ -992,7 +992,7 @@
       "f1ff59f9c5",
       "ffe35eed0b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1013,24 +1013,24 @@
       "dce2b72be9",
       "f441fb1018"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/amenager-cours-college": {
     "source": "attal-programme",
-    "titre": "Collège : un quart du temps différencié | Gabriel Attal 2027",
+    "titre": "Parcours différencié au collège en 4e et 3e | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
       "098836b42e",
       "0fab8acd99",
       "1a89504f8e",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "5c0bd3f7cf",
       "5fe9fee209",
+      "679ec0ffb8",
       "806f2b83bb",
       "967cf33b53",
       "99f0574d59",
@@ -1042,13 +1042,13 @@
       "e508f31867",
       "fb2107dd10"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/amende-des-le-premier-acte-maltraitance": {
     "source": "attal-programme",
-    "titre": "Maltraitance animale : amende au 1er acte | Gabriel Attal 2027",
+    "titre": "Amende dès le premier acte de maltraitance animale",
     "blocs": [
       "017c7bcb6f",
       "0f18acb002",
@@ -1056,13 +1056,13 @@
       "253ecce59b",
       "3e6aaa3253",
       "5cff7e3886",
+      "679ec0ffb8",
       "70dcba601b",
       "967cf33b53",
-      "c03dc76778",
       "c4050b0b5a",
       "d7509f073b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1077,12 +1077,12 @@
       "3e6aaa3253",
       "426258d1c9",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "91fddbaa1a",
       "933e64facb",
       "967cf33b53",
       "ad6262b166",
-      "c03dc76778",
       "c1da6b25d5",
       "d6ae8d1e32",
       "d7509f073b",
@@ -1091,25 +1091,25 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/annee-passerelle": {
     "source": "attal-programme",
-    "titre": "L'année passerelle pour les élèves de CM2 | Gabriel Attal 2027",
+    "titre": "Année passerelle pour élèves en difficulté | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
       "098836b42e",
       "0fab8acd99",
       "1a89504f8e",
-      "1b77e786cd",
       "23c415993e",
       "253ecce59b",
       "3e6aaa3253",
       "4d31a9caee",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "7754040a67",
       "806f2b83bb",
       "967cf33b53",
@@ -1121,13 +1121,13 @@
       "e508f31867",
       "fa28a7959b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/assistant-medical-ia": {
     "source": "attal-programme",
-    "titre": "Assistant médical IA pour chaque Français | Gabriel Attal 2027",
+    "titre": "Assistant médical IA et temps médical libéré | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0f160c167b",
@@ -1136,12 +1136,12 @@
       "10d59d629a",
       "1d4fa05b66",
       "253ecce59b",
-      "273cbd7c89",
       "2b1453319c",
       "3e6aaa3253",
       "3f5c389bac",
       "5cb2926da6",
       "61d7aa3eae",
+      "679ec0ffb8",
       "68d37e9c9a",
       "735fb84114",
       "7a8f59c876",
@@ -1154,22 +1154,22 @@
       "e83050e05a",
       "f6c51ba91f"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/assurance-vie-pme": {
     "source": "attal-programme",
-    "titre": "Assurance-vie et PME | Gabriel Attal 2027",
+    "titre": "Assurance-vie et financement des PME | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "591214b61d",
       "64a68d62a6",
       "6536116658",
+      "679ec0ffb8",
       "8f3d4df333",
       "935138fcc4",
       "967cf33b53",
@@ -1183,21 +1183,21 @@
       "e417d9697e",
       "f817b4f443"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/ateliers-metiers-des-le-college": {
     "source": "attal-programme",
-    "titre": "Ateliers métiers dès le collège | Gabriel Attal 2027",
+    "titre": "Ateliers métiers au collège : proposition des jeunes",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
       "0fab8acd99",
       "253ecce59b",
       "3e6aaa3253",
-      "44762e9e92",
       "51d7c8c783",
+      "679ec0ffb8",
       "7153d30232",
       "7261366b10",
       "72bb13e1ed",
@@ -1207,13 +1207,13 @@
       "acc3b142d2",
       "e5fa02445e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/attestation-honorabilite-mineurs": {
     "source": "attal-programme",
-    "titre": "Attestation d'honorabilité des encadrants | Gabriel Attal 2027",
+    "titre": "Attestation d'honorabilité étendue aux mineurs",
     "blocs": [
       "017c7bcb6f",
       "0c26d56a2c",
@@ -1225,13 +1225,13 @@
       "3e6aaa3253",
       "41ee861de7",
       "434be86f1c",
+      "679ec0ffb8",
       "82f3e1215e",
       "967cf33b53",
       "a023614951",
       "a85ca58d20",
       "b26edc1b77",
       "b945b71775",
-      "c03dc76778",
       "c725713785",
       "d7509f073b",
       "dce2b72be9",
@@ -1239,24 +1239,24 @@
       "fb310eb16e",
       "fd936d8185"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/aucune-hausse-impot-heritage": {
     "source": "attal-programme",
-    "titre": "Héritage : aucune hausse d'impôt | Gabriel Attal 2027",
+    "titre": "Fiscalité sur l'héritage : aucune hausse prévue",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "109883cf9a",
-      "1b77e786cd",
       "253ecce59b",
       "30c3d0ed51",
       "346a910a72",
       "3c338c2c0f",
       "3e6aaa3253",
       "5a7826f495",
+      "679ec0ffb8",
       "6cb29e86bb",
       "8911cc7e7a",
       "967cf33b53",
@@ -1267,13 +1267,13 @@
       "dc3176a40b",
       "ec1e60cbc8"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/aucune-hausse-impots": {
     "source": "attal-programme",
-    "titre": "Aucune hausse d'impôts sur le quinquennat | Gabriel Attal 2027",
+    "titre": "Zéro hausse d'impôts pendant 5 ans | Gabriel Attal 2027",
     "blocs": [
       "00d1d8a7af",
       "017c7bcb6f",
@@ -1281,12 +1281,12 @@
       "0e1abeb7e0",
       "0ea1863602",
       "0fab8acd99",
-      "1b77e786cd",
       "253ecce59b",
       "3376e03dfa",
       "3777026665",
       "38cf10aa59",
       "3e6aaa3253",
+      "679ec0ffb8",
       "6cddf7bb75",
       "7ff088f253",
       "8911cc7e7a",
@@ -1297,7 +1297,7 @@
       "d7509f073b",
       "fe25a37642"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1324,7 +1324,7 @@
       "abbad5fc1a",
       "d7509f073b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1334,7 +1334,6 @@
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
-      "1b77e786cd",
       "1bd4a15637",
       "1f6747cbec",
       "24cb5bc879",
@@ -1342,6 +1341,7 @@
       "310a90f024",
       "388cd875f4",
       "3e6aaa3253",
+      "679ec0ffb8",
       "7b32f0b38c",
       "94f6c07f4e",
       "967cf33b53",
@@ -1353,7 +1353,7 @@
       "e2ed9cb1b4",
       "fa77f00ada"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1367,10 +1367,10 @@
       "0fab8acd99",
       "1080f11133",
       "1a89504f8e",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "6e09c7b80e",
       "806f2b83bb",
       "967cf33b53",
@@ -1383,13 +1383,13 @@
       "f2e5de553e",
       "fbd22123d7"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/big-bang-territorial": {
     "source": "attal-programme",
-    "titre": "Réforme des collectivités : qui décide paie | Gabriel Attal 2027",
+    "titre": "Supprimer un échelon : qui décide paie | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "045059e85a",
@@ -1400,7 +1400,7 @@
       "253ecce59b",
       "273cc8dd82",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "8684079c37",
       "8911cc7e7a",
       "8b4726dbbb",
@@ -1415,7 +1415,7 @@
       "f158727d87",
       "feb84cb49c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1436,7 +1436,7 @@
       "967cf33b53",
       "e80d896202"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1466,7 +1466,7 @@
       "ef4f807143",
       "f616763011"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1496,18 +1496,17 @@
       "ed0adb45df",
       "ef4f807143"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/bouclier-antimissile-parapluie-nucleaire": {
     "source": "attal-programme",
-    "titre": "Parapluie nucléaire français pour l'Europe | Gabriel Attal 2027",
+    "titre": "Parapluie nucléaire français étendu à l'Europe",
     "blocs": [
       "017c7bcb6f",
       "068aab9dda",
       "0fab8acd99",
-      "1b77e786cd",
       "1bd4a15637",
       "1f6747cbec",
       "253ecce59b",
@@ -1516,6 +1515,7 @@
       "388cd875f4",
       "3e6aaa3253",
       "55adaa4d78",
+      "679ec0ffb8",
       "94f6c07f4e",
       "967cf33b53",
       "aac833d9eb",
@@ -1525,7 +1525,7 @@
       "e2ed9cb1b4",
       "fa77f00ada"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1541,12 +1541,12 @@
       "3b82da726b",
       "3e6aaa3253",
       "64736eb563",
+      "679ec0ffb8",
       "937736efd9",
       "941d7c0f18",
       "967cf33b53",
       "b1fe07e4d2",
       "b8a8f9620a",
-      "c03dc76778",
       "c360cd67f5",
       "d7509f073b",
       "d997dd51f1",
@@ -1554,7 +1554,7 @@
       "e42e607b00",
       "f58f4db9d6"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1586,13 +1586,13 @@
       "e508f31867",
       "e8f910d60d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/capitalisation-startups": {
     "source": "attal-programme",
-    "titre": "Retraite et capitalisation | Gabriel Attal 2027",
+    "titre": "Retraite par capitalisation et innovation | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "06fde5920a",
@@ -1601,11 +1601,11 @@
       "3757da2a54",
       "3e51f90f3c",
       "3e6aaa3253",
-      "44762e9e92",
       "4f79d19b4b",
       "591214b61d",
       "64a68d62a6",
       "6536116658",
+      "679ec0ffb8",
       "67dc5d7b1d",
       "6cb29e86bb",
       "838f718aa7",
@@ -1622,13 +1622,13 @@
       "d7509f073b",
       "da16d6cb87"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/carte-famille-monoparentale": {
     "source": "attal-programme",
-    "titre": "Carte famille monoparentale | Gabriel Attal 2027",
+    "titre": "Carte famille monoparentale : la mesure proposée",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -1638,20 +1638,20 @@
       "532cf6ea1b",
       "5806377d3a",
       "5b8e57f0f1",
+      "679ec0ffb8",
       "708ba2d8d4",
       "7d7447b261",
       "967cf33b53",
       "9694566c69",
       "a92a7418f9",
       "b9bdcf1892",
-      "c03dc76778",
       "c1da6b25d5",
       "c3eecd5bf0",
       "c690a92367",
       "d7509f073b",
       "e91f8656b9"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1683,13 +1683,13 @@
       "d7509f073b",
       "dc3176a40b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/certificat-etudes-cm2": {
     "source": "attal-programme",
-    "titre": "Un certificat d'études en CM2 | Gabriel Attal 2027",
+    "titre": "Certificat d'études en CM2 : la mesure | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -1697,12 +1697,12 @@
       "0b6f101c21",
       "0fab8acd99",
       "1a89504f8e",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "530d01f537",
       "597525ff4a",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "77baae964f",
       "806f2b83bb",
       "90783dc070",
@@ -1717,13 +1717,13 @@
       "ddeded327e",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/certification-intelligence-artificielle": {
     "source": "attal-programme",
-    "titre": "Certification IA pour les jeunes | Gabriel Attal 2027",
+    "titre": "Certification IA : la proposition des jeunes du Pacte",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -1731,8 +1731,8 @@
       "253ecce59b",
       "2717c976d5",
       "3e6aaa3253",
-      "44762e9e92",
       "64e1dfca34",
+      "679ec0ffb8",
       "7153d30232",
       "744fa1fede",
       "7d017eda9b",
@@ -1741,7 +1741,7 @@
       "c0bf3a09bb",
       "d9ec6ebaf5"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1753,12 +1753,12 @@
       "0fab8acd99",
       "153377ead9",
       "173dbe3cac",
-      "1e4aeb86f8",
       "253ecce59b",
       "2cc9ae3bd4",
       "374afcdcf7",
       "3e6aaa3253",
       "5c05193ad0",
+      "679ec0ffb8",
       "698677fb82",
       "7c1548cb56",
       "967cf33b53",
@@ -1769,13 +1769,13 @@
       "ec1e60cbc8",
       "f50dda0869"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/climatisation-etablissements": {
     "source": "attal-programme",
-    "titre": "Plan de climatisation d'urgence | Gabriel Attal 2027",
+    "titre": "Climatisation des écoles et hôpitaux | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -1785,9 +1785,9 @@
       "2c2f5cc870",
       "2ca8afd009",
       "3e6aaa3253",
-      "44762e9e92",
       "5917cf5ff9",
       "64736eb563",
+      "679ec0ffb8",
       "85153c4ed0",
       "8b675f87d2",
       "941d7c0f18",
@@ -1800,23 +1800,23 @@
       "d997dd51f1",
       "e42e607b00"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/commande-publique-defense": {
     "source": "attal-programme",
-    "titre": "PME de défense et commande publique | Gabriel Attal 2027",
+    "titre": "Commande publique : ouvrir la défense aux PME",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
-      "1b77e786cd",
       "1bd4a15637",
       "1e14d67fe9",
       "1f6747cbec",
       "253ecce59b",
       "310a90f024",
       "3e6aaa3253",
+      "679ec0ffb8",
       "6ff9364243",
       "8bec367e83",
       "94f6c07f4e",
@@ -1829,13 +1829,13 @@
       "e417d9697e",
       "fa77f00ada"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/commande-publique-plutot-que-subventions": {
     "source": "attal-programme",
-    "titre": "Commande publique et filières 2040 | Gabriel Attal 2027",
+    "titre": "Commande publique et filières stratégiques | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "05d010d588",
@@ -1846,8 +1846,8 @@
       "2e7a69f6e2",
       "369b4ce846",
       "3e6aaa3253",
-      "44762e9e92",
       "4bb08a20ad",
+      "679ec0ffb8",
       "7647d92864",
       "87d48e0b7f",
       "967cf33b53",
@@ -1861,7 +1861,7 @@
       "dfc208a7da",
       "e19579e29f"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1877,8 +1877,8 @@
       "26fd07f8a4",
       "3e6aaa3253",
       "426258d1c9",
-      "44762e9e92",
       "5a5bc66ffb",
+      "679ec0ffb8",
       "739e0777ca",
       "7647d92864",
       "7d674ed673",
@@ -1893,13 +1893,13 @@
       "f45dc1029c",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/conseil-discipline-primaire": {
     "source": "attal-programme",
-    "titre": "Conseil de discipline dès l'école primaire | Gabriel Attal 2027",
+    "titre": "Conseil de discipline à l'école primaire | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -1907,11 +1907,11 @@
       "0fab8acd99",
       "130bffdb6f",
       "1a89504f8e",
-      "1b77e786cd",
       "253ecce59b",
       "2f6b54617c",
       "3e6aaa3253",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "72b9daf3a6",
       "806f2b83bb",
       "8d92610dc6",
@@ -1923,13 +1923,13 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/constitution-du-travail": {
     "source": "attal-programme",
-    "titre": "Une Constitution du travail | Gabriel Attal 2027",
+    "titre": "Constitution du travail : remplacer le Code | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -1937,11 +1937,11 @@
       "258eff10c8",
       "3e6aaa3253",
       "42fbae954a",
-      "44762e9e92",
       "591214b61d",
       "5f2208d76d",
       "64a68d62a6",
       "6536116658",
+      "679ec0ffb8",
       "6cb29e86bb",
       "8f3d4df333",
       "967cf33b53",
@@ -1955,7 +1955,7 @@
       "ee10a63290",
       "f0a2d5dde2"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1970,9 +1970,9 @@
       "253ecce59b",
       "2cc9ae3bd4",
       "3e6aaa3253",
-      "44762e9e92",
       "513d834d99",
       "5af2193b3e",
+      "679ec0ffb8",
       "6d2c103463",
       "967cf33b53",
       "9b74050df2",
@@ -1983,13 +1983,13 @@
       "ec1e60cbc8",
       "f50dda0869"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/contrat-entreprise-lyceen-professionnel": {
     "source": "attal-programme",
-    "titre": "Contrat emploi pour les lycéens pros | Gabriel Attal 2027",
+    "titre": "Contrat emploi garanti pour les lycéens pros | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -1999,8 +1999,8 @@
       "253ecce59b",
       "27468d8790",
       "3e6aaa3253",
-      "44762e9e92",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "806f2b83bb",
       "967cf33b53",
       "9e8f5d41d6",
@@ -2012,13 +2012,13 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/controle-financements-etrangers-lieux-de-culte": {
     "source": "attal-programme",
-    "titre": "Financements étrangers des cultes : seuil à 1 000 €",
+    "titre": "Financements étrangers des lieux de culte dès 1 000 €",
     "blocs": [
       "017c7bcb6f",
       "0daa796318",
@@ -2026,29 +2026,29 @@
       "176b915d3c",
       "253ecce59b",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "6c2623c3ea",
       "967cf33b53",
       "e02e559d58",
       "e277290c02",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/controle-investissements-chinois": {
     "source": "attal-programme",
-    "titre": "Contrôler les investissements chinois | Gabriel Attal 2027",
+    "titre": "Investissements chinois dans les infrastructures",
     "blocs": [
       "017c7bcb6f",
       "01b519a94e",
       "0fab8acd99",
-      "1b77e786cd",
       "2281f14f33",
       "253ecce59b",
       "3e6aaa3253",
       "44b08488e8",
+      "679ec0ffb8",
       "7055e569d6",
       "72a499f831",
       "798cb56120",
@@ -2061,13 +2061,13 @@
       "d75c56d9e9",
       "e417d9697e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/corps-professionnel-aesh": {
     "source": "attal-programme",
-    "titre": "Un corps professionnel pour les AESH | Gabriel Attal 2027",
+    "titre": "Corps professionnel AESH : la proposition | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -2076,7 +2076,7 @@
       "253ecce59b",
       "2f1cb81fcd",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "82769ea5d6",
       "8e19e31a50",
       "8ed126c8b9",
@@ -2087,13 +2087,13 @@
       "f2d49953a2",
       "f409491fc4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/darpa-europeenne": {
     "source": "attal-programme",
-    "titre": "Une DARPA européenne de défense | Gabriel Attal 2027",
+    "titre": "Une agence DARPA européenne pour la défense | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -2103,7 +2103,7 @@
       "310a90f024",
       "388cd875f4",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "79e4325075",
       "94f6c07f4e",
       "967cf33b53",
@@ -2116,7 +2116,7 @@
       "fa77f00ada",
       "fe2ccee56f"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2148,22 +2148,22 @@
       "f9de1b07cc",
       "fe25a37642"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/defiscaliser-pensions-alimentaires": {
     "source": "attal-programme",
-    "titre": "Défiscaliser les pensions alimentaires | Gabriel Attal 2027",
+    "titre": "Défiscalisation des pensions alimentaires | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "253ecce59b",
       "392b5eebb6",
       "3e6aaa3253",
-      "44762e9e92",
       "5540aba3a9",
       "5b8e57f0f1",
+      "679ec0ffb8",
       "737967cd73",
       "7d7447b261",
       "89d778735e",
@@ -2178,13 +2178,13 @@
       "c690a92367",
       "d7509f073b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/delai-deux-mois-porteurs-projets": {
     "source": "attal-programme",
-    "titre": "Délai de 2 mois pour l'administration | Gabriel Attal 2027",
+    "titre": "Délai de deux mois pour les porteurs de projets",
     "blocs": [
       "017c7bcb6f",
       "021a0bc893",
@@ -2193,9 +2193,9 @@
       "33500e6c11",
       "33bf4c5887",
       "3e6aaa3253",
-      "44762e9e92",
       "55c8a13e25",
       "5f35770210",
+      "679ec0ffb8",
       "6bfbd16341",
       "7023b4f1ad",
       "8b4726dbbb",
@@ -2208,13 +2208,13 @@
       "f4cd8b2e28",
       "fa07fe0026"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/delit-d-entrisme": {
     "source": "attal-programme",
-    "titre": "Délit d'entrisme : la proposition | Gabriel Attal 2027",
+    "titre": "Délit d'entrisme : sanctionner l'infiltration",
     "blocs": [
       "017c7bcb6f",
       "07fc3b9a2b",
@@ -2222,20 +2222,20 @@
       "253ecce59b",
       "3e6aaa3253",
       "3f22f9c13d",
-      "44762e9e92",
       "4f3aebe6b1",
+      "679ec0ffb8",
       "6e20124a82",
       "967cf33b53",
       "a09f46a5cf",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/delit-maintien-illicite": {
     "source": "attal-programme",
-    "titre": "Gens du voyage : délit de maintien illicite | Gabriel Attal 2027",
+    "titre": "Occupations illégales : un délit de maintien illicite",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -2244,13 +2244,13 @@
       "426258d1c9",
       "53cae929a5",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "7ce9803366",
       "8330898089",
       "967cf33b53",
       "a009ae888d",
       "ad6262b166",
-      "c03dc76778",
       "c1da6b25d5",
       "d7509f073b",
       "dc25512795",
@@ -2258,7 +2258,7 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2279,7 +2279,7 @@
       "e80d896202",
       "f059b8a87b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2308,7 +2308,7 @@
       "e80d896202",
       "e83050e05a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2337,20 +2337,19 @@
       "edf967dd8c",
       "f6c51ba91f"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/depistage-pfas-captages": {
     "source": "attal-programme",
-    "titre": "Dépister les PFAS dans les captages | Gabriel Attal 2027",
+    "titre": "PFAS : dépistage automatique dans l'eau potable",
     "blocs": [
       "017c7bcb6f",
       "06056ea78e",
       "0f160c167b",
       "0fab8acd99",
       "10d59d629a",
-      "1b77e786cd",
       "1d4fa05b66",
       "253ecce59b",
       "3e6aaa3253",
@@ -2358,6 +2357,7 @@
       "4675113b98",
       "5e7da85a25",
       "667849e388",
+      "679ec0ffb8",
       "83170bb919",
       "9676fbd4c1",
       "967cf33b53",
@@ -2366,7 +2366,7 @@
       "d7509f073b",
       "f6c51ba91f"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2387,7 +2387,7 @@
       "d7509f073b",
       "dc1e7a7820"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2400,15 +2400,15 @@
       "253ecce59b",
       "2c0c2bebca",
       "3e6aaa3253",
-      "44762e9e92",
       "4bc64346f6",
+      "679ec0ffb8",
       "7af64ac799",
       "8492ad800f",
       "967cf33b53",
       "e72f8a7d35",
       "e80d896202"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2428,7 +2428,7 @@
       "dad06fd009",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2444,7 +2444,7 @@
       "3bb7ae54a0",
       "3e6aaa3253",
       "645abdb69e",
-      "76db4672fb",
+      "679ec0ffb8",
       "967cf33b53",
       "9a5d75b4e2",
       "abbad5fc1a",
@@ -2454,19 +2454,18 @@
       "bcae6dcae8",
       "da88c39427"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/diviser-par-deux-dependance-militaire": {
     "source": "attal-programme",
-    "titre": "Souveraineté européenne sur les armements | Gabriel Attal 2027",
+    "titre": "Souveraineté militaire européenne : réduire la dépendance",
     "blocs": [
       "017c7bcb6f",
       "05f8b21779",
       "0fab8acd99",
       "10e8988d40",
-      "1b77e786cd",
       "1bd4a15637",
       "1f6747cbec",
       "22946d7986",
@@ -2475,6 +2474,7 @@
       "310a90f024",
       "388cd875f4",
       "3e6aaa3253",
+      "679ec0ffb8",
       "94f6c07f4e",
       "967cf33b53",
       "aac833d9eb",
@@ -2486,7 +2486,7 @@
       "d7509f073b",
       "fa77f00ada"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2501,7 +2501,7 @@
       "253ecce59b",
       "395958279e",
       "3e6aaa3253",
-      "76db4672fb",
+      "679ec0ffb8",
       "8a8aabca8b",
       "941d7c0f18",
       "967cf33b53",
@@ -2515,18 +2515,17 @@
       "e42e607b00",
       "f486a447b3"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/dome-de-fer-europeen": {
     "source": "attal-programme",
-    "titre": "Dôme de fer européen : missiles et drones | Gabriel Attal 2027",
+    "titre": "Dôme de fer européen contre missiles et drones",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "17ff3a9632",
-      "1b77e786cd",
       "1bd4a15637",
       "1f6747cbec",
       "213ab7e03c",
@@ -2535,6 +2534,7 @@
       "310a90f024",
       "388cd875f4",
       "3e6aaa3253",
+      "679ec0ffb8",
       "94f6c07f4e",
       "967cf33b53",
       "aac833d9eb",
@@ -2544,7 +2544,7 @@
       "e2ed9cb1b4",
       "e98ba4bd12"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2573,7 +2573,7 @@
       "e80d896202",
       "e83050e05a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2589,11 +2589,11 @@
       "426c5bc06f",
       "57a2e383b2",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "967cf33b53",
       "ad6262b166",
       "b4eab75bea",
-      "c03dc76778",
       "c1da6b25d5",
       "d2ce2fa27c",
       "d7509f073b",
@@ -2605,19 +2605,19 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/double-regle-d-or-depenses-d-avenir": {
     "source": "attal-programme",
-    "titre": "Double règle d'or budgétaire | Gabriel Attal 2027",
+    "titre": "Double règle d'or budgétaire dans la Constitution",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "253ecce59b",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "8911cc7e7a",
       "967cf33b53",
       "9d1324104b",
@@ -2628,25 +2628,25 @@
       "eb58556fd2",
       "f39ada4a38"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/doubler-subventions-geoenergie": {
     "source": "attal-programme",
-    "titre": "Géoénergie : 160 millions d'euros par an | Gabriel Attal 2027",
+    "titre": "Géoénergie : doubler les subventions dès 2027",
     "blocs": [
       "017c7bcb6f",
       "0c4f76ffd7",
       "0f90d8a44e",
       "0fab8acd99",
       "1792bd8588",
-      "1b77e786cd",
       "24e3b13728",
       "253ecce59b",
       "2583a440ac",
       "3e6aaa3253",
       "659184b1eb",
+      "679ec0ffb8",
       "824238f135",
       "82fe1df6cc",
       "967cf33b53",
@@ -2660,24 +2660,24 @@
       "d7509f073b",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/droit-a-la-climatisation": {
     "source": "attal-programme",
-    "titre": "Droit à la clim et à la rénovation | Gabriel Attal 2027",
+    "titre": "Droit à la climatisation et à la rénovation | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "044545f974",
       "0fab8acd99",
       "253ecce59b",
       "3e6aaa3253",
-      "44762e9e92",
       "48d23ede67",
       "60f07ae092",
       "64736eb563",
       "673af5a3da",
+      "679ec0ffb8",
       "6b7030d5d4",
       "6ff72adbd7",
       "875573da26",
@@ -2692,13 +2692,13 @@
       "e42e607b00",
       "e80d896202"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/droit-au-brut": {
     "source": "attal-programme",
-    "titre": "Droit au brut : jusqu'à 270 € nets de plus | Gabriel Attal 2027",
+    "titre": "Supprimer la CSG : jusqu'à 270 € nets de plus",
     "blocs": [
       "017c7bcb6f",
       "09b50be6ca",
@@ -2709,9 +2709,9 @@
       "298d192808",
       "3786f92150",
       "3e6aaa3253",
-      "44762e9e92",
       "533aa631d7",
       "591214b61d",
+      "679ec0ffb8",
       "6b602f5877",
       "6f4f887ff2",
       "7f17331231",
@@ -2726,17 +2726,16 @@
       "d9ab73d6fb",
       "ee806a2d3c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/droit-au-repit": {
     "source": "attal-programme",
-    "titre": "Droit au répit : familles monoparentales | Gabriel Attal 2027",
+    "titre": "Droit au répit pour les parents seuls | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
-      "1b77e786cd",
       "253ecce59b",
       "392b5eebb6",
       "3e6aaa3253",
@@ -2744,6 +2743,7 @@
       "5806377d3a",
       "5b8e57f0f1",
       "5c98b47a51",
+      "679ec0ffb8",
       "89d778735e",
       "967cf33b53",
       "9694566c69",
@@ -2755,13 +2755,13 @@
       "d7509f073b",
       "e75e6e248e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/durcir-regroupement-familial": {
     "source": "attal-programme",
-    "titre": "Regroupement familial : la réforme Attal | Gabriel Attal 2027",
+    "titre": "Regroupement familial : les nouvelles règles | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0c68676e73",
@@ -2770,8 +2770,8 @@
       "19c3fe3398",
       "253ecce59b",
       "3e6aaa3253",
-      "44762e9e92",
       "4914e43d6b",
+      "679ec0ffb8",
       "78705445ee",
       "7a4b4c92b1",
       "7f50d4cca4",
@@ -2782,13 +2782,13 @@
       "e53d11e13a",
       "e689cf0414"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/ecoles-adaptees-changement-climatique": {
     "source": "attal-programme",
-    "titre": "Écoles et hôpitaux adaptés au climat | Gabriel Attal 2027",
+    "titre": "Adaptation des écoles et hôpitaux au climat | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -2799,8 +2799,8 @@
       "1a89504f8e",
       "253ecce59b",
       "3e6aaa3253",
-      "44762e9e92",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "806f2b83bb",
       "8e7312dcc8",
       "967cf33b53",
@@ -2811,20 +2811,20 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035": {
     "source": "attal-programme",
-    "titre": "Défense : 3,5 % du PIB en 2035 | Gabriel Attal 2027",
+    "titre": "Budget défense : 3 % du PIB en 2032 | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "253ecce59b",
       "3e6aaa3253",
-      "44762e9e92",
       "54aaccdaf6",
+      "679ec0ffb8",
       "715691cccc",
       "7cfea8be5f",
       "967cf33b53",
@@ -2832,13 +2832,13 @@
       "b05411411f",
       "be4aa877a9"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/encadrer-ventes-animaux-en-ligne": {
     "source": "attal-programme",
-    "titre": "Encadrer les ventes d'animaux en ligne | Gabriel Attal 2027",
+    "titre": "Vente d'animaux en ligne : encadrement proposé",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -2847,12 +2847,12 @@
       "4894ba5eeb",
       "6307bad68b",
       "67937bdb26",
+      "679ec0ffb8",
       "967cf33b53",
       "a059510c2e",
-      "c03dc76778",
       "d7509f073b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2873,7 +2873,7 @@
       "cf6421a16b",
       "e80d896202"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2887,10 +2887,10 @@
       "0f69579d03",
       "0fab8acd99",
       "1a89504f8e",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "806f2b83bb",
       "967cf33b53",
       "ab8c935cf1",
@@ -2902,7 +2902,7 @@
       "e4353a6d9d",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2932,7 +2932,7 @@
       "ea2d01ba5c",
       "f6f74aafec"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2961,13 +2961,13 @@
       "dc3176a40b",
       "fe25a37642"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/essai-clinique-90-jours": {
     "source": "attal-programme",
-    "titre": "Essais cliniques en 90 jours | Gabriel Attal 2027",
+    "titre": "Essais cliniques : passer de 180 à 90 jours | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0f160c167b",
@@ -2977,8 +2977,8 @@
       "253ecce59b",
       "3e6aaa3253",
       "3f5c389bac",
-      "44762e9e92",
       "5e7da85a25",
+      "679ec0ffb8",
       "79cd29d6c0",
       "847636ee68",
       "9676fbd4c1",
@@ -2990,13 +2990,13 @@
       "e80d896202",
       "e83050e05a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/etats-unis-d-europe": {
     "source": "attal-programme",
-    "titre": "Les États-Unis d'Europe selon Attal | Gabriel Attal 2027",
+    "titre": "États-Unis d'Europe : le projet d'Attal | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "01b519a94e",
@@ -3006,9 +3006,9 @@
       "253ecce59b",
       "3e6aaa3253",
       "41a3829631",
-      "44762e9e92",
       "501a446f07",
       "5894a796d7",
+      "679ec0ffb8",
       "798cb56120",
       "7c1bbd21ec",
       "826d0a71ed",
@@ -3024,13 +3024,13 @@
       "d75c56d9e9",
       "fc9c3c50d0"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/evaluer-licences-masters": {
     "source": "attal-programme",
-    "titre": "Réformer les licences et masters | Gabriel Attal 2027",
+    "titre": "Évaluer licences et masters tous les 3 ans | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -3042,10 +3042,10 @@
       "253ecce59b",
       "33a1f07bb5",
       "3e6aaa3253",
-      "44762e9e92",
       "4acd620ece",
       "5c0bd3f7cf",
       "6296344ad2",
+      "679ec0ffb8",
       "806f2b83bb",
       "967cf33b53",
       "96cdc2a2e8",
@@ -3056,13 +3056,13 @@
       "e508f31867",
       "eb473a5b67"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/excuse-de-minorite-attenuee": {
     "source": "attal-programme",
-    "titre": "Excuse de minorité : la réforme Attal | Gabriel Attal 2027",
+    "titre": "Excuse de minorité : fin de l'automaticité | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0cd54fa83f",
@@ -3070,9 +3070,9 @@
       "253ecce59b",
       "3e6aaa3253",
       "426258d1c9",
-      "44762e9e92",
       "5a5bc66ffb",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "967cf33b53",
       "9c0f6602da",
@@ -3086,13 +3086,13 @@
       "f45dc1029c",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/expulser-trafiquants-logements-sociaux": {
     "source": "attal-programme",
-    "titre": "Expulser rapidement les trafiquants des logements sociaux",
+    "titre": "Expulsion accélérée des trafiquants en logement social",
     "blocs": [
       "017c7bcb6f",
       "0daa606ec9",
@@ -3100,30 +3100,30 @@
       "253ecce59b",
       "3a302341c5",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "967cf33b53",
       "adec942504",
       "c9652c7720",
       "fe6da1292f",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/extension-batiments-elevage": {
     "source": "attal-programme",
-    "titre": "Bâtiments d'élevage : simplifier l'extension | Gabriel Attal 2027",
+    "titre": "Extension des bâtiments d'élevage simplifiée | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "13576d328e",
       "153377ead9",
       "173dbe3cac",
-      "1e4aeb86f8",
       "253ecce59b",
       "3e6aaa3253",
       "5c05193ad0",
+      "679ec0ffb8",
       "967cf33b53",
       "9b74050df2",
       "afb8f28d75",
@@ -3133,13 +3133,13 @@
       "ec1e60cbc8",
       "f50dda0869"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/faciliter-donations": {
     "source": "attal-programme",
-    "titre": "Donations aux petits-enfants : la réforme | Gabriel Attal 2027",
+    "titre": "Donations aux petits-enfants : jusqu'à 100 000 €",
     "blocs": [
       "017c7bcb6f",
       "07dfcf93cb",
@@ -3152,8 +3152,8 @@
       "3a3c42e773",
       "3c338c2c0f",
       "3e6aaa3253",
-      "44762e9e92",
       "498dfc93b6",
+      "679ec0ffb8",
       "6cb29e86bb",
       "7ebd53fc09",
       "967cf33b53",
@@ -3165,13 +3165,13 @@
       "e417d9697e",
       "ec1e60cbc8"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/facturation-tarif-camping": {
     "source": "attal-programme",
-    "titre": "Occupation illégale : tarif camping | Gabriel Attal 2027",
+    "titre": "Occupation illégale : facturer au tarif camping",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -3181,12 +3181,12 @@
       "426258d1c9",
       "606fd3fba2",
       "658d25c96f",
+      "679ec0ffb8",
       "6b16b1f325",
       "7647d92864",
       "8e0f8712e2",
       "967cf33b53",
       "ad6262b166",
-      "c03dc76778",
       "c1da6b25d5",
       "d7509f073b",
       "dc25512795",
@@ -3194,25 +3194,25 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/fermer-cent-colleges-difficulte": {
     "source": "attal-programme",
-    "titre": "Fermer 100 collèges en difficulté | Gabriel Attal 2027",
+    "titre": "Fermer 100 collèges en difficulté scolaire | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
       "098836b42e",
       "0fab8acd99",
       "1a89504f8e",
-      "1b77e786cd",
       "253ecce59b",
       "313ff9235d",
       "3e6aaa3253",
       "4e452dc582",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "77d904319a",
       "77e1b99d65",
       "806f2b83bb",
@@ -3224,32 +3224,32 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/fichier-interdits-de-detention": {
     "source": "attal-programme",
-    "titre": "Fichier des interdits de détenir un animal | Gabriel Attal 2027",
+    "titre": "Fichier national des interdits de détenir un animal",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "253ecce59b",
       "3e6aaa3253",
+      "679ec0ffb8",
       "967cf33b53",
-      "c03dc76778",
       "c2cb87ac58",
       "c456375f32",
       "d546acd23a",
       "d7509f073b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/financement-sante-cinq-ans": {
     "source": "attal-programme",
-    "titre": "Financement de la santé sur 5 ans | Gabriel Attal 2027",
+    "titre": "Financement de la santé sur cinq ans | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0f160c167b",
@@ -3258,9 +3258,9 @@
       "1d4fa05b66",
       "253ecce59b",
       "3e6aaa3253",
-      "44762e9e92",
       "4ce1522c72",
       "5e7da85a25",
+      "679ec0ffb8",
       "9676fbd4c1",
       "967cf33b53",
       "9862219e47",
@@ -3271,7 +3271,7 @@
       "e83050e05a",
       "f6c51ba91f"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3299,7 +3299,7 @@
       "e417d9697e",
       "ec1e60cbc8"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3327,17 +3327,16 @@
       "e417d9697e",
       "f50dda0869"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/fonds-investissement-defense": {
     "source": "attal-programme",
-    "titre": "Fonds d'investissement : PME de défense | Gabriel Attal 2027",
+    "titre": "Fonds d'investissement pour les PME de la défense",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
-      "1b77e786cd",
       "1bd4a15637",
       "1f6747cbec",
       "23c8e4c3d9",
@@ -3345,6 +3344,7 @@
       "310a90f024",
       "388cd875f4",
       "3e6aaa3253",
+      "679ec0ffb8",
       "688ef2dee3",
       "8d65e8ee7d",
       "94f6c07f4e",
@@ -3356,7 +3356,7 @@
       "e417d9697e",
       "fa77f00ada"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3384,7 +3384,7 @@
       "c5cfaf89cf",
       "f942f4b637"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3404,7 +3404,7 @@
       "ca1afc64ad",
       "ffd84941fb"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3441,11 +3441,11 @@
       "098836b42e",
       "0fab8acd99",
       "1a89504f8e",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "5b572d5581",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "806f2b83bb",
       "967cf33b53",
       "9b8feb0f34",
@@ -3457,23 +3457,23 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/former-tous-francais-ia": {
     "source": "attal-programme",
-    "titre": "Former les Français à l'IA | Gabriel Attal 2027",
+    "titre": "Formation à l'IA pour tous les Français | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "09b50be6ca",
       "0fab8acd99",
-      "1e4aeb86f8",
       "253ecce59b",
       "298d192808",
       "3e6aaa3253",
       "508f44f8d0",
       "591214b61d",
+      "679ec0ffb8",
       "6b602f5877",
       "85fb952714",
       "967cf33b53",
@@ -3486,24 +3486,24 @@
       "e0c1108560",
       "ed0cd14c39"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/fusion-nucleaire-europe": {
     "source": "attal-programme",
-    "titre": "Fusion nucléaire : le projet européen | Gabriel Attal 2027",
+    "titre": "Fusion nucléaire : un projet européen commun | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0c4f76ffd7",
       "0f90d8a44e",
       "0fab8acd99",
       "1792bd8588",
-      "1b77e786cd",
       "253ecce59b",
       "2583a440ac",
       "3e6aaa3253",
       "5f35770210",
+      "679ec0ffb8",
       "824238f135",
       "967cf33b53",
       "a867adbde8",
@@ -3515,20 +3515,20 @@
       "d7509f073b",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/garantie-universelle-des-loyers": {
     "source": "attal-programme",
-    "titre": "Garantie universelle des loyers | Gabriel Attal 2027",
+    "titre": "Garantie universelle des loyers : le projet | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "253ecce59b",
       "3e6aaa3253",
-      "44762e9e92",
       "670fc78a0e",
+      "679ec0ffb8",
       "6cb676f99e",
       "91dceb863e",
       "967cf33b53",
@@ -3538,13 +3538,13 @@
       "ddc9b9feae",
       "e868544aa8"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/groupes-de-niveau-college": {
     "source": "attal-programme",
-    "titre": "Groupes de niveau au collège | Gabriel Attal 2027",
+    "titre": "Groupes de niveau au collège dès 2027 | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -3552,11 +3552,11 @@
       "0a4d25aec8",
       "0fab8acd99",
       "1a89504f8e",
-      "1b77e786cd",
       "253ecce59b",
       "26bf9d18ac",
       "3e6aaa3253",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "7afe4d3199",
       "806f2b83bb",
       "83d5adfab2",
@@ -3570,7 +3570,7 @@
       "e508f31867",
       "eb45e79694"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3581,13 +3581,13 @@
       "017c7bcb6f",
       "070aacc79d",
       "0fab8acd99",
-      "1b77e786cd",
       "253ecce59b",
       "3bb7ae54a0",
       "3e6aaa3253",
       "3f62914eb4",
       "434fdb08b9",
       "645abdb69e",
+      "679ec0ffb8",
       "686d0a7921",
       "6f1ca43c49",
       "967cf33b53",
@@ -3597,25 +3597,25 @@
       "c96bf106ef",
       "da88c39427"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/ia-savoirs-fondamentaux": {
     "source": "attal-programme",
-    "titre": "L'IA au socle des savoirs fondamentaux | Gabriel Attal 2027",
+    "titre": "L'IA comme savoir fondamental à l'école | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
       "098836b42e",
       "0fab8acd99",
       "1a89504f8e",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "5a515ce3fc",
       "5bb01f0933",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "806f2b83bb",
       "84354f4c20",
       "967cf33b53",
@@ -3626,7 +3626,7 @@
       "d7509f073b",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3647,17 +3647,16 @@
       "f965fa6eef",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/ia-traitement-judiciaire": {
     "source": "attal-programme",
-    "titre": "Justice et IA : accélérer les jugements | Gabriel Attal 2027",
+    "titre": "IA et justice : réduire les délais de jugement",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
-      "1b77e786cd",
       "1bd4862c12",
       "253ecce59b",
       "3523b33aa8",
@@ -3665,6 +3664,7 @@
       "426258d1c9",
       "5a5bc66ffb",
       "606fd3fba2",
+      "679ec0ffb8",
       "6e21904a7c",
       "791efc8399",
       "967cf33b53",
@@ -3676,13 +3676,13 @@
       "f45dc1029c",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/immigration-systeme-a-points": {
     "source": "attal-programme",
-    "titre": "Immigration : un système à points | Gabriel Attal 2027",
+    "titre": "Immigration à points : critères et quotas | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0c68676e73",
@@ -3692,24 +3692,24 @@
       "35859a29a8",
       "3e6aaa3253",
       "488678a297",
+      "679ec0ffb8",
       "78705445ee",
       "79e56c4fa8",
       "7a4b4c92b1",
       "7e84ea4c31",
       "967cf33b53",
       "b99ac07805",
-      "c03dc76778",
       "d7509f073b",
       "e53d11e13a",
       "e689cf0414"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/imprescriptibilite-crimes-sexuels-mineurs": {
     "source": "attal-programme",
-    "titre": "Crimes sexuels sur mineurs imprescriptibles | Gabriel Attal 2027",
+    "titre": "Crimes sexuels sur mineurs : vers l'imprescriptibilité",
     "blocs": [
       "017c7bcb6f",
       "0c26d56a2c",
@@ -3720,19 +3720,19 @@
       "41ee861de7",
       "434be86f1c",
       "5a5bc66ffb",
+      "679ec0ffb8",
       "6901c3c48a",
       "69993cff8a",
       "78eba2ab01",
       "967cf33b53",
       "9f0f2f757b",
       "b945b71775",
-      "c03dc76778",
       "c32e85164e",
       "d7509f073b",
       "f942f4b637",
       "fb310eb16e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3761,13 +3761,13 @@
       "f6c51ba91f",
       "fec3d14625"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/interconnecter-fichiers": {
     "source": "attal-programme",
-    "titre": "Interconnecter police, justice et Éducation | Gabriel Attal 2027",
+    "titre": "Fichiers police, justice et Éducation interconnectés",
     "blocs": [
       "017c7bcb6f",
       "048e50adcc",
@@ -3781,16 +3781,16 @@
       "41ee861de7",
       "434be86f1c",
       "5a5bc66ffb",
+      "679ec0ffb8",
       "78eba2ab01",
       "967cf33b53",
       "98fcd6d07c",
       "b945b71775",
-      "c03dc76778",
       "d7509f073b",
       "f942f4b637",
       "fb310eb16e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3818,27 +3818,27 @@
       "e417d9697e",
       "f80c920cff"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/interdiction-territoire-delit-etranger-irregulier": {
     "source": "attal-programme",
-    "titre": "Interdiction du territoire pour les étrangers en situation…",
+    "titre": "Interdiction du territoire pour tout délit d'un sans-papiers",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "253ecce59b",
       "3d136b984a",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "7a5c705488",
       "93ee9b6859",
       "967cf33b53",
       "e3933f738a",
       "e53d11e13a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3849,13 +3849,13 @@
       "017c7bcb6f",
       "09b50be6ca",
       "0fab8acd99",
-      "1b77e786cd",
       "219b07f0f4",
       "253ecce59b",
       "298d192808",
       "3e6aaa3253",
       "5846085496",
       "591214b61d",
+      "679ec0ffb8",
       "7fc0a1c78f",
       "85fb952714",
       "967cf33b53",
@@ -3867,13 +3867,13 @@
       "d9ab73d6fb",
       "e0c1108560"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/interessement-vers-epargne-retraite": {
     "source": "attal-programme",
-    "titre": "Intéressement et épargne retraite | Gabriel Attal 2027",
+    "titre": "Intéressement fléché vers l'épargne retraite | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "09b50be6ca",
@@ -3884,26 +3884,26 @@
       "3e6aaa3253",
       "5065a35698",
       "508213f166",
+      "679ec0ffb8",
       "6b602f5877",
       "85fb952714",
       "967cf33b53",
       "a594aa2ea1",
       "abbad5fc1a",
       "b04e0bc585",
-      "c03dc76778",
       "c0e0696034",
       "d6df22153e",
       "d7509f073b",
       "d9ab73d6fb",
       "e0c1108560"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle": {
     "source": "attal-programme",
-    "titre": "Référendum annuel : la proposition | Gabriel Attal 2027",
+    "titre": "Référendum annuel : les Français décident | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -3913,9 +3913,9 @@
       "2d55da188b",
       "33500e6c11",
       "3e6aaa3253",
-      "44762e9e92",
       "4ff925fe23",
       "5040e08ee3",
+      "679ec0ffb8",
       "6e69f18b2d",
       "8b4726dbbb",
       "8f9171c19d",
@@ -3925,22 +3925,22 @@
       "d7509f073b",
       "feb84cb49c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/juge-statue-sous-quarante-huit-heures": {
     "source": "attal-programme",
-    "titre": "Gens du voyage : évacuation en 48 heures | Gabriel Attal 2027",
+    "titre": "Évacuation illégale : décision en 48 heures | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "02805eb1ce",
       "0fab8acd99",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "426258d1c9",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "967cf33b53",
       "ad6262b166",
@@ -3954,7 +3954,7 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3985,7 +3985,7 @@
       "df796caa84",
       "ef4f807143"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4014,18 +4014,18 @@
   },
   "https://attalpresident.fr/programme/mesures/lithium-massif-central-alsace": {
     "source": "attal-programme",
-    "titre": "Lithium français : Massif central et Alsace | Gabriel Attal 2027",
+    "titre": "Minage de lithium : Massif central et Alsace | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0f90d8a44e",
       "0fab8acd99",
       "1792bd8588",
-      "1b77e786cd",
       "214debec85",
       "253ecce59b",
       "2583a440ac",
       "3e6aaa3253",
       "5f35770210",
+      "679ec0ffb8",
       "824238f135",
       "967cf33b53",
       "b2840e3e1b",
@@ -4037,17 +4037,16 @@
       "eb1e06d5d1",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/livre-blanc-defense-2027": {
     "source": "attal-programme",
-    "titre": "Défense : la doctrine d'Attal | Gabriel Attal 2027",
+    "titre": "Défense : un nouveau Livre blanc dès 2027 | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
-      "1b77e786cd",
       "1f6747cbec",
       "24e10f4cd2",
       "253ecce59b",
@@ -4058,6 +4057,7 @@
       "3e6aaa3253",
       "4ae4c8d25f",
       "521e0ca2d9",
+      "679ec0ffb8",
       "94f6c07f4e",
       "967cf33b53",
       "aac833d9eb",
@@ -4069,7 +4069,7 @@
       "e2ed9cb1b4",
       "fa77f00ada"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4081,13 +4081,13 @@
       "0c26d56a2c",
       "0fab8acd99",
       "1980357f94",
-      "1b77e786cd",
       "253ecce59b",
       "26bef7ad89",
       "2a6752301a",
       "392b5eebb6",
       "3e6aaa3253",
       "41ee861de7",
+      "679ec0ffb8",
       "75f94c9f4a",
       "78eba2ab01",
       "967cf33b53",
@@ -4097,24 +4097,24 @@
       "fb310eb16e",
       "fd669f5881"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale": {
     "source": "attal-programme",
-    "titre": "Loi de paix fiscale 2027 | Gabriel Attal 2027",
+    "titre": "Loi de paix fiscale et normative sur 5 ans | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0ae5ce64ba",
       "0fab8acd99",
       "253ecce59b",
       "3e6aaa3253",
-      "44762e9e92",
       "50f8831009",
       "591214b61d",
       "64b348fd1d",
       "6536116658",
+      "679ec0ffb8",
       "6cb29e86bb",
       "7aaafc8b71",
       "8f3d4df333",
@@ -4131,23 +4131,23 @@
       "d7999c3e36",
       "e417d9697e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/loi-programmation-logement": {
     "source": "attal-programme",
-    "titre": "Loi de programmation logement sur cinq ans | Gabriel Attal 2027",
+    "titre": "Loi logement sur cinq ans : le programme | Gabriel Attal 2027",
     "blocs": [
       "00da71bcd2",
       "017c7bcb6f",
       "0fab8acd99",
       "18bafec09d",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "4965127a1d",
       "4fe7379b41",
+      "679ec0ffb8",
       "7cf997b488",
       "967cf33b53",
       "b8a8f9620a",
@@ -4156,13 +4156,13 @@
       "e417d9697e",
       "ecdd368b6a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant": {
     "source": "attal-programme",
-    "titre": "Redonner le pouvoir aux maires | Gabriel Attal 2027",
+    "titre": "Pouvoirs du maire : le programme d'Attal | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -4173,7 +4173,7 @@
       "2d55da188b",
       "33500e6c11",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "688d188865",
       "6e533b45b2",
       "7f0fc0c06c",
@@ -4191,13 +4191,13 @@
       "f258f51849",
       "feb84cb49c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/matieres-premieres-diplomatie": {
     "source": "attal-programme",
-    "titre": "Matières premières et diplomatie | Gabriel Attal 2027",
+    "titre": "Matières premières et diplomatie française | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0c4f76ffd7",
@@ -4210,8 +4210,8 @@
       "350dda99c2",
       "3e6aaa3253",
       "3f4498dfc8",
-      "44762e9e92",
       "5f35770210",
+      "679ec0ffb8",
       "824238f135",
       "967cf33b53",
       "aac833d9eb",
@@ -4222,13 +4222,13 @@
       "f4aed3a7b4",
       "f5ec511db7"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/methode-singapour": {
     "source": "attal-programme",
-    "titre": "La méthode de Singapour en maths pour tous | Gabriel Attal 2027",
+    "titre": "Méthode de Singapour en maths : la généraliser",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -4236,11 +4236,11 @@
       "0fab8acd99",
       "11b6530e1e",
       "1a89504f8e",
-      "1b77e786cd",
       "253ecce59b",
       "37f3f6031b",
       "39be36e180",
       "3e6aaa3253",
+      "679ec0ffb8",
       "6ebe05dc2c",
       "7cf66cbba1",
       "806f2b83bb",
@@ -4255,13 +4255,13 @@
       "e508f31867",
       "ed8fbb33df"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/mille-euros-par-nouveau-ne": {
     "source": "attal-programme",
-    "titre": "1 000 € versés à chaque naissance | Gabriel Attal 2027",
+    "titre": "1 000 € à la naissance : l'épargne retraite dès 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -4271,10 +4271,10 @@
       "2e364316ef",
       "3e51f90f3c",
       "3e6aaa3253",
-      "44762e9e92",
       "4f79d19b4b",
       "591214b61d",
       "61700c8a6d",
+      "679ec0ffb8",
       "967cf33b53",
       "9b0cc9ff0c",
       "ab76ea64dc",
@@ -4285,7 +4285,7 @@
       "e417d9697e",
       "f07940f34d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4297,13 +4297,13 @@
       "044545f974",
       "06056ea78e",
       "0fab8acd99",
-      "1b77e786cd",
       "2221a8c5bc",
       "253ecce59b",
       "3e6aaa3253",
       "5b907f7e88",
       "63cb9928ac",
       "64736eb563",
+      "679ec0ffb8",
       "941d7c0f18",
       "967cf33b53",
       "b1fe07e4d2",
@@ -4314,7 +4314,7 @@
       "d7509f073b",
       "e42e607b00"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4334,19 +4334,18 @@
       "967cf33b53",
       "ce2e1e907b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/moins-d-echelons-chefs-de-terrain": {
     "source": "attal-programme",
-    "titre": "Moins d'échelons, plus d'autonomie locale | Gabriel Attal 2027",
+    "titre": "Réduire les échelons, renforcer le terrain | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "021a0bc893",
       "0bfc438713",
       "0fab8acd99",
-      "1b77e786cd",
       "1d4583b04b",
       "253ecce59b",
       "33500e6c11",
@@ -4354,6 +4353,7 @@
       "3e6aaa3253",
       "55c8a13e25",
       "5f35770210",
+      "679ec0ffb8",
       "7006508372",
       "8b4726dbbb",
       "8f3d4df333",
@@ -4362,7 +4362,7 @@
       "a80c3c21f3",
       "e2f9d047bc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4383,7 +4383,7 @@
       "bf4bddd206",
       "d7509f073b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4404,13 +4404,13 @@
       "d492246a58",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/orientation-des-le-college-filieres-bouchees": {
     "source": "attal-programme",
-    "titre": "S'orienter dès le collège | Gabriel Attal 2027",
+    "titre": "Orientation dès le collège et filières bouchées",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -4420,15 +4420,15 @@
       "3dc998f8e6",
       "3e6aaa3253",
       "40f2f57fed",
-      "44762e9e92",
       "58fb1e7649",
+      "679ec0ffb8",
       "6e3589b113",
       "7153d30232",
       "7a0281047d",
       "967cf33b53",
       "9c668dbddd"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4450,7 +4450,7 @@
       "e80d896202",
       "f6c6e8a56f"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4479,7 +4479,7 @@
       "ec1e60cbc8",
       "f50dda0869"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4509,7 +4509,7 @@
       "ed2546fc90",
       "f64761f506"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4540,7 +4540,7 @@
       "d7509f073b",
       "f5e88a6f01"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4573,28 +4573,28 @@
       "f001ff86ef",
       "f04b8dd961"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/parcoursup-pour-l-alternance": {
     "source": "attal-programme",
-    "titre": "Un Parcoursup pour l'alternance | Gabriel Attal 2027",
+    "titre": "Plateforme unique pour l'alternance | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "1c365149c8",
       "253ecce59b",
       "3e6aaa3253",
-      "44762e9e92",
       "590f4ad794",
+      "679ec0ffb8",
       "7153d30232",
       "967cf33b53",
       "abbad5fc1a",
       "d1650a1358",
       "efdd7b7481"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4616,23 +4616,23 @@
       "4d696cc82d",
       "4eef092a65",
       "5a5bc66ffb",
+      "679ec0ffb8",
       "6fb812c7fe",
       "78eba2ab01",
       "7db366a1ae",
       "967cf33b53",
       "ac1c5c601b",
-      "c03dc76778",
       "d7509f073b",
       "f942f4b637",
       "fb310eb16e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/perenniser-videoprotection-algorithmique": {
     "source": "attal-programme",
-    "titre": "Vidéoprotection algorithmique : le projet Attal",
+    "titre": "Vidéoprotection algorithmique : pérenniser le dispositif JO",
     "blocs": [
       "017c7bcb6f",
       "0c885f5f9d",
@@ -4642,18 +4642,18 @@
       "3256df00e2",
       "37b82db367",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "967cf33b53",
       "fbd6a58699",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/perpetuite-reelle-predateurs": {
     "source": "attal-programme",
-    "titre": "Viols sur mineurs : peines maximales | Gabriel Attal 2027",
+    "titre": "Viols sur mineurs : peines alourdies jusqu'à la perpétuité",
     "blocs": [
       "017c7bcb6f",
       "0bcb0a31f6",
@@ -4662,9 +4662,9 @@
       "36a5cc3f61",
       "3e6aaa3253",
       "426258d1c9",
-      "44762e9e92",
       "5a5bc66ffb",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "83adbefd73",
       "92193145e4",
@@ -4677,7 +4677,7 @@
       "dfee2f46a6",
       "f45dc1029c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4698,13 +4698,13 @@
       "a7dd70b14b",
       "e53d11e13a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/plafond-dix-huit-mois-procedures": {
     "source": "attal-programme",
-    "titre": "Recours unique et décision en dix-huit mois | Gabriel Attal 2027",
+    "titre": "Recours uniques et décision en 18 mois | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "021a0bc893",
@@ -4716,10 +4716,10 @@
       "33bf4c5887",
       "3e6aaa3253",
       "42f334e24b",
-      "44762e9e92",
       "5444c32514",
       "55c8a13e25",
       "5f35770210",
+      "679ec0ffb8",
       "67c840176c",
       "8b4726dbbb",
       "8f3d4df333",
@@ -4730,7 +4730,7 @@
       "d7509f073b",
       "fa07fe0026"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4759,13 +4759,13 @@
       "d7509f073b",
       "d997dd51f1"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/plan-france-2040": {
     "source": "attal-programme",
-    "titre": "200 milliards pour l'IA en France | Gabriel Attal 2027",
+    "titre": "200 milliards pour l'IA d'ici 2040 | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "05d010d588",
@@ -4777,9 +4777,9 @@
       "2e16a497b2",
       "369b4ce846",
       "3e6aaa3253",
-      "44762e9e92",
       "52353bb4ae",
       "5900ec7482",
+      "679ec0ffb8",
       "68b50bdfdd",
       "6dabe75f9f",
       "724bd47fbd",
@@ -4794,13 +4794,13 @@
       "d7509f073b",
       "efedd175b7"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/plan-messmer-2": {
     "source": "attal-programme",
-    "titre": "Indépendance énergétique 2050 | Gabriel Attal 2027",
+    "titre": "Indépendance énergétique : plan Messmer II | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "024f1be2e0",
@@ -4816,11 +4816,11 @@
       "37faa446f0",
       "3cd1e2e299",
       "3e6aaa3253",
-      "44762e9e92",
       "4762ba0ebe",
       "4a998f2b18",
       "525c4c479a",
       "5f35770210",
+      "679ec0ffb8",
       "7dcd5ab7d9",
       "824238f135",
       "967cf33b53",
@@ -4833,13 +4833,13 @@
       "f4aed3a7b4",
       "f9aa6ab5da"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/plan-voltaire-esprit-critique": {
     "source": "attal-programme",
-    "titre": "Plan Voltaire : l'esprit critique à l'école | Gabriel Attal 2027",
+    "titre": "Plan Voltaire : esprit critique à l'école | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -4847,13 +4847,13 @@
       "0fab8acd99",
       "163ea987be",
       "1a89504f8e",
-      "1b77e786cd",
       "253ecce59b",
       "34b9a18141",
       "3aa20651fe",
       "3e6aaa3253",
       "43d1a1a785",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "806f2b83bb",
       "967cf33b53",
       "a1dee5304e",
@@ -4864,20 +4864,20 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/plus-de-douaniers-grands-ports-et-ports-de-plaisance": {
     "source": "attal-programme",
-    "titre": "Plus de douaniers dans les ports | Gabriel Attal 2027",
+    "titre": "Plus de douaniers dans les ports à risque | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "253ecce59b",
       "34b8a9893a",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "967cf33b53",
       "996cdda3c4",
       "adbb0d0a71",
@@ -4885,7 +4885,7 @@
       "d0b6fd3551",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4906,7 +4906,7 @@
       "f614bc5116",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4938,23 +4938,23 @@
       "d7509f073b",
       "ea094056e8"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/preference-europeenne-defense": {
     "source": "attal-programme",
-    "titre": "Défense : une préférence européenne | Gabriel Attal 2027",
+    "titre": "Préférence européenne dans les achats de défense",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
-      "1b77e786cd",
       "1bd4a15637",
       "1f6747cbec",
       "253ecce59b",
       "310a90f024",
       "388cd875f4",
       "3e6aaa3253",
+      "679ec0ffb8",
       "94f6c07f4e",
       "967cf33b53",
       "aac833d9eb",
@@ -4965,24 +4965,24 @@
       "e2ed9cb1b4",
       "fa77f00ada"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/preference-travail-constitution": {
     "source": "attal-programme",
-    "titre": "Préférence travail dans la Constitution | Gabriel Attal 2027",
+    "titre": "Préférence travail inscrite dans la Constitution",
     "blocs": [
       "017c7bcb6f",
       "0c68676e73",
       "0e2e7ef969",
       "0fab8acd99",
       "19c3fe3398",
-      "1e4aeb86f8",
       "253ecce59b",
       "35859a29a8",
       "3e6aaa3253",
       "4c055ef1f3",
+      "679ec0ffb8",
       "78705445ee",
       "870ea7494d",
       "931a2b2fab",
@@ -4993,20 +4993,19 @@
       "e689cf0414",
       "f361a81cd7"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/premiere-economie-circulaire": {
     "source": "attal-programme",
-    "titre": "Première économie circulaire au monde | Gabriel Attal 2027",
+    "titre": "Économie circulaire : 30 % des besoins couverts",
     "blocs": [
       "017c7bcb6f",
       "01b519a94e",
       "0b3a8bebb1",
       "0fab8acd99",
       "1792bd8588",
-      "1e4aeb86f8",
       "2027c775ad",
       "2281f14f33",
       "253ecce59b",
@@ -5016,6 +5015,7 @@
       "57ed809edc",
       "5c97328e60",
       "641d8e3e7c",
+      "679ec0ffb8",
       "68749dd8ce",
       "73da53b789",
       "798cb56120",
@@ -5028,22 +5028,22 @@
       "d75c56d9e9",
       "f0e3f2a213"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/premiers-actes-quarante-huit-heures": {
     "source": "attal-programme",
-    "titre": "Viol sur mineur : premier acte en 48 heures | Gabriel Attal 2027",
+    "titre": "Plaintes pour viol sur mineur : acte d'enquête en 48 h",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "253ecce59b",
       "3e6aaa3253",
       "426258d1c9",
-      "44762e9e92",
       "5a5bc66ffb",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "770b75cd23",
       "94901caf3f",
@@ -5057,7 +5057,7 @@
       "dfee2f46a6",
       "f45dc1029c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5086,13 +5086,13 @@
       "dc3176a40b",
       "fe25a37642"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/prisons-operation-interet-national": {
     "source": "attal-programme",
-    "titre": "Loi d'urgence pour construire des prisons | Gabriel Attal 2027",
+    "titre": "Loi d'urgence pour construire prisons et CRA | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -5101,9 +5101,9 @@
       "3c38a0ddbc",
       "3e6aaa3253",
       "426258d1c9",
-      "44762e9e92",
       "5a5bc66ffb",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "89cefce039",
       "967cf33b53",
@@ -5118,13 +5118,13 @@
       "e95e7adf4f",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles": {
     "source": "attal-programme",
-    "titre": "Prix planchers agricoles : la proposition | Gabriel Attal 2027",
+    "titre": "Prix planchers agricoles indexés sur les coûts",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -5134,9 +5134,9 @@
       "2cc9ae3bd4",
       "2d96f1bac0",
       "3e6aaa3253",
-      "44762e9e92",
       "4f699813ec",
       "5c05193ad0",
+      "679ec0ffb8",
       "967cf33b53",
       "9b74050df2",
       "9d49f5505e",
@@ -5149,13 +5149,13 @@
       "ec1e60cbc8",
       "f50dda0869"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/procedures-mineurs-trois-mois": {
     "source": "attal-programme",
-    "titre": "Viols sur mineurs : enquête en 3 mois | Gabriel Attal 2027",
+    "titre": "Enquêtes pour crimes sexuels sur mineurs en 3 mois",
     "blocs": [
       "017c7bcb6f",
       "09ce6f88d3",
@@ -5163,11 +5163,11 @@
       "253ecce59b",
       "3e6aaa3253",
       "426258d1c9",
-      "44762e9e92",
       "478deec3a8",
       "59a88bf07d",
       "5a5bc66ffb",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "7ee09e71eb",
       "967cf33b53",
@@ -5178,23 +5178,23 @@
       "dfee2f46a6",
       "f45dc1029c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/puissance-de-calcul-europeenne": {
     "source": "attal-programme",
-    "titre": "Puissance de calcul IA : l'Europe à 20 % | Gabriel Attal 2027",
+    "titre": "Puissance de calcul IA : porter l'Europe à 20 %",
     "blocs": [
       "017c7bcb6f",
       "09b50be6ca",
       "0fab8acd99",
-      "1e4aeb86f8",
       "253ecce59b",
       "25624783c1",
       "369b4ce846",
       "3e6aaa3253",
       "56759a23a3",
+      "679ec0ffb8",
       "7647d92864",
       "87d48e0b7f",
       "967cf33b53",
@@ -5207,25 +5207,25 @@
       "d7509f073b",
       "f0c6cf4f8b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/quintupler-capacites-geoenergie": {
     "source": "attal-programme",
-    "titre": "Géoénergie : multiplier par cinq d'ici 2035 | Gabriel Attal 2027",
+    "titre": "Géoénergie : x5 des capacités d'ici 2035 | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0c4f76ffd7",
       "0f90d8a44e",
       "0fab8acd99",
       "1792bd8588",
-      "1b77e786cd",
       "253ecce59b",
       "2583a440ac",
       "3e6aaa3253",
       "5d0193aac7",
       "5f35770210",
+      "679ec0ffb8",
       "824238f135",
       "967cf33b53",
       "9f03989896",
@@ -5236,7 +5236,7 @@
       "d7509f073b",
       "f07ad8af89"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5251,10 +5251,10 @@
       "253ecce59b",
       "35859a29a8",
       "3e6aaa3253",
-      "44762e9e92",
       "4a692e689a",
       "4ed456c69b",
       "5862dc8af9",
+      "679ec0ffb8",
       "71e717360a",
       "73f3d41504",
       "7a4b4c92b1",
@@ -5265,7 +5265,7 @@
       "e689cf0414",
       "f096b8dd56"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5286,7 +5286,7 @@
       "fe4a4306f2",
       "ff9dc2c60e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5297,13 +5297,13 @@
       "017c7bcb6f",
       "0c4f76ffd7",
       "0fab8acd99",
-      "1b77e786cd",
       "253ecce59b",
       "2583a440ac",
       "2f45fa72b6",
       "3c4bb01a29",
       "3e6aaa3253",
       "5f35770210",
+      "679ec0ffb8",
       "824238f135",
       "967cf33b53",
       "a8f715af67",
@@ -5316,7 +5316,7 @@
       "d7509f073b",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5329,12 +5329,12 @@
       "098836b42e",
       "0fab8acd99",
       "1a89504f8e",
-      "1b77e786cd",
       "1e859b718c",
       "253ecce59b",
       "3e6aaa3253",
       "4f39aa07ef",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "806f2b83bb",
       "967cf33b53",
       "a571ad8cae",
@@ -5345,22 +5345,22 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/reecrire-code-procedure-penale": {
     "source": "attal-programme",
-    "titre": "Réécrire le Code de procédure pénale | Gabriel Attal 2027",
+    "titre": "Réécriture du Code de procédure pénale | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "426258d1c9",
       "5a5bc66ffb",
       "606fd3fba2",
+      "679ec0ffb8",
       "6d850ff98a",
       "7644a814b6",
       "7647d92864",
@@ -5374,7 +5374,7 @@
       "f45dc1029c",
       "fd7f3fb160"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5395,13 +5395,13 @@
       "967cf33b53",
       "d0200c74dc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/referendums-locaux-facilites": {
     "source": "attal-programme",
-    "titre": "Référendums locaux : la réforme d'Attal | Gabriel Attal 2027",
+    "titre": "Référendums locaux : simplifier les procédures",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -5411,38 +5411,38 @@
       "2d55da188b",
       "33500e6c11",
       "3e6aaa3253",
+      "679ec0ffb8",
       "8b4726dbbb",
       "8f9171c19d",
       "967cf33b53",
       "96f979644b",
       "bdc13d8461",
-      "c03dc76778",
       "c22b8fa44c",
       "ca55f7913f",
       "d7509f073b",
       "f158727d87",
       "feb84cb49c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards": {
     "source": "attal-programme",
-    "titre": "Réforme de l'assurance chômage | Gabriel Attal 2027",
+    "titre": "Réforme de l'assurance chômage en 2027 | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "090f5bac9f",
       "0fab8acd99",
       "253ecce59b",
       "3e6aaa3253",
-      "44762e9e92",
       "4bf824b64e",
       "4bfa092ef7",
       "52311693ae",
       "5bb388c59e",
       "64a68d62a6",
       "6536116658",
+      "679ec0ffb8",
       "6cb29e86bb",
       "8911cc7e7a",
       "8f3d4df333",
@@ -5454,7 +5454,7 @@
       "d7509f073b",
       "d7999c3e36"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5466,7 +5466,6 @@
       "08db918edd",
       "0fab8acd99",
       "10b8ec34a5",
-      "1b77e786cd",
       "253ecce59b",
       "273cc8dd82",
       "2d55da188b",
@@ -5474,6 +5473,7 @@
       "2f0c1b42b8",
       "33500e6c11",
       "3e6aaa3253",
+      "679ec0ffb8",
       "8b4726dbbb",
       "8f9171c19d",
       "967cf33b53",
@@ -5483,13 +5483,13 @@
       "f158727d87",
       "feb84cb49c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/reforme-nominations-hautes-fonctions": {
     "source": "attal-programme",
-    "titre": "Hautes fonctions : réformer les nominations | Gabriel Attal 2027",
+    "titre": "Nominations aux hautes fonctions de l'État | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -5501,18 +5501,18 @@
       "2d55da188b",
       "33500e6c11",
       "3e6aaa3253",
+      "679ec0ffb8",
       "7355694dab",
       "8b4726dbbb",
       "8f9171c19d",
       "967cf33b53",
       "96f979644b",
       "a084abb408",
-      "c03dc76778",
       "c22b8fa44c",
       "d7509f073b",
       "f158727d87"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5527,8 +5527,8 @@
       "426258d1c9",
       "5a5bc66ffb",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
-      "76db4672fb",
       "967cf33b53",
       "ad6262b166",
       "c0f7098ffa",
@@ -5540,24 +5540,24 @@
       "f45dc1029c",
       "fb407abf83"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/refuser-mercosur": {
     "source": "attal-programme",
-    "titre": "Gabriel Attal contre le traité Mercosur | Gabriel Attal 2027",
+    "titre": "Traité Mercosur : position d'Attal | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "150725af00",
       "153377ead9",
       "173dbe3cac",
-      "1e4aeb86f8",
       "253ecce59b",
       "2cc9ae3bd4",
       "3e6aaa3253",
       "5c05193ad0",
+      "679ec0ffb8",
       "8f5022519f",
       "967cf33b53",
       "9b74050df2",
@@ -5568,7 +5568,7 @@
       "f50dda0869",
       "f982e521d2"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5578,12 +5578,12 @@
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "426258d1c9",
       "5a12f3ac73",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "86d9941fd2",
       "967cf33b53",
@@ -5597,7 +5597,7 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5615,8 +5615,8 @@
       "3777026665",
       "38cf10aa59",
       "3e6aaa3253",
-      "44762e9e92",
       "67438e27aa",
+      "679ec0ffb8",
       "68dba22873",
       "7ff088f253",
       "880222d350",
@@ -5629,13 +5629,13 @@
       "f193ddca16",
       "fe25a37642"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/regulation-internationale-ia": {
     "source": "attal-programme",
-    "titre": "Réguler l'IA à l'échelle mondiale | Gabriel Attal 2027",
+    "titre": "Agence internationale de l'IA : la proposition d'Attal",
     "blocs": [
       "017c7bcb6f",
       "01941296bb",
@@ -5646,7 +5646,7 @@
       "25624783c1",
       "369b4ce846",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "7647d92864",
       "7fe72e4758",
       "87d48e0b7f",
@@ -5660,7 +5660,7 @@
       "ee0506cef6",
       "ee2ad5a9e7"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5691,13 +5691,13 @@
       "d7509f073b",
       "e417d9697e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/remplacement-enseignants-absents": {
     "source": "attal-programme",
-    "titre": "100 % de remplacement des profs | Gabriel Attal 2027",
+    "titre": "100 % des absences remplacées à l'école | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -5710,10 +5710,10 @@
       "39bc9dcd36",
       "3e6aaa3253",
       "4191995cd2",
-      "44762e9e92",
       "4c311395bc",
       "572f87c624",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "6a33d054ef",
       "806f2b83bb",
       "92942c9085",
@@ -5726,7 +5726,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5747,7 +5747,7 @@
       "be138554a4",
       "dce2b72be9"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5823,13 +5823,13 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/renseignement-ofmin": {
     "source": "attal-programme",
-    "titre": "Renseignement anti-pédocriminalité | Gabriel Attal 2027",
+    "titre": "Renseignement contre les réseaux pédocriminels",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -5841,18 +5841,18 @@
       "5a5bc66ffb",
       "606fd3fba2",
       "660e3327a7",
+      "679ec0ffb8",
       "7647d92864",
       "967cf33b53",
       "a1d875bebf",
       "ad6262b166",
-      "c03dc76778",
       "c1da6b25d5",
       "d7509f073b",
       "dc25512795",
       "dfee2f46a6",
       "f45dc1029c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5884,7 +5884,7 @@
       "d997dd51f1",
       "e42e607b00"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5931,25 +5931,25 @@
       "e80d896202",
       "e83050e05a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/reponse-subvention-quatre-vingt-dix-jours": {
     "source": "attal-programme",
-    "titre": "Géoénergie : réponse aux aides en 90 jours | Gabriel Attal 2027",
+    "titre": "Subventions géoénergie : réponse en 90 jours | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0c4f76ffd7",
       "0fab8acd99",
       "1792bd8588",
-      "1e4aeb86f8",
       "253ecce59b",
       "2583a440ac",
       "3e6aaa3253",
       "5f35770210",
       "612ee2d863",
       "6438b9eaae",
+      "679ec0ffb8",
       "824238f135",
       "8fa1d155ce",
       "967cf33b53",
@@ -5960,7 +5960,7 @@
       "f4aed3a7b4",
       "f898dbd1db"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5983,9 +5983,9 @@
       "3e6aaa3253",
       "41ee861de7",
       "434be86f1c",
-      "44762e9e92",
       "4d7765730e",
       "61b1ea8867",
+      "679ec0ffb8",
       "77f75d6401",
       "78eba2ab01",
       "83ab6e4487",
@@ -6000,7 +6000,7 @@
       "fb310eb16e",
       "fc13575f5b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6021,7 +6021,7 @@
       "ac2e32c042",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6033,12 +6033,12 @@
       "017c7bcb6f",
       "0ea1863602",
       "0fab8acd99",
-      "1b77e786cd",
       "23e2f28548",
       "253ecce59b",
       "3777026665",
       "38cf10aa59",
       "3e6aaa3253",
+      "679ec0ffb8",
       "73cedfc73d",
       "7ff088f253",
       "8911cc7e7a",
@@ -6050,17 +6050,16 @@
       "f658c042eb",
       "fe25a37642"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/responsabilite-deux-parents-mineurs": {
     "source": "attal-programme",
-    "titre": "Mineurs : responsabilité des deux parents | Gabriel Attal 2027",
+    "titre": "Responsabilité des deux parents pour les mineurs",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
-      "1b77e786cd",
       "1d91b1d2ae",
       "253ecce59b",
       "381c9b6f24",
@@ -6069,6 +6068,7 @@
       "5634b5df03",
       "5a5bc66ffb",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "967cf33b53",
       "ad6262b166",
@@ -6079,13 +6079,13 @@
       "f45dc1029c",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/retablir-redoublement": {
     "source": "attal-programme",
-    "titre": "Rétablir le redoublement scolaire | Gabriel Attal 2027",
+    "titre": "Rétablir le redoublement à l'école | Gabriel Attal 2027",
     "blocs": [
       "00962baf0c",
       "00adea43d8",
@@ -6094,11 +6094,11 @@
       "0e9ba851e3",
       "0fab8acd99",
       "1a89504f8e",
-      "1b77e786cd",
       "1c30a78209",
       "253ecce59b",
       "3e6aaa3253",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "806f2b83bb",
       "967cf33b53",
       "ab8c935cf1",
@@ -6109,13 +6109,13 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles": {
     "source": "attal-programme",
-    "titre": "Retenues d'eau : le plan d'Attal | Gabriel Attal 2027",
+    "titre": "Retenues d'eau : le plan eau pour les agriculteurs",
     "blocs": [
       "017c7bcb6f",
       "044545f974",
@@ -6126,8 +6126,8 @@
       "37e864f62e",
       "38af24a43b",
       "3e6aaa3253",
-      "44762e9e92",
       "64736eb563",
+      "679ec0ffb8",
       "941d7c0f18",
       "967cf33b53",
       "b8a8f9620a",
@@ -6137,13 +6137,13 @@
       "d997dd51f1",
       "e42e607b00"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/retour-royaume-uni-union-europeenne": {
     "source": "attal-programme",
-    "titre": "Attal et le retour du Royaume-Uni dans l'UE | Gabriel Attal 2027",
+    "titre": "Retour du Royaume-Uni dans l'UE : la proposition",
     "blocs": [
       "017c7bcb6f",
       "01b519a94e",
@@ -6151,11 +6151,11 @@
       "0b3a8bebb1",
       "0fab8acd99",
       "15a204fbfc",
-      "1b77e786cd",
       "2281f14f33",
       "253ecce59b",
       "3e6aaa3253",
       "498bde1c78",
+      "679ec0ffb8",
       "6d73d1fa8a",
       "826d0a71ed",
       "967cf33b53",
@@ -6171,13 +6171,13 @@
       "d7509f073b",
       "d75c56d9e9"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation": {
     "source": "attal-programme",
-    "titre": "Retraites : durée de cotisation | Gabriel Attal 2027",
+    "titre": "Retraites : durée de cotisation sans âge légal",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -6187,9 +6187,9 @@
       "3b94b87b6a",
       "3e6aaa3253",
       "420209db41",
-      "44762e9e92",
       "591214b61d",
       "61700c8a6d",
+      "679ec0ffb8",
       "6b202d8a39",
       "7a4f62fa28",
       "874d4381ea",
@@ -6205,13 +6205,13 @@
       "e6978582d3",
       "fc87d4d118"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/reutilisation-eaux-usees": {
     "source": "attal-programme",
-    "titre": "Réutilisation des eaux usées | Gabriel Attal 2027",
+    "titre": "Réutilisation des eaux usées : passer à 10 % | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "044545f974",
@@ -6221,9 +6221,9 @@
       "253ecce59b",
       "38393f9082",
       "3e6aaa3253",
-      "44762e9e92",
       "6134c62db9",
       "64736eb563",
+      "679ec0ffb8",
       "941d7c0f18",
       "967cf33b53",
       "b8a8f9620a",
@@ -6234,13 +6234,13 @@
       "d997dd51f1",
       "e42e607b00"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/revalorisation-salaires-professeurs": {
     "source": "attal-programme",
-    "titre": "Enseignants : +200 à +500 € par mois | Gabriel Attal 2027",
+    "titre": "Revalorisation des enseignants dès 2027 | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -6252,24 +6252,24 @@
       "3337f52e78",
       "3e6aaa3253",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "806f2b83bb",
       "967cf33b53",
       "a12c7be97f",
       "ab8c935cf1",
       "afac5db058",
-      "c03dc76778",
       "c2e88c43e2",
       "d7509f073b",
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/revoir-journees-scolaires": {
     "source": "attal-programme",
-    "titre": "Réformer le temps scolaire | Gabriel Attal 2027",
+    "titre": "Réorganiser la journée scolaire en 2027 | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -6279,9 +6279,9 @@
       "253ecce59b",
       "2c31bbe533",
       "3e6aaa3253",
-      "44762e9e92",
       "5c0806ec8d",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "690e10b55b",
       "7fca5333f8",
       "806f2b83bb",
@@ -6295,13 +6295,13 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/revoir-matieres-et-programmes-scolaires": {
     "source": "attal-programme",
-    "titre": "Repenser les programmes du lycée | Gabriel Attal 2027",
+    "titre": "Programmes du lycée : ce que proposent les jeunes",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
@@ -6310,20 +6310,20 @@
       "253ecce59b",
       "338deed6d1",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "7153d30232",
       "7438e099b7",
       "967cf33b53",
       "b91bc47007",
       "dcd1a26b70"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/saisir-avoirs-russes-geles": {
     "source": "attal-programme",
-    "titre": "Avoirs russes gelés pour l'Ukraine | Gabriel Attal 2027",
+    "titre": "Avoirs russes gelés au service de l'Ukraine | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0ea378e509",
@@ -6334,7 +6334,7 @@
       "310a90f024",
       "388cd875f4",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "8402f70c51",
       "94f6c07f4e",
       "967cf33b53",
@@ -6347,23 +6347,23 @@
       "fa77f00ada",
       "fadd3aae37"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/sanctions-alertes-secheresse": {
     "source": "attal-programme",
-    "titre": "Sanctions en cas d'alerte sécheresse | Gabriel Attal 2027",
+    "titre": "Sanctions sécheresse : respecter les restrictions d'eau",
     "blocs": [
       "017c7bcb6f",
       "044545f974",
       "06056ea78e",
       "08cbb7e31a",
       "0fab8acd99",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "64736eb563",
+      "679ec0ffb8",
       "83595c764c",
       "941d7c0f18",
       "967cf33b53",
@@ -6376,7 +6376,7 @@
       "e42e607b00",
       "f35fbc4cef"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6396,7 +6396,7 @@
       "d7509f073b",
       "f9c8bc8aac"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6409,12 +6409,12 @@
       "0ea1863602",
       "0f03e5ec7a",
       "0fab8acd99",
-      "1b77e786cd",
       "253ecce59b",
       "38cf10aa59",
       "3e03df3090",
       "3e6aaa3253",
       "5ab5ee0c6d",
+      "679ec0ffb8",
       "6cddf7bb75",
       "7ff088f253",
       "8911cc7e7a",
@@ -6426,7 +6426,7 @@
       "dc3176a40b",
       "fe25a37642"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6442,7 +6442,7 @@
       "3928b57568",
       "3e6aaa3253",
       "43e0b44b04",
-      "76db4672fb",
+      "679ec0ffb8",
       "78705445ee",
       "7a4b4c92b1",
       "870ea7494d",
@@ -6453,24 +6453,24 @@
       "e689cf0414",
       "f662fb85d1"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/semaine-quatre-jours": {
     "source": "attal-programme",
-    "titre": "Semaine en quatre jours : le projet d'Attal | Gabriel Attal 2027",
+    "titre": "Semaine en quatre jours pour les non-télétravailleur",
     "blocs": [
       "017c7bcb6f",
       "070aacc79d",
       "0fab8acd99",
-      "1b77e786cd",
       "253ecce59b",
       "26d8827c46",
       "3bb7ae54a0",
       "3e6aaa3253",
       "3f62914eb4",
       "645abdb69e",
+      "679ec0ffb8",
       "967cf33b53",
       "abbad5fc1a",
       "b52d00f8a5",
@@ -6481,24 +6481,24 @@
       "e7dbe1b526",
       "fdf4a6a654"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/simplifier-forages-geothermiques": {
     "source": "attal-programme",
-    "titre": "Forages géothermiques : règles simplifiées | Gabriel Attal 2027",
+    "titre": "Forages géothermiques : simplifier les règles",
     "blocs": [
       "017c7bcb6f",
       "0c4f76ffd7",
       "0fab8acd99",
       "1792bd8588",
-      "1e4aeb86f8",
       "253ecce59b",
       "2583a440ac",
       "3e6aaa3253",
       "46fb3d09b5",
       "5f35770210",
+      "679ec0ffb8",
       "824238f135",
       "92dbebc1d7",
       "967cf33b53",
@@ -6509,7 +6509,7 @@
       "d7509f073b",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6538,7 +6538,7 @@
       "d997dd51f1",
       "e42e607b00"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6559,23 +6559,23 @@
       "bfcd26c693",
       "f402a959ab"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/stabilite-prix-electricite": {
     "source": "attal-programme",
-    "titre": "Prix de l'électricité stables cinq ans | Gabriel Attal 2027",
+    "titre": "Prix de l'électricité stables pendant cinq ans",
     "blocs": [
       "017c7bcb6f",
       "0c4f76ffd7",
       "0fab8acd99",
       "1792bd8588",
-      "1e4aeb86f8",
       "253ecce59b",
       "2583a440ac",
       "3e6aaa3253",
       "5f35770210",
+      "679ec0ffb8",
       "7d0b49a966",
       "824238f135",
       "8606021d06",
@@ -6588,24 +6588,24 @@
       "d7509f073b",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/statut-auto-tpe": {
     "source": "attal-programme",
-    "titre": "Statut Auto-TPE : faciliter l'embauche | Gabriel Attal 2027",
+    "titre": "Statut Auto-TPE : embaucher son premier salarié",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "1983d442ef",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "4997cf25d6",
       "591214b61d",
       "5f4a930cca",
       "64a68d62a6",
+      "679ec0ffb8",
       "6cb29e86bb",
       "8f3d4df333",
       "967cf33b53",
@@ -6617,20 +6617,20 @@
       "d7999c3e36",
       "f3e16fb7a9"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/statut-du-bailleur-prive": {
     "source": "attal-programme",
-    "titre": "Statut du bailleur privé : la réforme d'Attal",
+    "titre": "Statut du bailleur privé : la réforme proposée",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
       "253ecce59b",
       "3e6aaa3253",
-      "44762e9e92",
       "63a84aab97",
+      "679ec0ffb8",
       "840df003ba",
       "8a36d338c4",
       "967cf33b53",
@@ -6638,7 +6638,7 @@
       "c8a706f7a7",
       "d7509f073b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6667,7 +6667,7 @@
   },
   "https://attalpresident.fr/programme/mesures/suppression-juge-application-peines": {
     "source": "attal-programme",
-    "titre": "Supprimer le juge des peines | Gabriel Attal 2027",
+    "titre": "Supprimer le juge d'application des peines | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -6676,10 +6676,10 @@
       "32b7006f7b",
       "3e6aaa3253",
       "426258d1c9",
-      "44762e9e92",
       "5a5bc66ffb",
       "5d311ebbe3",
       "606fd3fba2",
+      "679ec0ffb8",
       "6af7c1ec34",
       "7647d92864",
       "967cf33b53",
@@ -6693,13 +6693,13 @@
       "f30ae42654",
       "f45dc1029c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/supprimer-juge-application-peines": {
     "source": "attal-programme",
-    "titre": "Peine prononcée, peine exécutée | Gabriel Attal 2027",
+    "titre": "Remises de peine : fin pour les multirécidivistes",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -6707,10 +6707,10 @@
       "253ecce59b",
       "3e6aaa3253",
       "426258d1c9",
-      "44762e9e92",
       "4939a2ef2e",
       "5a5bc66ffb",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "967cf33b53",
       "a4241e1763",
@@ -6722,23 +6722,23 @@
       "dfee2f46a6",
       "f45dc1029c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/supprimer-plafond-heures-supplementaires": {
     "source": "attal-programme",
-    "titre": "Fin du plafond d'heures supplémentaires | Gabriel Attal 2027",
+    "titre": "Supprimer le plafond d'heures supplémentaires",
     "blocs": [
       "017c7bcb6f",
       "09b50be6ca",
       "0fab8acd99",
-      "1b77e786cd",
       "20567c455d",
       "219b07f0f4",
       "253ecce59b",
       "298d192808",
       "3e6aaa3253",
+      "679ec0ffb8",
       "6b602f5877",
       "7b9ef6719a",
       "85fb952714",
@@ -6750,7 +6750,7 @@
       "d9ab73d6fb",
       "e0c1108560"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6771,22 +6771,22 @@
       "d7509f073b",
       "fd33be1d91"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/taxer-produits-chinois-vendus-a-perte": {
     "source": "attal-programme",
-    "titre": "Taxer les produits chinois vendus à perte | Gabriel Attal 2027",
+    "titre": "Taxes sur les produits chinois vendus à perte",
     "blocs": [
       "017c7bcb6f",
       "0b3a8bebb1",
       "0fab8acd99",
       "12ce009faf",
-      "1b77e786cd",
       "2281f14f33",
       "253ecce59b",
       "3e6aaa3253",
+      "679ec0ffb8",
       "798cb56120",
       "826d0a71ed",
       "8492c52abd",
@@ -6799,7 +6799,7 @@
       "df3e71bf21",
       "e417d9697e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6828,13 +6828,13 @@
       "e417d9697e",
       "ea5a667174"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes": {
     "source": "attal-programme",
-    "titre": "Réduire le Parlement à 350 députés | Gabriel Attal 2027",
+    "titre": "Réduire le Parlement à 350 députés et 200 sénateurs",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -6844,7 +6844,7 @@
       "2d55da188b",
       "33500e6c11",
       "3e6aaa3253",
-      "44762e9e92",
+      "679ec0ffb8",
       "731301f886",
       "8f9171c19d",
       "967cf33b53",
@@ -6858,13 +6858,13 @@
       "f158727d87",
       "feb84cb49c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/trois-mille-magistrats-greffiers": {
     "source": "attal-programme",
-    "titre": "3 000 magistrats et greffiers recrutés | Gabriel Attal 2027",
+    "titre": "3 000 magistrats et greffiers supplémentaires",
     "blocs": [
       "017c7bcb6f",
       "0a3e7e887b",
@@ -6875,11 +6875,11 @@
       "426258d1c9",
       "5a5bc66ffb",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "8a941c3278",
       "967cf33b53",
       "ad6262b166",
-      "c03dc76778",
       "c1da6b25d5",
       "d7509f073b",
       "dc25512795",
@@ -6887,13 +6887,13 @@
       "f45dc1029c",
       "fcebdb1a2e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/tu-casses-tu-repares": {
     "source": "attal-programme",
-    "titre": "Casseurs et mineurs : tolérance zéro | Gabriel Attal 2027",
+    "titre": "Dégradations : casseurs et mineurs face à leurs actes",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
@@ -6902,9 +6902,9 @@
       "253ecce59b",
       "34920d67b8",
       "3e6aaa3253",
-      "44762e9e92",
       "5a5bc66ffb",
       "606fd3fba2",
+      "679ec0ffb8",
       "7647d92864",
       "80f0edd19f",
       "9307855427",
@@ -6920,24 +6920,24 @@
       "f45dc1029c",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/tuteur-numerique-souverain": {
     "source": "attal-programme",
-    "titre": "Un tuteur IA gratuit et souverain par élève | Gabriel Attal 2027",
+    "titre": "Tuteur IA gratuit pour chaque élève | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
       "098836b42e",
       "0fab8acd99",
       "1a89504f8e",
-      "1b77e786cd",
       "253ecce59b",
       "3e6aaa3253",
       "5c0bd3f7cf",
       "5c445f3d23",
+      "679ec0ffb8",
       "781c503722",
       "782367a37c",
       "806f2b83bb",
@@ -6953,7 +6953,7 @@
       "e4df80b38a",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6987,7 +6987,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7029,7 +7029,7 @@
       "ebf7139410",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7061,25 +7061,25 @@
       "e83050e05a",
       "f6c51ba91f"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/valoriser-dechets-nucleaires": {
     "source": "attal-programme",
-    "titre": "Combustible nucléaire : fermer le cycle | Gabriel Attal 2027",
+    "titre": "Fermer le cycle du combustible nucléaire | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0c4f76ffd7",
       "0fab8acd99",
       "1792bd8588",
-      "1b77e786cd",
       "253ecce59b",
       "2583a440ac",
       "3c4bb01a29",
       "3e6aaa3253",
       "5d0ee7ce81",
       "5f35770210",
+      "679ec0ffb8",
       "69d5c4c05f",
       "824238f135",
       "967cf33b53",
@@ -7091,7 +7091,7 @@
       "d7509f073b",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7101,7 +7101,6 @@
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
-      "1b77e786cd",
       "253ecce59b",
       "392b5eebb6",
       "3e6aaa3253",
@@ -7109,6 +7108,7 @@
       "4f32f154dd",
       "5806377d3a",
       "5b1090e6f9",
+      "679ec0ffb8",
       "7d7447b261",
       "8184f04ab4",
       "89d778735e",
@@ -7120,7 +7120,7 @@
       "c690a92367",
       "d7509f073b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7134,10 +7134,10 @@
       "0fab8acd99",
       "1a89504f8e",
       "253ecce59b",
-      "273cbd7c89",
       "3e6aaa3253",
       "5866940959",
       "5c0bd3f7cf",
+      "679ec0ffb8",
       "806f2b83bb",
       "967cf33b53",
       "a12cdf4c86",
@@ -7152,7 +7152,7 @@
       "ef33738527",
       "fe98a7fbc5"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7184,13 +7184,13 @@
       "e0c1108560",
       "f06d3a6cf4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/voiture-electrique-dix-mille-euros": {
     "source": "attal-programme",
-    "titre": "Voiture électrique à 10 000 euros | Gabriel Attal 2027",
+    "titre": "Voiture électrique française à 10 000 euros | Gabriel Attal 2027",
     "blocs": [
       "010da86474",
       "017c7bcb6f",
@@ -7201,8 +7201,8 @@
       "2b4829eaa1",
       "3e6aaa3253",
       "3ec92d4368",
-      "44762e9e92",
       "4651f76af4",
+      "679ec0ffb8",
       "88dba0589d",
       "91c1e50c64",
       "967cf33b53",
@@ -7215,7 +7215,7 @@
       "e82335a013",
       "ef4f807143"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7227,7 +7227,6 @@
       "017c7bcb6f",
       "0ea1863602",
       "0fab8acd99",
-      "1e4aeb86f8",
       "253ecce59b",
       "2ae6af8fae",
       "3777026665",
@@ -7235,6 +7234,7 @@
       "38cf10aa59",
       "3a6e927f00",
       "3e6aaa3253",
+      "679ec0ffb8",
       "7ff088f253",
       "85692d3c65",
       "8756e68719",
@@ -7247,7 +7247,7 @@
       "dc3176a40b",
       "fe25a37642"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7257,12 +7257,12 @@
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
-      "1e4aeb86f8",
       "253ecce59b",
       "3e6aaa3253",
       "426258d1c9",
       "5a5bc66ffb",
       "606fd3fba2",
+      "679ec0ffb8",
       "6989934a52",
       "7647d92864",
       "955d483ed8",
@@ -7276,7 +7276,7 @@
       "ef127a53e8",
       "f45dc1029c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7297,7 +7297,7 @@
       "e80d896202",
       "ebaa262ab3"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7745,7 +7745,7 @@
       "cbc530b0e0",
       "ec1e60cbc8"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7761,7 +7761,7 @@
       "b25bb7147a",
       "b4163ffbc6"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7773,7 +7773,7 @@
       "610e4c1360",
       "b25bb7147a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7796,7 +7796,7 @@
       "e2ed9cb1b4",
       "fa77f00ada"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7828,7 +7828,7 @@
       "fa07fe0026",
       "feb84cb49c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7847,7 +7847,7 @@
       "fb75e8b895",
       "fc87d4d118"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7886,7 +7886,7 @@
       "f4aed3a7b4",
       "f929149ffc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7945,7 +7945,7 @@
       "fc87d4d118",
       "ff8d92712a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7998,7 +7998,7 @@
       "f2d49953a2",
       "fa21ddf772"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8029,7 +8029,7 @@
       "f4aed3a7b4",
       "fb6c719b32"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8062,7 +8062,7 @@
       "fb310eb16e",
       "fc87d4d118"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8094,7 +8094,7 @@
       "e42e607b00",
       "fe25a37642"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8114,7 +8114,7 @@
       "f45dc1029c",
       "fddb5debdd"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8154,7 +8154,7 @@
       "f84b9b1de1",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8169,7 +8169,7 @@
       "be5d4de82c",
       "ff8d92712a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8183,7 +8183,7 @@
       "c71c27ecad",
       "fb6402d745"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8217,7 +8217,7 @@
       "fb6c719b32",
       "fddb5debdd"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8240,7 +8240,7 @@
       "d0ac21b726",
       "f506140f5e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8274,7 +8274,7 @@
       "f6c51ba91f",
       "fb75e8b895"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8314,7 +8314,7 @@
       "e216b5ee2a",
       "f45dc1029c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8348,7 +8348,7 @@
       "fa07fe0026",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8390,7 +8390,7 @@
       "f396dca017",
       "f506140f5e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8436,7 +8436,7 @@
       "f07940f34d",
       "fb310eb16e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8508,7 +8508,7 @@
       "e79b2058bb",
       "ebaa262ab3"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8642,6 +8642,7 @@
       "3e6aaa3253",
       "3fb5f94873",
       "4633cbf94a",
+      "679ec0ffb8",
       "6b1a73b8c5",
       "6c3b08d31d",
       "7dfcb2103a",
@@ -8655,10 +8656,9 @@
       "c73b21141c",
       "cfe5a6cb2c",
       "d81783a708",
-      "ebaa262ab3",
       "ec1e69da19"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8886,7 +8886,7 @@
       "f6d5e2603e",
       "ff0a5d7789"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -9128,7 +9128,7 @@
       "fdc084a58c",
       "feb1066a8f"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -9324,7 +9324,7 @@
       "ff6ce33f0c",
       "fff5f4f20a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -9542,7 +9542,7 @@
       "ff35bc2dbe",
       "ff717953e1"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -9762,7 +9762,7 @@
       "fe84d90c66",
       "feb948b334"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -9918,7 +9918,7 @@
       "ff785f7517",
       "ff886f11f5"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -10091,7 +10091,7 @@
       "fbb4409550",
       "ffd3a97287"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -10344,7 +10344,7 @@
       "ff568c3422",
       "ffc6396a3d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -10568,7 +10568,7 @@
       "fa2a22a29c",
       "fab6fba377"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -10756,7 +10756,7 @@
       "f5adcd51b0",
       "fc34504bad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -10922,7 +10922,7 @@
       "fec9f95dfb",
       "ff1364c2c0"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11195,7 +11195,7 @@
       "ffbd09d794",
       "ffbdd7bfee"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11228,7 +11228,7 @@
       "f7fd3235ab",
       "f95c5a25ad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11277,7 +11277,7 @@
       "fa1e41827f",
       "fd1542b69a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11317,7 +11317,7 @@
       "e0fa9b3f2c",
       "f7de7a4178"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11360,7 +11360,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11404,7 +11404,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11436,7 +11436,7 @@
       "f15f6270eb",
       "f74c7118d4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11473,7 +11473,7 @@
       "d2a4614d6e",
       "d3fd1d4b22"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11515,7 +11515,7 @@
       "e9446df4cf",
       "ec86776452"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11544,7 +11544,7 @@
       "e6ef660155",
       "fd615c2a24"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11575,7 +11575,7 @@
       "f14082123d",
       "f74c7118d4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11609,7 +11609,7 @@
       "eb4803075c",
       "ef6675bac2"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11648,7 +11648,7 @@
       "e0ca6d0283",
       "f7de7a4178"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11704,7 +11704,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11744,7 +11744,7 @@
       "f5719359e6",
       "fb5804042c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11784,7 +11784,7 @@
       "e0ca6d0283",
       "f7de7a4178"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11834,7 +11834,7 @@
       "f34e7185ad",
       "fbb703dd12"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11877,7 +11877,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11911,7 +11911,7 @@
       "eb4803075c",
       "ef6675bac2"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11953,7 +11953,7 @@
       "f8cfca642d",
       "fda87742f4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11997,7 +11997,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12046,7 +12046,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12079,7 +12079,7 @@
       "f14082123d",
       "f74c7118d4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12127,7 +12127,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12166,7 +12166,7 @@
       "f0ef08aa15",
       "fb5804042c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12210,7 +12210,7 @@
       "e9446df4cf",
       "fb7d527842"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12243,7 +12243,7 @@
       "eb4803075c",
       "ef6675bac2"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12293,7 +12293,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12324,7 +12324,7 @@
       "f14082123d",
       "f74c7118d4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12363,7 +12363,7 @@
       "eb89736695",
       "f7de7a4178"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12400,7 +12400,7 @@
       "d3fd1d4b22",
       "ef11c6e855"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12428,7 +12428,7 @@
       "d64778264a",
       "fe1076d45d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12467,7 +12467,7 @@
       "f65338ce7d",
       "fb5804042c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12501,7 +12501,7 @@
       "eb4803075c",
       "ef6675bac2"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12545,7 +12545,7 @@
       "e9446df4cf",
       "ea79f584d2"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12585,7 +12585,7 @@
       "e9bb244a2a",
       "f7919c7f32"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12617,7 +12617,7 @@
       "f74c7118d4",
       "fe3341b83f"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12657,7 +12657,7 @@
       "f03837670a",
       "f7de7a4178"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12686,7 +12686,7 @@
       "f84b790d62",
       "fd615c2a24"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12714,7 +12714,7 @@
       "de574f4e34",
       "fe1076d45d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12742,7 +12742,7 @@
       "d64778264a",
       "fe1076d45d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12782,7 +12782,7 @@
       "f7916fafef",
       "f8cfca642d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12831,7 +12831,7 @@
       "f34e7185ad",
       "f4ab9a270a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12871,7 +12871,7 @@
       "f8cfca642d",
       "fd8181dfe7"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12908,7 +12908,7 @@
       "d3fd1d4b22",
       "f7166c61d5"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12952,7 +12952,7 @@
       "ede7a71817",
       "f75853d535"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13002,7 +13002,7 @@
       "f34e7185ad",
       "fcb46674ff"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13044,7 +13044,7 @@
       "f7916fafef",
       "f8cfca642d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13080,7 +13080,7 @@
       "f52c1ecf1a",
       "f7017b672c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13123,7 +13123,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13162,7 +13162,7 @@
       "e3d92f536e",
       "f7de7a4178"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13203,7 +13203,7 @@
       "f3286214e1",
       "f7de7a4178"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13243,7 +13243,7 @@
       "f0ef08aa15",
       "fb5804042c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13284,7 +13284,7 @@
       "e4d0b0db60",
       "f7de7a4178"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13325,7 +13325,7 @@
       "e9e16a9ce5",
       "f7de7a4178"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13353,7 +13353,7 @@
       "d64778264a",
       "fe1076d45d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13381,7 +13381,7 @@
       "d64778264a",
       "fe1076d45d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13421,7 +13421,7 @@
       "f7916fafef",
       "f8cfca642d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13465,7 +13465,7 @@
       "eb8f74926d",
       "ef63488f58"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13515,7 +13515,7 @@
       "f34e7185ad",
       "fe4a41cda6"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13555,7 +13555,7 @@
       "f0ef08aa15",
       "fb5804042c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13603,7 +13603,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13634,7 +13634,7 @@
       "f2bb5b25b8",
       "f74c7118d4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13678,7 +13678,7 @@
       "f81afa2ab8",
       "f8aa3ab61a"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13716,7 +13716,7 @@
       "f7de7a4178",
       "fc88394f75"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13755,7 +13755,7 @@
       "fb5804042c",
       "fe459d19d0"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13805,7 +13805,7 @@
       "f34e7185ad",
       "fad5be6776"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13855,7 +13855,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13892,7 +13892,7 @@
       "d3fd1d4b22",
       "e4faaf6702"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13928,7 +13928,7 @@
       "d3fd1d4b22",
       "e3d9fad827"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13976,7 +13976,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14013,7 +14013,7 @@
       "d3fd1d4b22",
       "d515b79ea1"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14042,7 +14042,7 @@
       "df8bf0f039",
       "fd615c2a24"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14075,7 +14075,7 @@
       "ef6675bac2",
       "fe844c93df"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14109,7 +14109,7 @@
       "ef479a1261",
       "ef6675bac2"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14141,7 +14141,7 @@
       "f14082123d",
       "f74c7118d4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14175,7 +14175,7 @@
       "ef6675bac2",
       "fe9b9430ae"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14211,7 +14211,7 @@
       "d2a4614d6e",
       "d3fd1d4b22"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14252,7 +14252,7 @@
       "f7916fafef",
       "f8cfca642d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14290,7 +14290,7 @@
       "d3fd1d4b22",
       "f083566465"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14319,7 +14319,7 @@
       "fb259a86e3",
       "fd615c2a24"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14369,7 +14369,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14409,7 +14409,7 @@
       "fa84df1cd2",
       "fb5804042c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14460,7 +14460,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14504,7 +14504,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14532,7 +14532,7 @@
       "fe1076d45d",
       "ffc532b435"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14567,7 +14567,7 @@
       "ef6675bac2",
       "f2064acbad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14597,7 +14597,7 @@
       "e75b29612e",
       "fd615c2a24"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14675,7 +14675,7 @@
       "f0ef08aa15",
       "fb5804042c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14714,7 +14714,7 @@
       "f0ef08aa15",
       "fb5804042c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14762,7 +14762,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14792,7 +14792,7 @@
       "f28f607991",
       "fd615c2a24"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14832,7 +14832,7 @@
       "e0ca6d0283",
       "f7de7a4178"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14872,7 +14872,7 @@
       "fb5804042c",
       "fc060e51ba"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14906,7 +14906,7 @@
       "ef6675bac2",
       "f23adffdc9"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14955,7 +14955,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14989,7 +14989,7 @@
       "ef6675bac2",
       "f76b3c8084"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15028,7 +15028,7 @@
       "f7de7a4178",
       "fdedcb8227"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15090,7 +15090,7 @@
       "f34e7185ad",
       "fe73245bc0"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15134,7 +15134,7 @@
       "ed1b837560",
       "f948529cac"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15171,7 +15171,7 @@
       "e67da502da",
       "fb11137590"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15213,7 +15213,7 @@
       "f7916fafef",
       "f8cfca642d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15249,7 +15249,7 @@
       "d2a4614d6e",
       "d3fd1d4b22"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15291,7 +15291,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15335,7 +15335,7 @@
       "f299109909",
       "f8e2d4b5af"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15367,7 +15367,7 @@
       "f14082123d",
       "f74c7118d4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15411,7 +15411,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15471,7 +15471,7 @@
       "e3eaf6a272",
       "ee8a76fd3e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15504,7 +15504,7 @@
       "e50256555d",
       "fe1076d45d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15539,7 +15539,7 @@
       "e3eaf6a272",
       "e4122cb3f1"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15594,7 +15594,7 @@
       "fa814f8142",
       "fb5804042c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15646,7 +15646,7 @@
       "f6d4d5f938",
       "fa8bbff6b1"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15661,6 +15661,7 @@
       "4553cae0ee",
       "4608e5feb6",
       "464da5528d",
+      "4810778b44",
       "4833f711f1",
       "4be8a26b5b",
       "4dae4a16cb",
@@ -15689,9 +15690,11 @@
       "eb304e2f1e",
       "f14082123d",
       "f315c54a2f",
-      "f74c7118d4"
+      "f535895194",
+      "f74c7118d4",
+      "fe5550e1f7"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15734,7 +15737,7 @@
       "fbb0a185b7",
       "fc3ebb36ec"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15803,7 +15806,7 @@
       "efbbd574a9",
       "f34e7185ad"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15875,7 +15878,7 @@
       "f535895194",
       "f7de7a4178"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15944,7 +15947,7 @@
       "f85ec3a208",
       "f8cfca642d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16010,7 +16013,7 @@
       "e93513dbdb",
       "e9446df4cf"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16044,7 +16047,7 @@
       "f535895194",
       "f8821f1e54"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16070,7 +16073,7 @@
       "e975135955",
       "f93b093c31"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16132,7 +16135,7 @@
       "fd615c2a24",
       "ffbcb243b9"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16227,7 +16230,7 @@
       "f80eb96e26",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16302,7 +16305,7 @@
       "fe20e6d8cc",
       "feec34a9b6"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16358,7 +16361,7 @@
       "f4e9b02dbf",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16400,7 +16403,7 @@
       "f5fc70c634",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16467,7 +16470,7 @@
       "fa8fb14681",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16538,7 +16541,7 @@
       "fcec1ee193",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16650,7 +16653,7 @@
       "fd12a15216",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16748,7 +16751,7 @@
       "fad8abe1b6",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17029,7 +17032,7 @@
       "fed426996a",
       "ff7ca6b3db"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17097,7 +17100,7 @@
       "fe20e6d8cc",
       "ff9f0cf2f6"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17286,7 +17289,7 @@
       "fed422401f",
       "ff253ba682"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17359,7 +17362,7 @@
       "fb64f015b1",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17431,7 +17434,7 @@
       "fe20e6d8cc",
       "ffdc124eb6"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17531,7 +17534,7 @@
       "fba1e79f0b",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17591,7 +17594,7 @@
       "f950eaea63",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17665,7 +17668,7 @@
       "f84cd061b6",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17761,7 +17764,7 @@
       "f79af41239",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17866,7 +17869,7 @@
       "fb9bccd3d0",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17937,7 +17940,7 @@
       "fc5e2f4d1c",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17996,7 +17999,7 @@
       "f909091c5f",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18091,7 +18094,7 @@
       "fee6544b03",
       "fefac6aff7"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18175,7 +18178,7 @@
       "fe20e6d8cc",
       "feedca5204"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18310,7 +18313,7 @@
       "fb94764d0d",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18357,7 +18360,7 @@
       "fab0f90993",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18412,7 +18415,7 @@
       "f4e9b02dbf",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18472,7 +18475,7 @@
       "fe20e6d8cc",
       "fee308d0fa"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18804,7 +18807,7 @@
       "ffd8c4e3c2",
       "ffd8db878d"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18928,7 +18931,7 @@
       "fd9c79952f",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19012,7 +19015,7 @@
       "fd59bee5a8",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19108,7 +19111,7 @@
       "fe20e6d8cc",
       "fe99ef29a5"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19177,7 +19180,7 @@
       "fc9a15b59a",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19225,7 +19228,7 @@
       "f4e9b02dbf",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19251,7 +19254,7 @@
       "9c9b8e5470",
       "cd9dad9047"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19261,7 +19264,7 @@
     "blocs": [
       "b75c9b5f0e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19271,7 +19274,7 @@
     "blocs": [
       "f87fdab99c"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19350,7 +19353,7 @@
       "fb1d7830a8",
       "fef3f135a1"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19414,7 +19417,7 @@
       "fe5764e194",
       "fef3f135a1"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19469,7 +19472,7 @@
       "fb1d7830a8",
       "fc43e333ec"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19519,7 +19522,7 @@
       "fc4cb33fd5",
       "fcab59feb9"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19595,7 +19598,7 @@
       "f57a3122c8",
       "f920400f7b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19652,7 +19655,7 @@
       "f4e9b02dbf",
       "fef3f135a1"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19713,7 +19716,7 @@
       "fb1d7830a8",
       "fb7625ebe1"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19772,7 +19775,7 @@
       "fd78b37a24",
       "fddb986bd9"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19828,7 +19831,7 @@
       "f65b356028",
       "f920400f7b"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19892,7 +19895,7 @@
       "ec9d6bd099",
       "f00ff7bd26"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19954,7 +19957,7 @@
       "fd3ce2308a",
       "fef3f135a1"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20010,7 +20013,7 @@
       "ec6ae288c7",
       "f00ff7bd26"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20086,7 +20089,7 @@
       "f920400f7b",
       "fd2de41c0e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20154,7 +20157,7 @@
       "f4e9b02dbf",
       "fc898b2bb8"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20213,7 +20216,7 @@
       "f920400f7b",
       "f9bbc7fa37"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20279,7 +20282,7 @@
       "f7acde52fa",
       "fb1d7830a8"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20365,7 +20368,7 @@
       "f9b3f961b8",
       "fe1c5f88e3"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20429,7 +20432,7 @@
       "f8f7c91658",
       "ff910524aa"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20492,7 +20495,7 @@
       "f796f7b99e",
       "f9f0355a1e"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20501,7 +20504,6 @@
     "titre": "Le programme pour 2027 | Nouvelle Énergie",
     "blocs": [
       "132a03f024",
-      "150a2ae35d",
       "15772e096c",
       "1ea56290ad",
       "20c019080b",
@@ -20532,6 +20534,7 @@
       "a9c06ed638",
       "b59b81b124",
       "ce6d277eaf",
+      "d0b385076a",
       "d137ad7bdb",
       "de8f1c8979",
       "df01ddac7e",
@@ -20544,7 +20547,7 @@
       "f6ba5ccb33",
       "f6cae0d488"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20579,7 +20582,7 @@
       "f28558bbf2",
       "fff32a7535"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20609,7 +20612,7 @@
       "e976b8dd58",
       "f473a25da7"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20674,7 +20677,7 @@
       "fdd09cf45f",
       "ff892ebccd"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20750,7 +20753,7 @@
       "f4ee131ea6",
       "f8bd762e04"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20782,7 +20785,7 @@
       "ec1e2d4eec",
       "f473a25da7"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20794,7 +20797,7 @@
       "be4c7b81ea",
       "eb206075e4"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20878,7 +20881,7 @@
       "f653174068",
       "f945218dc5"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20906,7 +20909,7 @@
       "ed57f55bef",
       "f473a25da7"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20931,7 +20934,7 @@
       "f446a040b2",
       "f473a25da7"
     ],
-    "vu": "2026-12-19",
+    "vu": "2026-12-20",
     "absences": 0,
     "v": "2-927786"
   }

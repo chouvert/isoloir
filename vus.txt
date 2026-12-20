@@ -12,11 +12,13 @@ https://attalpresident.fr/actualites/gabriel-attal-bretagne-deux-jours-rencontre
 https://attalpresident.fr/actualites/gabriel-attal-corrida-de-noel-issy-les-moulineaux
 https://attalpresident.fr/actualites/gabriel-attal-dans-le-parisien-rassemblement-jeunesse-et-dette
 https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges
+https://attalpresident.fr/actualites/gabriel-attal-drones-russes-roumanie-solidarite
 https://attalpresident.fr/actualites/gabriel-attal-empreintes-le-figaro
 https://attalpresident.fr/actualites/gabriel-attal-en-meeting-a-lyon-un-pacte-pour-la-jeunesse
 https://attalpresident.fr/actualites/gabriel-attal-face-aux-lyceens-il-faut-un-president-qui-comprenne-la-jeunesse
 https://attalpresident.fr/actualites/gabriel-attal-federation-francaise-du-batiment-nation-de-proprietaires
 https://attalpresident.fr/actualites/gabriel-attal-ferronnerie-picard-duboscq-gouville
+https://attalpresident.fr/actualites/gabriel-attal-financial-times-fracture-generations
 https://attalpresident.fr/actualites/gabriel-attal-france-info-ecouter-la-jeunesse
 https://attalpresident.fr/actualites/gabriel-attal-france-inter-smic-droit-au-brut-primaire-2027
 https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia
@@ -27,8 +29,11 @@ https://attalpresident.fr/actualites/gabriel-attal-granville-commercants
 https://attalpresident.fr/actualites/gabriel-attal-hec-debats-etudiants
 https://attalpresident.fr/actualites/gabriel-attal-heure-de-verite-temps-d-avance-france
 https://attalpresident.fr/actualites/gabriel-attal-hommage-ginette-kolinka
+https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais
+https://attalpresident.fr/actualites/gabriel-attal-irpin-natalia-guerre-nous-concerne
 https://attalpresident.fr/actualites/gabriel-attal-justice-violences-sexuelles-enfants
 https://attalpresident.fr/actualites/gabriel-attal-kyiv-deputees-ukrainiennes-holos
+https://attalpresident.fr/actualites/gabriel-attal-kyiv-deuxieme-jour-anciens-combattants
 https://attalpresident.fr/actualites/gabriel-attal-laicite-loi-1905
 https://attalpresident.fr/actualites/gabriel-attal-lance-une-grande-consultation-pacte-pour-la-jeunesse
 https://attalpresident.fr/actualites/gabriel-attal-lci-restos-du-coeur-nouveau-modele-social
@@ -38,6 +43,7 @@ https://attalpresident.fr/actualites/gabriel-attal-manche-droit-au-brut
 https://attalpresident.fr/actualites/gabriel-attal-manche-libre-agriculture-nucleaire
 https://attalpresident.fr/actualites/gabriel-attal-manche-made-in-france-souverainete
 https://attalpresident.fr/actualites/gabriel-attal-mont-saint-michel-habitants-commercants
+https://attalpresident.fr/actualites/gabriel-attal-pershyi-suspilne-television-ukrainienne
 https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci
 https://attalpresident.fr/actualites/gabriel-attal-plan-salaires-travail
 https://attalpresident.fr/actualites/gabriel-attal-presente-sa-vision-pour-la-france-prenons-un-temps-davance
@@ -66,6 +72,7 @@ https://attalpresident.fr/actualites/gabriel-attal-voix-du-nord-france-premiere-
 https://attalpresident.fr/actualites/grand-oral-eau-nathalie-coggia-gabriel-attal
 https://attalpresident.fr/actualites/harcelement-scolaire-gabriel-attal-parole-huit-jeunes-victimes-engagement
 https://attalpresident.fr/actualites/intelligence-artificielle-gabriel-attal-salaires
+https://attalpresident.fr/actualites/jean-francois-rousset-lettre-medecins-soignants
 https://attalpresident.fr/actualites/lettre-rachel-flore-pardo-ginette-kolinka
 https://attalpresident.fr/actualites/livret-74-engagements-gabriel-attal
 https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne
@@ -82,6 +89,7 @@ https://attalpresident.fr/actualites?page=5
 https://attalpresident.fr/actualites?page=6
 https://attalpresident.fr/actualites?page=7
 https://attalpresident.fr/actualites?page=8
+https://attalpresident.fr/actualites?page=9
 https://attalpresident.fr/cgu
 https://attalpresident.fr/confidentialite
 https://attalpresident.fr/consultation
@@ -546,6 +554,7 @@ https://lcp.fr/actualites/esclavage-et-traite-negriere-les-deputes-font-un-premi
 https://lcp.fr/actualites/esclavage-l-assemblee-nationale-vote-a-l-unanimite-un-texte-visant-a-examiner-les
 https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389
 https://lcp.fr/actualites/facturation-electronique-la-reforme-est-necessaire-mais-elle-peut-encore-etre-ajustee
+https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les
 https://lcp.fr/actualites/feminisation-du-sport-une-proposition-de-loi-transpartisane-pour-obliger-les-federations
 https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans
 https://lcp.fr/actualites/finances-publiques-pourquoi-emmanuel-macron-rouvre-le-debat-sur-la-regle-d-or-de-2011
@@ -862,6 +871,7 @@ https://lcp.fr/presse/accueil
 https://lcp.fr/presse/communiques-de-presse
 https://lcp.fr/presse/dossiers-de-presse
 https://lcp.fr/programmes/l-art-de-perdre-en-politique-444067
+https://lcp.fr/programmes/rembob-ina/hommage-a-serge-moati-les-femmes-aussi-d-eliane-victor-63814
 https://lcp.fr/programmes/rembob-ina/les-enfants-du-rock-avec-daho-lio-et-telephone-1982-1985-445382
 https://lcp.fr/recherche
 https://lcp.fr/user/login?destination=/presse/videotheque
@@ -1270,6 +1280,7 @@ https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant
 https://www.avecretailleau.fr/projet/mesure/verser-9-000-euros-aux-communes-par-logement-neuf-construit
 https://www.avecretailleau.fr/projet/theme/comptes-publics-2
 https://www.avecretailleau.fr/projet/theme/education
+https://www.avecretailleau.fr/projet/theme/famille
 https://www.avecretailleau.fr/projet/theme/immigration
 https://www.avecretailleau.fr/projet/theme/institutions
 https://www.avecretailleau.fr/projet/theme/logement
@@ -2627,6 +2638,7 @@ https://www.lagazettefrance.fr/article/aunde-france-inaugure-sa-nouvelle-usine-a
 https://www.lagazettefrance.fr/article/australie-les-services-en-ligne-de-woolworths-ne-seront-pas-retablis-d-ici-2027-apres-une-cyberattaque
 https://www.lagazettefrance.fr/article/automobile-comment-preserver-son-pouvoir-d-achat-face-a-la-hausse-des-couts
 https://www.lagazettefrance.fr/article/autoroutes-bras-de-fer-entre-vinci-et-l-etat-qui-hausse-le-ton
+https://www.lagazettefrance.fr/article/autun-huit-jours-d-immersion-en-chine-pour-celebrer-le-nouvel-an-2027
 https://www.lagazettefrance.fr/article/autun-mobilise-ses-habitants-autour-de-la-reduction-des-dechets-en-novembre
 https://www.lagazettefrance.fr/article/autun-recompense-102-acteurs-du-sport-lors-de-la-32e-ceremonie-de-l-oms
 https://www.lagazettefrance.fr/article/autun-reduit-sa-dette-de-35-3-et-applique-les-trois-recommandations-de-la-crc
@@ -2835,6 +2847,7 @@ https://www.lagazettefrance.fr/article/en-meeting-en-guadeloupe-melenchon-s-inqu
 https://www.lagazettefrance.fr/article/en-moselle-l-afpa-grand-est-renforce-ses-liens-avec-les-armees-pour-l-emploi
 https://www.lagazettefrance.fr/article/en-moselle-l-application-bumbeez-depoussiere-l-entraide-entre-voisins
 https://www.lagazettefrance.fr/article/en-polynesie-le-defi-de-surveiller-la-plus-vaste-aire-marine-protegee-du-monde
+https://www.lagazettefrance.fr/article/en-saone-et-loire-l-intelligence-artificielle-s-attaque-a-la-flavescence-doree
 https://www.lagazettefrance.fr/article/en-seine-maritime-le-parc-du-bocasse-recompense-aux-parcs-fans-awards-2026
 https://www.lagazettefrance.fr/article/enquete-ouverte-pour-detournement-de-fonds-publics-a-l-agglomeration-du-havre-presidee-par-edouard-philippe
 https://www.lagazettefrance.fr/article/enquete-ouverte-pour-detournement-de-fonds-publics-a-l-agglomeration-du-havre-presidee-par-edouard-philippe-D8GF3NQ
@@ -2852,10 +2865,12 @@ https://www.lagazettefrance.fr/article/eric-zemmour-annonce-sa-candidature-a-la-
 https://www.lagazettefrance.fr/article/espagne-feijoo-l-anti-sanchez-qui-va-enfin-lui-succeder
 https://www.lagazettefrance.fr/article/et-si-les-acteurs-d-interet-general-reprenaient-le-controle-de-leurs-choix-numeriques
 https://www.lagazettefrance.fr/article/etape-meusienne-pour-la-grande-consultation-des-entrepreneurs
+https://www.lagazettefrance.fr/article/etats-unis-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona
 https://www.lagazettefrance.fr/article/etix-mobilise-100-millions-d-euros-pour-renforcer-son-reseau-de-data-centers-en-france
 https://www.lagazettefrance.fr/article/euroapi-investit-7-2-millions-d-euros-sur-son-site-de-saint-aubin-les-elbeuf
 https://www.lagazettefrance.fr/article/explosion-dans-une-mine-en-inde-chances-minimes-de-retrouver-des-survivants-selon-les-autorites
 https://www.lagazettefrance.fr/article/face-aux-entreprises-mefiantes-le-cloud-d-amazon-promet-des-agents-d-ia-surs-et-bon-marche
+https://www.lagazettefrance.fr/article/face-aux-robotaxis-les-chauffeurs-de-taxi-londoniens-s-accrochent-a-leur-connaissance-du-terrain
 https://www.lagazettefrance.fr/article/faire-dijon-en-tete-du-premier-barometre-du-commerce-independant
 https://www.lagazettefrance.fr/article/fetes-de-fin-d-annee-comment-recompenser-ses-salaries-tout-en-maitrisant-son-budget
 https://www.lagazettefrance.fr/article/financement-libyen-avec-la-decision-d-appel-sarkozy-joue-sa-liberte-et-sa-posterite
@@ -2961,6 +2976,7 @@ https://www.lagazettefrance.fr/article/l-utilisation-des-cartes-resto-au-superma
 https://www.lagazettefrance.fr/article/la-3e-edition-du-rallye-de-l-insertion-en-pays-chaunois-confirme-sa-pertinence
 https://www.lagazettefrance.fr/article/la-5e-edition-du-salon-de-l-installation-et-de-la-transmission-agricole-prevu-le-26-novembre
 https://www.lagazettefrance.fr/article/la-bourse-de-paris-termine-en-hausse-avant-la-fed
+https://www.lagazettefrance.fr/article/la-capeb-cote-d-or-alerte-sur-les-consequences-de-l-arret-de-maprimerenov
 https://www.lagazettefrance.fr/article/la-cathedrale-notre-dame-de-l-annonciation-de-nancy-s-est-mise-en-mode-coulisses
 https://www.lagazettefrance.fr/article/la-cc-seille-et-grand-couronne-mise-sur-une-piste-cyclable-respectueuse-des-zones-humides
 https://www.lagazettefrance.fr/article/la-cci-bourgogne-franche-comte-organise-la-3e-edition-du-rebond-a-dijon
@@ -3182,6 +3198,7 @@ https://www.lagazettefrance.fr/article/meuse-un-club-employeurs-et-partenaires-l
 https://www.lagazettefrance.fr/article/meuse-une-visite-a-la-lanterne-pour-decouvrir-le-patrimoine-historique-de-bar-le-duc
 https://www.lagazettefrance.fr/article/mge-s-electrifie-et-accelere-sa-decarbonation-depuis-chavelot
 https://www.lagazettefrance.fr/article/micro-entreprise-comprendre-les-regles-pour-demarrer-sur-de-bonnes-bases
+https://www.lagazettefrance.fr/article/mission-patrimoine-2026-300-000-euros-attribues-au-chateau-d-haroue-en-meurthe-et-moselle
 https://www.lagazettefrance.fr/article/mobilisation-intacte-impasse-diplomatique-500e-jour-de-detention-pour-christophe-gleizes-en-algerie
 https://www.lagazettefrance.fr/article/mobilisation-sociale-nunez-monte-un-dispositif-de-securite-extremement-dur-face-a-la-crainte-d-un-nouveau-17-octobre
 https://www.lagazettefrance.fr/article/mobilisation-sociale-pas-de-division-du-front-syndical-dit-marylise-leon
@@ -3222,6 +3239,7 @@ https://www.lagazettefrance.fr/article/nouvelle-journee-de-mobilisation-samedi-c
 https://www.lagazettefrance.fr/article/nouvelles-tensions-entre-bfmtv-et-lfi-qui-ne-repond-plus-a-la-chaine
 https://www.lagazettefrance.fr/article/noyon-le-mois-de-decembre-se-place-sous-le-signe-de-la-magie-de-noel
 https://www.lagazettefrance.fr/article/nucleaire-la-bourgogne-franche-comte-veut-faire-profiter-ses-pme-de-la-relance-de-la-filiere
+https://www.lagazettefrance.fr/article/nuit-calme-apres-la-journee-de-mobilisation-samedi-en-france
 https://www.lagazettefrance.fr/article/nutriset-et-cma-cgm-developpent-un-beurre-de-cacahuete-enrichi-pour-les-etudiants
 https://www.lagazettefrance.fr/article/nvidia-enquete-interne-sur-un-espionnage-presume-du-patron-qui-admet-une-relation-extraconjugale
 https://www.lagazettefrance.fr/article/oise-34-logements-et-six-locaux-commerciaux-inaugures-a-plailly
@@ -3244,6 +3262,7 @@ https://www.lagazettefrance.fr/article/parcoursup-la-carte-des-formations-devoil
 https://www.lagazettefrance.fr/article/paris-une-peniche-heurte-un-pont-au-pied-de-la-tour-eiffel-pas-de-blesses
 https://www.lagazettefrance.fr/article/particuliers-et-entreprises-et-si-vous-agissiez-pour-soutenir-le-bassin-minier
 https://www.lagazettefrance.fr/article/pas-de-calais-le-departement-maintient-ses-investissements-a-215-millions
+https://www.lagazettefrance.fr/article/patrimoine-le-chateau-medieval-de-creil-est-en-passe-d-etre-restaure-pour-etablir-un-projet-touristique
 https://www.lagazettefrance.fr/article/paul-claudel-a-laon-seul-lycee-necessitant-une-attention-particuliere-dans-l-aisne
 https://www.lagazettefrance.fr/article/paz-levinson-la-poetesse-du-verre
 https://www.lagazettefrance.fr/article/peronne-une-ville-attractive-et-futur-port-interieur-du-canal-seine-nord-europe
@@ -3296,6 +3315,7 @@ https://www.lagazettefrance.fr/article/presidentielle-le-neophyte-riner-commence
 https://www.lagazettefrance.fr/article/presidentielle-le-pen-ne-se-representera-plus-si-elle-est-battue-au-printemps
 https://www.lagazettefrance.fr/article/presidentielle-les-deputes-qui-soutiennent-lfi-se-sont-mis-en-dehors-du-parti-dit-le-pcf
 https://www.lagazettefrance.fr/article/presidentielle-marylise-leon-appelle-a-changer-la-date-pour-eviter-un-second-tour-le-2-mai
+https://www.lagazettefrance.fr/article/presidentielle-matthieu-pigasse-prone-une-coalition-autour-de-melenchon
 https://www.lagazettefrance.fr/article/presidentielle-sans-les-juger-roussel-cherche-a-convaincre-les-electeurs-qui-voteraient-rn
 https://www.lagazettefrance.fr/article/presidentielles-les-republicains-lr-ouvrent-le-bal-en-meuse
 https://www.lagazettefrance.fr/article/prevention-des-inondations-le-nord-de-l-oise-concerne-par-une-consultation
@@ -3484,6 +3504,7 @@ https://www.lagazettefrance.fr/article/villers-cotterets-veut-repartir-de-l-avan
 https://www.lagazettefrance.fr/article/villers-les-nancy-equasens-annnonce-une-croissance-soutenue-et-une-nouvelle-solution
 https://www.lagazettefrance.fr/article/villers-les-nancy-le-cabinet-yzico-adapte-en-continu-son-business-model
 https://www.lagazettefrance.fr/article/villerupt-mobilise-les-acteurs-locaux-contre-le-harcelement-et-le-cyberharcelement
+https://www.lagazettefrance.fr/article/villes-centres-de-donnees-le-reseau-electrique-allemand-ne-suit-plus
 https://www.lagazettefrance.fr/article/vincent-bollore-a-trompe-tout-le-monde-assure-a-l-afp-l-homme-qui-a-gifle-le-milliardaire
 https://www.lagazettefrance.fr/article/vincent-bollore-gifle-dans-l-enceinte-du-tribunal-de-paris-juste-avant-son-proces
 https://www.lagazettefrance.fr/article/vincent-bollore-juge-a-paris-pour-corruption-au-togo
@@ -3558,6 +3579,7 @@ https://www.lagazettefrance.fr/tag/bourse
 https://www.lagazettefrance.fr/tag/budget
 https://www.lagazettefrance.fr/tag/climat
 https://www.lagazettefrance.fr/tag/commerce-de-proximite
+https://www.lagazettefrance.fr/tag/consommation
 https://www.lagazettefrance.fr/tag/diplomatie
 https://www.lagazettefrance.fr/tag/distribution
 https://www.lagazettefrance.fr/tag/education
@@ -10303,6 +10325,7 @@ https://www.publicsenat.fr/actualites/politique/elle-a-un-discours-economique-tr
 https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer
 https://www.publicsenat.fr/actualites/politique/enquete-fractures-francaises-y-a-t-il-un-retour-net-du-clivage-droite-gauche
 https://www.publicsenat.fr/actualites/politique/fin-de-lemploi-a-vie-des-fonctionnaires-hausse-de-la-tva-et-du-salaire-net-ric-suppression-du-departement-et-du-49-3-le-projet-de-bruno-le-maire-non-candidat-a-la-presidentielle
+https://www.publicsenat.fr/actualites/politique/fraudes-bancaires-arnaques-en-ligne-bruxelles-veut-mieux-proteger-les-consommateurs
 https://www.publicsenat.fr/actualites/politique/fuites-au-ministere-de-linterieur-que-risquent-le-rn-et-le-prefet-hugues-moutouh
 https://www.publicsenat.fr/actualites/politique/gel-de-la-reforme-des-retraites-un-cadeau-qui-coute-tres-cher-selon-la-rapporteure-generale-du-budget
 https://www.publicsenat.fr/actualites/politique/gel-dun-an-des-promotions-des-fonctionnaires-non-revalorisation-des-prestations-baisse-des-dotations-la-cour-des-comptes-avance-ses-idees-deconomies
@@ -10399,6 +10422,7 @@ https://www.publicsenat.fr/actualites/politique/teddy-riner-candidat-operation-t
 https://www.publicsenat.fr/actualites/politique/tout-ca-cest-un-peu-du-cirque-melanie-vogel-samuse-de-la-colere-des-senateurs-lr-et-centristes-qui-ont-quitte-lhemicycle
 https://www.publicsenat.fr/actualites/politique/ukraine-lamerique-ne-peut-pas-negocier-a-notre-place-alerte-la-cheffe-de-la-diplomatie-europeenne
 https://www.publicsenat.fr/actualites/politique/universites-la-rapporteure-du-senat-augmente-le-nombre-de-boursiers-finance-par-la-fin-du-repas-a-1-euro-pour-tous-et-une-hausse-des-frais-pour-les-plus-aises
+https://www.publicsenat.fr/actualites/politique/vote-a-16-ans-la-jeunesse-doit-elle-avoir-son-mot-a-dire-dans-les-urnes
 https://www.publicsenat.fr/actualites/politique/vote-des-16-ans-les-jeunes-ont-encore-un-peu-de-travail-pour-apprehender-certaines-problematiques-olivier-paccaud
 https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes
 https://www.publicsenat.fr/actualites/sante
@@ -10438,6 +10462,7 @@ https://www.publicsenat.fr/emission/bonjour-chez-vous/marine-tondelier-je-mene-u
 https://www.publicsenat.fr/emission/bonjour-chez-vous/michel-edouard-leclerc-la-precarite-na-cesse-daugmenter-depuis-des-annees-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/micheline-jacques-il-y-a-un-dialogue-asymetrique-entre-letat-et-les-elus-ultramarins-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/monique-lubin-12-milliards-de-deficit-pour-la-secu-tout-dun-coup-cest-trop-e0
+https://www.publicsenat.fr/emission/bonjour-chez-vous/nadia-sollogoub-pour-le-budget-de-la-secu-sebastien-lecornu-a-travaille-a-la-hache-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/nathalie-goulet-nul-ne-connait-lissue-du-prochain-budget-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/olivier-henno-cest-la-securite-sociale-qui-est-en-danger-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/pourquoi-edouard-philippe-deteste-la-primaire-e0
@@ -10604,6 +10629,8 @@ https://www.unenouvelleenergie.fr/event/cafe-rencontres-nantes-2026-12-12
 https://www.unenouvelleenergie.fr/event/cafe-rencontres-nantes-2026-12-12/calendar.ics
 https://www.unenouvelleenergie.fr/event/cap-sur-2027-grand-meeting-de-nouvelle-energie-avec-guillaume-guerin-montauban-2026-12-11
 https://www.unenouvelleenergie.fr/event/cap-sur-2027-grand-meeting-de-nouvelle-energie-avec-guillaume-guerin-montauban-2026-12-11/calendar.ics
+https://www.unenouvelleenergie.fr/event/cocktail-nouvelle-energie-israel-givat-shmuel
+https://www.unenouvelleenergie.fr/event/cocktail-nouvelle-energie-israel-givat-shmuel/calendar.ics
 https://www.unenouvelleenergie.fr/event/cocktail-nouvelle-energie-israel-hadera
 https://www.unenouvelleenergie.fr/event/cocktail-nouvelle-energie-israel-hadera/calendar.ics
 https://www.unenouvelleenergie.fr/event/conference-et-afterwork-des-jeunes-energies-angers-2026-12-05
@@ -10668,6 +10695,8 @@ https://www.unenouvelleenergie.fr/event/reunion-publique-balagne-calvi-2026-12-1
 https://www.unenouvelleenergie.fr/event/reunion-publique-balagne-calvi-2026-12-16/calendar.ics
 https://www.unenouvelleenergie.fr/event/reunion-publique-houlgate-2026-12-19
 https://www.unenouvelleenergie.fr/event/reunion-publique-houlgate-2026-12-19/calendar.ics
+https://www.unenouvelleenergie.fr/event/reunion-publique-jeunes-energies-moselle-metz-2026-12-28
+https://www.unenouvelleenergie.fr/event/reunion-publique-jeunes-energies-moselle-metz-2026-12-28/calendar.ics
 https://www.unenouvelleenergie.fr/event/reunion-publique-metz-2026-12-18
 https://www.unenouvelleenergie.fr/event/reunion-publique-metz-2026-12-18/calendar.ics
 https://www.unenouvelleenergie.fr/event/reunion-publique-nouvelle-energie-92-issy-les-moulineaux
@@ -10732,6 +10761,8 @@ https://www.unenouvelleenergie.fr/event/soiree-nouvelle-energie-gironde-a-gradig
 https://www.unenouvelleenergie.fr/event/soiree-nouvelle-energie-gironde-a-gradignan-2026-12-16/calendar.ics
 https://www.unenouvelleenergie.fr/event/soiree-viticole-cravant-les-coteaux-2026-12-18
 https://www.unenouvelleenergie.fr/event/soiree-viticole-cravant-les-coteaux-2026-12-18/calendar.ics
+https://www.unenouvelleenergie.fr/event/tour-de-la-gagne-ain-peronnas
+https://www.unenouvelleenergie.fr/event/tour-de-la-gagne-ain-peronnas/calendar.ics
 https://www.unenouvelleenergie.fr/event/tour-de-la-gagne-angers
 https://www.unenouvelleenergie.fr/event/tour-de-la-gagne-angers/calendar.ics
 https://www.unenouvelleenergie.fr/event/tour-de-la-gagne-troyes
