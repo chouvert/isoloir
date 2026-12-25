@@ -35,6 +35,7 @@ https://attalpresident.fr/actualites/gabriel-attal-granville-commercants
 https://attalpresident.fr/actualites/gabriel-attal-hec-debats-etudiants
 https://attalpresident.fr/actualites/gabriel-attal-heure-de-verite-temps-d-avance-france
 https://attalpresident.fr/actualites/gabriel-attal-hommage-ginette-kolinka
+https://attalpresident.fr/actualites/gabriel-attal-hommage-roman-photo-unicef-ukraine
 https://attalpresident.fr/actualites/gabriel-attal-hopital-pediatrique-kyiv
 https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais
 https://attalpresident.fr/actualites/gabriel-attal-irpin-natalia-guerre-nous-concerne
@@ -94,6 +95,8 @@ https://attalpresident.fr/actualites/pourquoi-gabriel-attal-se-rend-en-ukraine
 https://attalpresident.fr/actualites/presidentielle-2027-gabriel-attal-propose-un-calendrier-pour-organiser-le-rassemblement
 https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel
 https://attalpresident.fr/actualites/revalorisation-des-retraites-gabriel-attal-appelle-a-rompre-avec-la-gerontocratie-du-systeme-actuel
+https://attalpresident.fr/actualites/robin-reda-debat-ecole-enseignement-catholique
+https://attalpresident.fr/actualites/robin-reda-medef-formation-professionnelle
 https://attalpresident.fr/actualites/soiree-noel-ambassadeurs-gabriel-attal
 https://attalpresident.fr/actualites/sur-lci-gabriel-attal-appelle-au-rassemblement-et-defend-sa-vision-pour-la-france
 https://attalpresident.fr/actualites/violette-spillebout-medef-hauts-de-france-entreprises
@@ -1721,6 +1724,7 @@ https://www.edouardphilippe.fr/actualites/c-a-vous-je-ne-vais-pas-gagner-sur-la-
 https://www.edouardphilippe.fr/actualites/chez-pauline-laigneau-edouard-philippe-raconte-la-responsabilite-de-gouverner
 https://www.edouardphilippe.fr/actualites/congres-des-maires-edouard-philippe-reunit-les-elus-locaux-pour-une-grande
 https://www.edouardphilippe.fr/actualites/dans-la-voix-du-nord-edouard-philippe-alerte-sur-l-avenir-de-l-automobile
+https://www.edouardphilippe.fr/actualites/dans-le-nord-edouard-philippe-poursuit-son-grand-tour-et-sengage-pour-le-pouvoir-dachat
 https://www.edouardphilippe.fr/actualites/dans-le-point-edouard-philippe-lie-autorite-de-l-etat-et-avenir-de-la-jeunesse
 https://www.edouardphilippe.fr/actualites/dans-le-sud-est-edouard-philippe-lance-croire-en-nous-le-grand-tour
 https://www.edouardphilippe.fr/actualites/dans-le-sud-pendant-trois-jours-edouard-philippe-a-la-rencontre-des-francais-et
@@ -1732,6 +1736,7 @@ https://www.edouardphilippe.fr/actualites/edouard-philippe-presente-le-premier-v
 https://www.edouardphilippe.fr/actualites/edouard-philippe-presente-son-programme-et-devoile-les-voix-de-la-campagne
 https://www.edouardphilippe.fr/actualites/edouard-philippe-reagit-aux-emeutes-sur-bfmtv
 https://www.edouardphilippe.fr/actualites/edouard-philippe-sengage-a-eradiquer-le-cancer-du-col-de-luterus
+https://www.edouardphilippe.fr/actualites/en-alsace-edouard-philippe-a-la-rencontre-de-ceux-qui-font-vivre-les-territoires
 https://www.edouardphilippe.fr/actualites/festival-les-terres-de-jim-edouard-philippe-est-alle-a-la-rencontre-des-agriculteurs
 https://www.edouardphilippe.fr/actualites/france-inter-france-2-travailler-plus-travailler-mieux-edouard-philippe-dans-franc-jeu
 https://www.edouardphilippe.fr/actualites/franceinfo-edouard-philippe-ecole-justice-etat-sauvons-nos-services-publics
@@ -1742,6 +1747,7 @@ https://www.edouardphilippe.fr/actualites/le-15-octobre-venez-parler-decole-avec
 https://www.edouardphilippe.fr/actualites/le-comite-de-campagne-est-lance
 https://www.edouardphilippe.fr/actualites/le-pari-de-la-verite-nouveau-livre-edouard-philippe
 https://www.edouardphilippe.fr/actualites/le-parisien-edouard-philippe-fait-du-pouvoir-d-achat-une-priorite
+https://www.edouardphilippe.fr/actualites/meeting-darras-edouard-philippe-donne-rendez-vous-aux-elus-le-24-janvier
 https://www.edouardphilippe.fr/actualites/mondial-de-l-auto-un-pacte-pour-la-filiere-automobile
 https://www.edouardphilippe.fr/actualites/outre-mer-edouard-philippe-reunit-plus-de-80-elus-locaux-ultramarins-en-marge-du-congres-des-maires
 https://www.edouardphilippe.fr/actualites/parlons-sante-chez-vous-avec-edouard-philippe
@@ -2698,6 +2704,7 @@ https://www.lagazettefrance.fr/article/amiens-le-quai-celebre-20-ans-de-passion-
 https://www.lagazettefrance.fr/article/amiens-les-20-laureats-du-budget-participatif-sont-designes
 https://www.lagazettefrance.fr/article/amine-kessaci-quitte-totalement-le-parti-des-ecologistes
 https://www.lagazettefrance.fr/article/anne-percin-est-laureate-du-prix-erckmann-chatrian-pour-son-roman-eugenie-sous-les-bombes
+https://www.lagazettefrance.fr/article/aop-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-appel-a-surtaxer-les-produits-americains
 https://www.lagazettefrance.fr/article/appels-a-manifester-dans-plusieurs-villes-de-france-samedi-pour-debrancher-cnews
 https://www.lagazettefrance.fr/article/approlocal-somme-depasse-les-trois-millions-d-euros-de-ventes-en-2026
 https://www.lagazettefrance.fr/article/apres-42-ans-d-absence-la-france-a-rouvert-son-consulat-general-a-benghazi
@@ -2715,6 +2722,7 @@ https://www.lagazettefrance.fr/article/au-havre-huit-nouvelles-rames-de-tramway-
 https://www.lagazettefrance.fr/article/au-havre-l-armateur-newtowt-devient-anemos-et-poursuit-le-fret-a-la-voile
 https://www.lagazettefrance.fr/article/au-milieu-d-une-foret-de-candidats-villepin-se-prepare-a-entrer-en-scene
 https://www.lagazettefrance.fr/article/au-pakistan-des-robots-serveurs-dans-un-restaurant-offrent-un-avant-gout-de-l-avenir
+https://www.lagazettefrance.fr/article/au-pic-du-midi-une-respiration-hors-du-temps-au-service-de-la-science
 https://www.lagazettefrance.fr/article/au-pied-du-sapin
 https://www.lagazettefrance.fr/article/au-salon-de-dubai-les-emirats-maintiennent-leurs-ambitions-dans-l-ia-malgre-le-conflit
 https://www.lagazettefrance.fr/article/auchan-en-passe-de-ceder-chronodrive-aux-mousquetaires
@@ -2834,6 +2842,7 @@ https://www.lagazettefrance.fr/article/coquelles-martin-debruyne-prend-la-direct
 https://www.lagazettefrance.fr/article/coquillettes-club-revisite-l-alimentation-des-enfants-par-le-jeu
 https://www.lagazettefrance.fr/article/corse-deux-jeunes-ayant-profane-une-statue-de-la-vierge-juges-lundi
 https://www.lagazettefrance.fr/article/cote-d-or-100-membres-de-l-ube-distingues-dans-le-classement-stanford-elsevier-2026
+https://www.lagazettefrance.fr/article/cote-d-or-108-3-millions-d-euros-d-aides-de-la-pac-verses-aux-agriculteurs-en-2026
 https://www.lagazettefrance.fr/article/cote-d-or-4-200-collegiens-en-moins-attendus-d-ici-2035-selon-l-insee
 https://www.lagazettefrance.fr/article/cote-d-or-54-collegiens-prennent-leurs-fonctions-de-conseillers-departementaux-jeunes
 https://www.lagazettefrance.fr/article/cote-d-or-dix-trophees-paysagers-decernes-aux-communes
@@ -2907,6 +2916,7 @@ https://www.lagazettefrance.fr/article/digoin-une-campagne-de-dons-lancee-pour-s
 https://www.lagazettefrance.fr/article/dijon-10-premieres-bulles-vertes-amenagees-d-ici-au-printemps-2027
 https://www.lagazettefrance.fr/article/dijon-21-exposants-au-marche-de-noel-departemental-les-12-et-13-decembre
 https://www.lagazettefrance.fr/article/dijon-bsb-ouvre-son-campus-aux-futurs-etudiants-le-5-decembre
+https://www.lagazettefrance.fr/article/dijon-bsb-reunit-entrepreneurs-et-startups-pour-son-entrepreneurial-garden-party
 https://www.lagazettefrance.fr/article/dijon-cinq-rendez-vous-pour-verifier-l-eclairage-des-velos-jusqu-au-11-fevrier
 https://www.lagazettefrance.fr/article/dijon-dix-personnels-de-l-ube-distingues-par-les-palmes-academiques
 https://www.lagazettefrance.fr/article/dijon-follower-products-integre-la-premiere-promotion-de-french-tech-nova
@@ -3257,6 +3267,7 @@ https://www.lagazettefrance.fr/article/les-notaires-sont-un-des-piliers-de-l-acc
 https://www.lagazettefrance.fr/article/les-puissances-mondiales-se-retrouvent-a-manille-ou-s-ouvre-un-sommet-regional
 https://www.lagazettefrance.fr/article/les-rencontres-du-tourisme-font-le-plein-en-meuse
 https://www.lagazettefrance.fr/article/les-savoir-faire-de-la-meuse-en-quete-de-nouveaux-debouches
+https://www.lagazettefrance.fr/article/les-trophees-de-l-impact-recompensent-l-audace
 https://www.lagazettefrance.fr/article/les-valeurs-ia-en-deroute-apres-les-midterms-americaines
 https://www.lagazettefrance.fr/article/les-voitures-hybrides-relancees-aux-etats-unis-par-la-hausse-des-prix-a-la-pompe
 https://www.lagazettefrance.fr/article/lesaffre-et-roquette-prennent-les-commandes-de-la-cite-de-l-ia
@@ -3302,6 +3313,7 @@ https://www.lagazettefrance.fr/article/macron-a-notre-dame-pour-le-devoilement-d
 https://www.lagazettefrance.fr/article/macron-affirme-que-ceux-qui-veulent-rationner-l-aide-a-l-ukraine-veulent-l-obliger-a-une-paix-injuste
 https://www.lagazettefrance.fr/article/macron-au-liban-en-pleine-tension-pour-feter-noel-avec-les-casques-bleus-francais
 https://www.lagazettefrance.fr/article/macron-denonce-un-agenda-agressif-de-la-russie-sur-le-territoire-europeen-un-pari-irresponsable
+https://www.lagazettefrance.fr/article/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france
 https://www.lagazettefrance.fr/article/macron-le-president-qui-voulait-faire-barrage-aux-extremes
 https://www.lagazettefrance.fr/article/macron-passe-a-l-offensive-contre-le-pen-sur-l-ukraine
 https://www.lagazettefrance.fr/article/macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn
@@ -3331,6 +3343,7 @@ https://www.lagazettefrance.fr/article/metz-des-thermographies-gratuites-pour-re
 https://www.lagazettefrance.fr/article/metz-show-industrie-revient-pour-faire-decouvrir-les-metiers-qui-recrutent
 https://www.lagazettefrance.fr/article/metz-trois-circuits-audioguides-a-louer-de-5-a-10-euros-selon-l-age
 https://www.lagazettefrance.fr/article/metz-une-carte-gratuite-repere-quatre-sources-de-bruit-dans-la-metropole
+https://www.lagazettefrance.fr/article/meurthe-et-moselle-le-dispositif-d-insertion-vocasoins-recompense-au-niveau-national
 https://www.lagazettefrance.fr/article/meurthe-et-moselle-le-fonds-de-revitalisation-soutient-217-emplois
 https://www.lagazettefrance.fr/article/meurthe-et-moselle-le-medef-lance-les-trophees-des-leaders-de-demain-2027
 https://www.lagazettefrance.fr/article/meurthe-et-moselle-un-premier-plan-departemental-pour-la-sante-mentale-des-jeunes
@@ -3353,6 +3366,7 @@ https://www.lagazettefrance.fr/article/mobilisation-sociale-nunez-monte-un-dispo
 https://www.lagazettefrance.fr/article/mobilisation-sociale-pas-de-division-du-front-syndical-dit-marylise-leon
 https://www.lagazettefrance.fr/article/mobilite-domicile-travail-covoiturer-pour-economiser-et-changer-ses-habitudes
 https://www.lagazettefrance.fr/article/mode-le-pakao-fashion-show-met-a-l-honneur-la-culture-africaine
+https://www.lagazettefrance.fr/article/mont-saint-martin-le-groupe-sos-sante-reorganise-sa-maternite
 https://www.lagazettefrance.fr/article/montataire-gse-conduit-la-rehabilitation-et-l-extension-du-village-economique
 https://www.lagazettefrance.fr/article/montataire-le-ministre-de-l-economie-visite-neocem-le-fabricant-de-liants-bas-carbone-pour-le-ciment
 https://www.lagazettefrance.fr/article/montivilliers-le-chantier-du-pole-sante-perturbe-la-circulation
@@ -3363,6 +3377,7 @@ https://www.lagazettefrance.fr/article/moselle-sept-escapades-en-autocar-pour-vi
 https://www.lagazettefrance.fr/article/moulins-les-metz-kiabi-reserve-pres-de-200-m2-a-la-seconde-main
 https://www.lagazettefrance.fr/article/mouvement-lyceen-plus-de-1-000-eleves-exclus-definitivement
 https://www.lagazettefrance.fr/article/muse-fete-ses-9-ans-a-metz-voici-les-animations-prevues-pour-le-week-end
+https://www.lagazettefrance.fr/article/nancy-et-son-agglo-numero-un-des-radars-fixes-dans-l-hexagone
 https://www.lagazettefrance.fr/article/nancy-fanny-taillandier-recoit-le-prix-metropolitain-du-reseau-stan-2026-le-15-decembre
 https://www.lagazettefrance.fr/article/nancy-la-ville-injecte-100-000-euros-dans-des-cheques-cadeaux-bonifies
 https://www.lagazettefrance.fr/article/nancy-lyne-ragot-remporte-le-prix-de-l-engagement-etudiant-2026-de-la-fondation-id-lorraine
@@ -3518,6 +3533,7 @@ https://www.lagazettefrance.fr/article/rouen-11-000-euros-de-subventions-pour-so
 https://www.lagazettefrance.fr/article/rouen-200-395-euros-de-cheques-cadeaux-generes-en-quelques-jours-pour-soutenir-les-commerces
 https://www.lagazettefrance.fr/article/rouen-givree-spectacles-ateliers-creatifs-et-animations-familiales-jusqu-au-27-decembre
 https://www.lagazettefrance.fr/article/rouen-huit-projets-citoyens-retenus-pour-transformer-les-espaces-publics
+https://www.lagazettefrance.fr/article/rouen-l-exposition-sur-le-climat-se-visite-jusqu-au-31-decembre
 https://www.lagazettefrance.fr/article/rouen-la-ville-rachete-la-maison-marrou-pour-preserver-son-patrimoine-historique
 https://www.lagazettefrance.fr/article/rouen-le-forum-femmes-challenges-reunit-les-acteurs-economiques-autour-de-l-entrepreneuriat-feminin
 https://www.lagazettefrance.fr/article/rouen-le-projet-de-rer-metropolitain-obtient-le-statut-officiel-de-serm
@@ -3532,6 +3548,7 @@ https://www.lagazettefrance.fr/article/ryanair-victime-d-une-fuite-de-donnees-to
 https://www.lagazettefrance.fr/article/sade-ehtp-et-hps-construisent-deux-bassins-de-retention-d-eaux-pluviales-dans-le-pas-de-calais
 https://www.lagazettefrance.fr/article/saint-die-des-vosges-l-aeim-inaugure-son-nouvel-institut-medico-educatif
 https://www.lagazettefrance.fr/article/saint-dizier-budgets-et-nouveau-modele-consulaire-au-programme-de-la-cci
+https://www.lagazettefrance.fr/article/saint-gobain-cede-sa-filiale-nordique-optimera-a-mestergruppen-pour-728-millions-d-euros
 https://www.lagazettefrance.fr/article/saint-nicolas-entre-rivalite-et-complementarite-en-meurthe-et-moselle
 https://www.lagazettefrance.fr/article/saint-nicolas-lez-arras-la-residence-du-clos-des-champs-est-inauguree
 https://www.lagazettefrance.fr/article/saint-pierre-de-varengeville-reamenage-son-centre-ville-pour-2-5-millions-d-euros
@@ -3552,6 +3569,7 @@ https://www.lagazettefrance.fr/article/salon-des-metiers-d-art-150-artisans-pour
 https://www.lagazettefrance.fr/article/salon-paris-nautic-show-des-indicateurs-rassurants
 https://www.lagazettefrance.fr/article/sans-latitude-lecornu-tente-de-repondre-a-la-colere-sociale
 https://www.lagazettefrance.fr/article/sante-mentale-l-ue-somme-tiktok-de-modifier-ses-flux-personnalises
+https://www.lagazettefrance.fr/article/saone-et-loire-109-4-millions-d-euros-pour-renforcer-la-securite-et-preparer-l-avenir
 https://www.lagazettefrance.fr/article/saone-et-loire-5-trophees-recompensent-50-ans-d-engagement-des-femmes-pompiers
 https://www.lagazettefrance.fr/article/saone-et-loire-agriculteurs-et-chasseurs-cherchent-des-solutions-face-aux-degats-causes-par-les-sangliers
 https://www.lagazettefrance.fr/article/saone-et-loire-augustodunum-decroche-une-distinction-nationale-pour-son-spectacle
@@ -3638,6 +3656,7 @@ https://www.lagazettefrance.fr/article/trophees-de-la-mode-circulaire-les-pionni
 https://www.lagazettefrance.fr/article/trophees-leadexport-decouvrez-le-palmares-2026-des-laureats
 https://www.lagazettefrance.fr/article/trophees-rev3-du-batiment-durable-neuf-projets-regionaux-a-l-honneur
 https://www.lagazettefrance.fr/article/trump-chez-lui-pour-un-sommet-du-g20-sous-haute-securite
+https://www.lagazettefrance.fr/article/trump-n-opposera-pas-son-veto-a-la-loi-de-restriction-des-exportations-de-puces
 https://www.lagazettefrance.fr/article/ube-les-inscriptions-au-semestre-reo-ouvertes-jusqu-au-11-janvier
 https://www.lagazettefrance.fr/article/un-appel-a-projets-ouvert-a-metz-jusqu-au-26-novembre-2026
 https://www.lagazettefrance.fr/article/un-chercheur-de-l-ube-obtient-une-erc-starting-grant-pour-son-projet-firecomb
@@ -3645,6 +3664,7 @@ https://www.lagazettefrance.fr/article/un-homme-retrouve-mort-dans-un-appartemen
 https://www.lagazettefrance.fr/article/un-nouvel-appel-a-manifestation-est-lance-pour-ce-21-novembre-en-meurthe-et-moselle
 https://www.lagazettefrance.fr/article/un-suspect-recherche-apres-l-agression-a-l-arme-blanche-d-un-vice-president-d-universite
 https://www.lagazettefrance.fr/article/un-systeme-d-information-du-ministere-de-l-interieur-cible-par-des-activites-malveillantes
+https://www.lagazettefrance.fr/article/un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-par-une-cyberattaque
 https://www.lagazettefrance.fr/article/un-vice-procureur-present-au-siege-du-rn-lors-d-une-perquisition-vise-par-une-enquete-administrative
 https://www.lagazettefrance.fr/article/une-abbevilloise-lance-sa-marque-de-vetements-tendance-pour-la-grossesse
 https://www.lagazettefrance.fr/article/une-aire-de-repos-de-saone-et-loire-brille-dans-un-classement-mondial
