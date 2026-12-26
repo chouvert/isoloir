@@ -122,6 +122,8 @@ export function rapportSondages(releve, date, options = {}) {
   const premier = tri[0].publie;
   const dernier = tri[tri.length - 1].publie;
   const lignes = moyennes(tri);
+  const retires = new Set((options.fiches ?? []).filter((f) => f.statut === 'retiré').map((f) => cleNom(f.nom)));
+  const nom = (l) => (retires.has(cleNom(l.candidat)) ? `${l.candidat} (candidature retirée)` : l.candidat);
   const n = tri.length;
   const s = n > 1 ? 's' : '';
   const out = ['## Sondages — moyenne', ''];
@@ -130,7 +132,7 @@ export function rapportSondages(releve, date, options = {}) {
     + ' une hypothèse par sondage, arrondie au demi-point.', '');
   out.push('| candidat | moyenne | moyenne exacte | sondages | seuil de 2 % |', '|---|---|---|---|---|');
   for (const l of lignes) {
-    out.push(`| ${l.candidat} | ${nombreFr(l.moyenne)} % | ${nombreFr(Math.round(l.exacte * 100) / 100)} %`
+    out.push(`| ${nom(l)} | ${nombreFr(l.moyenne)} % | ${nombreFr(Math.round(l.exacte * 100) / 100)} %`
       + ` | ${l.nombre}${l.partiel ? ` (testé dans ${l.nombre} sondage${l.nombre > 1 ? 's' : ''} seulement)` : ''}`
       + ` | ${l.retenu ? 'atteint' : 'non atteint'} |`);
   }
@@ -152,6 +154,6 @@ export function rapportSondages(releve, date, options = {}) {
     + ' accessibles en ligne. La moyenne décide de l\'inclusion des candidats (README, « Candidats inclus »),'
     + ' jamais de leurs positions ni des résultats du parcours.', '');
   const resume = `Sondages (moyenne de ${n} sondage${s}, du ${dateCourte(premier)} au ${dateCourte(dernier)}) : `
-    + lignes.map((l) => `${l.candidat} ${nombreFr(l.moyenne)} %`).join(', ');
+    + lignes.map((l) => `${nom(l)} ${nombreFr(l.moyenne)} %`).join(', ');
   return { section: out.join('\n'), resume };
 }
