@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "derniere_maj": "2026-12-19",
+  "derniere_maj": "2026-12-26",
   "referentiel_maj": "2026-12-12",
   "themes": [
     {
@@ -918,7 +918,7 @@
       "date_declaration": "2026-05-22",
       "programme_url": "https://attalpresident.fr/programme",
       "programme_version": "page programme d'attalpresident.fr « mis à jour le 27 novembre 2026 » (173 titres de mesures, lue en entier le 2026-12-12), restructurée le 2026-12-10 en quatre priorités (non lue) + livret « Prenons un temps d'avance » (74 engagements, 2026-12-02, non lu) + lettre aux Français (2026-10-15) + déclarations de campagne",
-      "derniere_maj": "2026-12-19",
+      "derniere_maj": "2026-12-26",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -12950,7 +12950,7 @@
       "date_declaration": "2024-09-03",
       "programme_url": "https://www.edouardphilippe.fr/programme",
       "programme_version": "v1 (2026-11-26) — programme en ligne sur edouardphilippe.fr/programme, 18 thématiques, « Mise à jour le 26 novembre 2026 » (index et page Santé ; pages Défense, Immigration, Justice et Sécurité mises à jour le 18 novembre 2026), consulté le 2026-11-28 ; complété par les priorités (non datées) et les déclarations de campagne ; « Le livret du programme, volume 1 » (142 mesures, présenté en conférence de presse le 2026-11-18 ; « D'autres volumes viendront compléter ce programme ») non lu, PDF sans texte lisible par l'outil (version redéposée le 2026-12-05, toujours sans texte) ; page Santé mise à jour le 30 novembre 2026, relue le 2026-12-12",
-      "derniere_maj": "2026-12-19",
+      "derniere_maj": "2026-12-26",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -15154,7 +15154,7 @@
       "date_declaration": "2026-02-12",
       "programme_url": "https://www.avecretailleau.fr/projet",
       "programme_version": "« Mon projet pour la France » sur avecretailleau.fr (14 thèmes publiés sur 20, 150 mesures au relevé du 2026-12-19, dont « Protéger nos enfants » le 2026-12-15 ; livrets de décembre 2025 à novembre 2026, pages « Retraites » du 2026-10-15 ; relevé du 2026-12-05) + déclarations de campagne",
-      "derniere_maj": "2026-12-19",
+      "derniere_maj": "2026-12-26",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -15315,15 +15315,11 @@
         },
         "Q-social-famille": {
           "position": "allocation unique remplaçant 12 aides, dès le premier enfant, congé de naissance de six mois",
-          "detail": "« Revenu familial » remplaçant 12 dispositifs d'aide aux parents, doublé pour le troisième enfant mineur (social-14) : selon Public Sénat, 240 € par mois dès le premier enfant, près de 1 000 € au troisième, coût annoncé de 40,3 Md€, compensé selon lui par la suppression de dispositifs existants dont les allocations familiales ; congé de naissance jusqu'aux six mois de l'enfant (70 % du salaire selon Public Sénat) ; solutions de garde par le secteur privé avant trois ans (titre du livret, détail non lu) ; selon Public Sénat, aide aux entreprises pour financer des places en crèche pour leurs salariés et « simplifier les normes pour construire des crèches » ; « pacte famille » : déduction des intérêts d'emprunt immobilier de 50 à 100 % selon le nombre d'enfants (social-07)",
+          "detail": "« Revenu familial » de « 240 euros versé chaque mois à tous, dès le premier enfant, de la naissance jusqu’à 18 ans », remplaçant 12 dispositifs (dont allocations familiales, complément familial et quotient familial, 41 Md€), coût de 40,3 Md€ « à budget constant », versé par l'impôt prélevé à la source, conditionné à une résidence régulière et à « l’exercice d’une activité professionnelle depuis au moins cinq ans » ; doublé pour le troisième enfant mineur (960 € par mois pour trois enfants) (social-14) ; congé de naissance étendu jusqu'aux six mois de l'enfant, ouvert à l'un ou l'autre parent, facultatif, indemnisé à 70 % du salaire dans la limite du plafond de la Sécurité sociale (environ 700 M€) ; garde avant trois ans : normes des micro-crèches alignées sur les MAM, crédit d'impôt famille déplafonné, aide de l'employeur exonérée jusqu'à 7 000 € par an (800 M€) ; « pacte famille » : déduction des intérêts d'emprunt immobilier de 50 à 100 % selon le nombre d'enfants (social-07)",
           "sources": [
             {
               "titre": "livret Famille, avril 2026",
               "url": "https://www.avecretailleau.fr/api/media/file/LR_Famille.pdf"
-            },
-            {
-              "titre": "Public Sénat, 2026-10-09",
-              "url": "https://www.publicsenat.fr/actualites/politique/politique-familiale-allocations-creches-que-proposent-les-candidats-a-la-presidentielle"
             },
             {
               "titre": "livret « Se loger mieux et moins cher ! », mai 2026",
@@ -16369,8 +16365,8 @@
         {
           "id": "social-14",
           "theme": "social",
-          "proposition": "Famille : « Revenu familial » remplaçant 12 dispositifs d'aide aux parents, doublé pour le troisième enfant mineur ; congé de naissance étendu aux six premiers mois de l'enfant ; solutions de garde par le secteur privé avant trois ans (titres du livret, détail non lu)",
-          "chiffrage_annonce": "partie des 3 Md€ « Familles et transmission d’entreprises » (fiches presse)",
+          "proposition": "Famille : « Revenu familial » de 240 € par mois et par enfant mineur dès le premier enfant, remplaçant 12 dispositifs d'aide aux parents (allocations familiales, quotient familial…), versé par la DGFiP, réservé aux résidents réguliers ayant une activité professionnelle depuis au moins cinq ans, suspendu temporairement par décision de justice en cas de « défaillance éducative » ; doublé pour le troisième enfant mineur ; congé de naissance étendu aux six premiers mois de l'enfant (70 % du salaire) ; garde avant trois ans par le secteur privé (normes simplifiées, incitations fiscales aux entreprises)",
+          "chiffrage_annonce": "Revenu familial 40,3 Md€ à budget constant (41 Md€ de dispositifs supprimés) ; troisième enfant ≈ 1,5 Md€ (3 Md€ selon la note du livret) ; congé ≈ 0,7 Md€ ; garde 0,8 Md€",
           "chiffrage_independant": "",
           "calendrier": "",
           "sources": [
@@ -20730,11 +20726,11 @@
       "parti": "La France humaniste",
       "famille_politique": "",
       "statut": "déclaré",
-      "inclus": false,
+      "inclus": true,
       "date_declaration": "2026-11-20",
       "programme_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
       "programme_version": "v1 (2026-11-20), programme « Réussir à nouveau », 258 propositions en 25 chapitres, et pages « 20 propositions » du site de campagne",
-      "derniere_maj": "2026-12-12",
+      "derniere_maj": "2026-12-26",
       "positions": {
         "Q-eco-impots": {
           "position": "refonte, sans objectif global",
@@ -23296,6 +23292,18 @@
                 "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
               }
             ]
+          },
+          {
+            "candidat": "villepin-dominique",
+            "proposition": "eco-05",
+            "texte": "Supprimer en cinq ans toutes les réductions et exonérations d'impôts et de cotisations, en consacrant une partie des recettes à réduire le déficit",
+            "texte_court": true,
+            "sources": [
+              {
+                "titre": "chapitre 5",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html"
+              }
+            ]
           }
         ],
         "C": [],
@@ -23417,6 +23425,22 @@
               {
                 "titre": "livret « Le travail gagnant », décembre 2025",
                 "url": "https://www.avecretailleau.fr/api/media/file/Livret_Travail.pdf"
+              }
+            ]
+          },
+          {
+            "candidat": "villepin-dominique",
+            "proposition": "eco-01",
+            "texte": "Transférer une grande partie des cotisations prélevées sur les salaires vers la contribution sociale généralisée, pour augmenter le salaire net d'environ 200 euros par mois",
+            "texte_court": true,
+            "sources": [
+              {
+                "titre": "chapitre 12",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
+              },
+              {
+                "titre": "20 propositions économie",
+                "url": "https://lafrancehumaniste.fr/programme/economie.html"
               }
             ]
           }
@@ -23648,6 +23672,18 @@
                 "url": "https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite"
               }
             ]
+          },
+          {
+            "candidat": "villepin-dominique",
+            "proposition": "social-01",
+            "texte": "Ajouter aux retraites par répartition une retraite par capitalisation publique à rendement fixe, financée à hauteur de 15 milliards d'euros par an",
+            "texte_court": true,
+            "sources": [
+              {
+                "titre": "chapitre 16",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
+              }
+            ]
           }
         ]
       },
@@ -23718,7 +23754,24 @@
             ]
           }
         ],
-        "B": [],
+        "B": [
+          {
+            "candidat": "villepin-dominique",
+            "proposition": "social-02",
+            "texte": "Créer une sécurité sociale professionnelle qui verse un revenu de transition et ouvre un droit à se former vers des métiers d'avenir",
+            "texte_court": true,
+            "sources": [
+              {
+                "titre": "chapitre 16",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
+              },
+              {
+                "titre": "20 propositions justice sociale",
+                "url": "https://lafrancehumaniste.fr/programme/justice-sociale.html"
+              }
+            ]
+          }
+        ],
         "C": [
           {
             "candidat": "melenchon-jean-luc",
@@ -23836,7 +23889,24 @@
             ]
           }
         ],
-        "C": [],
+        "C": [
+          {
+            "candidat": "villepin-dominique",
+            "proposition": "env-01",
+            "texte": "Construire six nouveaux réacteurs nucléaires et développer l'éolien en mer pour remplacer les énergies fossiles",
+            "texte_court": true,
+            "sources": [
+              {
+                "titre": "chapitre 1",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
+              },
+              {
+                "titre": "20 propositions économie",
+                "url": "https://lafrancehumaniste.fr/programme/economie.html"
+              }
+            ]
+          }
+        ],
         "D": []
       },
       "D-env-rythme": {
@@ -23854,6 +23924,18 @@
               {
                 "titre": "DH (AFP), 2026-05-30",
                 "url": "https://www.dhnet.be/dernieres-depeches/2026/05/30/presidentielle-en-meeting-attal-vante-sa-force-dagir-et-expose-sa-promesse-francaise-U2TTRNIMBNBTFDJKTXRIT5IHE4/"
+              }
+            ]
+          },
+          {
+            "candidat": "villepin-dominique",
+            "proposition": "env-02",
+            "texte": "Augmenter chaque année d'environ 4,5 milliards d'euros le budget de lutte contre le réchauffement, avec une taxe qui encadre le prix des énergies fossiles",
+            "texte_court": true,
+            "sources": [
+              {
+                "titre": "chapitre 1",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
               }
             ]
           }
@@ -24013,7 +24095,20 @@
             ]
           }
         ],
-        "C": [],
+        "C": [
+          {
+            "candidat": "villepin-dominique",
+            "proposition": "secu-01",
+            "texte": "Recruter des magistrats pour rattraper en dix ans la moyenne européenne du nombre de magistrats par habitant",
+            "texte_court": true,
+            "sources": [
+              {
+                "titre": "chapitre 3",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html"
+              }
+            ]
+          }
+        ],
         "D": [
           {
             "candidat": "melenchon-jean-luc",
@@ -24126,7 +24221,20 @@
             ]
           }
         ],
-        "C": [],
+        "C": [
+          {
+            "candidat": "villepin-dominique",
+            "proposition": "social-06",
+            "texte": "Recenser localement les métiers qui manquent de main-d'œuvre et organiser les formations correspondantes, avec un engagement d'embauche des entreprises",
+            "texte_court": true,
+            "sources": [
+              {
+                "titre": "chapitre 23",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html"
+              }
+            ]
+          }
+        ],
         "D": []
       },
       "D-europe-regles": {
@@ -24283,6 +24391,18 @@
                 "url": "https://www.edouardphilippe.fr/programme/defense"
               }
             ]
+          },
+          {
+            "candidat": "villepin-dominique",
+            "proposition": "europe-01",
+            "texte": "Porter progressivement la dépense de défense à 3,5 % de la richesse nationale, selon la croissance et l'état des comptes publics",
+            "texte_court": true,
+            "sources": [
+              {
+                "titre": "chapitre 6",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+              }
+            ]
           }
         ],
         "B": [],
@@ -24413,6 +24533,18 @@
                 "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-refonder-lecole-autour-de-quatre-axes-principaux"
               }
             ]
+          },
+          {
+            "candidat": "villepin-dominique",
+            "proposition": "educ-01",
+            "texte": "Augmenter d'au moins 10 % la rémunération des enseignants et des autres métiers de l'enseignement",
+            "texte_court": true,
+            "sources": [
+              {
+                "titre": "chapitre 20",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html"
+              }
+            ]
           }
         ],
         "C": [
@@ -24503,7 +24635,20 @@
             ]
           }
         ],
-        "D": []
+        "D": [
+          {
+            "candidat": "villepin-dominique",
+            "proposition": "sante-01",
+            "texte": "Recourir davantage aux consultations médicales à distance pour garantir à chacun un accès rapide à un professionnel de santé",
+            "texte_court": true,
+            "sources": [
+              {
+                "titre": "chapitre 13",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html"
+              }
+            ]
+          }
+        ]
       },
       "D-instit-participation": {
         "A": [
@@ -24552,6 +24697,22 @@
               {
                 "titre": "Public Sénat, 2026-09-03 (réforme constitutionnelle)",
                 "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle"
+              }
+            ]
+          },
+          {
+            "candidat": "villepin-dominique",
+            "proposition": "instit-01",
+            "texte": "Permettre aux citoyens de déclencher un référendum en réunissant 5 millions de signatures",
+            "texte_court": true,
+            "sources": [
+              {
+                "titre": "chapitre 8",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html"
+              },
+              {
+                "titre": "20 propositions institutions",
+                "url": "https://lafrancehumaniste.fr/programme/institutions.html"
               }
             ]
           }
