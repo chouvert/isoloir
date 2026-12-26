@@ -10,7 +10,7 @@ programme_url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/
 programme_version: v1 (2026-11-20), programme « Réussir à nouveau », 258 propositions en 25 chapitres, et pages « 20 propositions » du site de campagne
 programme_lu: complet
 programme_lu_le: 2026-11-24
-derniere_maj: 2026-12-12
+derniere_maj: 2026-12-26
 ---
 
 # Dominique de Villepin

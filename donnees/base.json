@@ -16365,7 +16365,7 @@
         {
           "id": "social-14",
           "theme": "social",
-          "proposition": "Famille : « Revenu familial » de 240 € par mois et par enfant mineur dès le premier enfant, remplaçant 12 dispositifs d'aide aux parents (allocations familiales, quotient familial…), versé par la DGFiP, réservé aux résidents réguliers ayant une activité professionnelle depuis au moins cinq ans, suspendu par le juge en cas de « défaillance éducative » ; doublé pour le troisième enfant mineur ; congé de naissance étendu aux six premiers mois de l'enfant (70 % du salaire) ; garde avant trois ans par le secteur privé (normes simplifiées, incitations fiscales aux entreprises)",
+          "proposition": "Famille : « Revenu familial » de 240 € par mois et par enfant mineur dès le premier enfant, remplaçant 12 dispositifs d'aide aux parents (allocations familiales, quotient familial…), versé par la DGFiP, réservé aux résidents réguliers ayant une activité professionnelle depuis au moins cinq ans, suspendu temporairement par décision de justice en cas de « défaillance éducative » ; doublé pour le troisième enfant mineur ; congé de naissance étendu aux six premiers mois de l'enfant (70 % du salaire) ; garde avant trois ans par le secteur privé (normes simplifiées, incitations fiscales aux entreprises)",
           "chiffrage_annonce": "Revenu familial 40,3 Md€ à budget constant (41 Md€ de dispositifs supprimés) ; troisième enfant ≈ 1,5 Md€ (3 Md€ selon la note du livret) ; congé ≈ 0,7 Md€ ; garde 0,8 Md€",
           "chiffrage_independant": "",
           "calendrier": "",
@@ -20730,7 +20730,7 @@
       "date_declaration": "2026-11-20",
       "programme_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
       "programme_version": "v1 (2026-11-20), programme « Réussir à nouveau », 258 propositions en 25 chapitres, et pages « 20 propositions » du site de campagne",
-      "derniere_maj": "2026-12-12",
+      "derniere_maj": "2026-12-26",
       "positions": {
         "Q-eco-impots": {
           "position": "refonte, sans objectif global",
