@@ -77,6 +77,7 @@ https://attalpresident.fr/actualites/gabriel-attal-veut-faire-du-maire-lelu-le-p
 https://attalpresident.fr/actualites/gabriel-attal-veut-faire-du-maire-lelu-le-plus-puissant-de-france-2
 https://attalpresident.fr/actualites/gabriel-attal-video-camille-temps-d-avance
 https://attalpresident.fr/actualites/gabriel-attal-vision-economique-liberer-innover-independance-france
+https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants
 https://attalpresident.fr/actualites/gabriel-attal-voix-du-nord-france-premiere-puissance-europe-primaire
 https://attalpresident.fr/actualites/grand-oral-eau-nathalie-coggia-gabriel-attal
 https://attalpresident.fr/actualites/harcelement-scolaire-gabriel-attal-parole-huit-jeunes-victimes-engagement
@@ -93,6 +94,7 @@ https://attalpresident.fr/actualites/noel-du-futur-jeu-video-campagne-gabriel-at
 https://attalpresident.fr/actualites/plus-de-1000-elus-appellent-a-une-primaire-pour-2027
 https://attalpresident.fr/actualites/pourquoi-gabriel-attal-se-rend-en-ukraine
 https://attalpresident.fr/actualites/presidentielle-2027-gabriel-attal-propose-un-calendrier-pour-organiser-le-rassemblement
+https://attalpresident.fr/actualites/retraite-capitalisation-gabriel-attal-explications
 https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel
 https://attalpresident.fr/actualites/revalorisation-des-retraites-gabriel-attal-appelle-a-rompre-avec-la-gerontocratie-du-systeme-actuel
 https://attalpresident.fr/actualites/robin-reda-debat-ecole-enseignement-catholique
@@ -100,6 +102,7 @@ https://attalpresident.fr/actualites/robin-reda-medef-formation-professionnelle
 https://attalpresident.fr/actualites/soiree-noel-ambassadeurs-gabriel-attal
 https://attalpresident.fr/actualites/sur-lci-gabriel-attal-appelle-au-rassemblement-et-defend-sa-vision-pour-la-france
 https://attalpresident.fr/actualites/violette-spillebout-medef-hauts-de-france-entreprises
+https://attalpresident.fr/actualites?page=10
 https://attalpresident.fr/actualites?page=2
 https://attalpresident.fr/actualites?page=3
 https://attalpresident.fr/actualites?page=4
@@ -116,6 +119,7 @@ https://attalpresident.fr/gabriel-attal
 https://attalpresident.fr/meeting
 https://attalpresident.fr/mentions-legales
 https://attalpresident.fr/mon-equipe
+https://attalpresident.fr/presidentielle-2027
 https://attalpresident.fr/programme
 https://attalpresident.fr/programme/autre-presidence
 https://attalpresident.fr/programme/autre-presidence/partager-le-pouvoir
@@ -2218,6 +2222,7 @@ https://www.franceinfo.fr/sports
 https://www.franceinfo.fr/sports/athletisme/championnats-du-monde
 https://www.franceinfo.fr/sports/auto-moto/formule-1
 https://www.franceinfo.fr/sports/basket
+https://www.franceinfo.fr/sports/basket/victor-wembanyama
 https://www.franceinfo.fr/sports/cyclisme
 https://www.franceinfo.fr/sports/directs
 https://www.franceinfo.fr/sports/foot
@@ -2596,6 +2601,7 @@ https://www.lagazettefrance.fr/article/22-des-electeurs-seraient-prets-a-voter-p
 https://www.lagazettefrance.fr/article/4padel-amiens-inaugure-son-complexe-de-2-800-m2-et-organise-deja-son-premier-tournoi
 https://www.lagazettefrance.fr/article/88-000-euros-pour-une-photocopieuse-et-deux-ecrans-des-maires-face-a-des-contrats-abusifs
 https://www.lagazettefrance.fr/article/a-abbeville-26-chalets-au-marche-de-noel-du-4-au-30-decembre
+https://www.lagazettefrance.fr/article/a-abbeville-deux-artisans-partagent-une-boutique-ephemere-en-centre-ville
 https://www.lagazettefrance.fr/article/a-abbeville-ml-architecture-urbanisme-cultive-sa-pluridisciplinarite-de-projets
 https://www.lagazettefrance.fr/article/a-amiens-eurolysine-vise-une-hausse-de-25-de-sa-production-de-lysine
 https://www.lagazettefrance.fr/article/a-amiens-l-aideq-mobilise-ses-apprenants-pour-soutenir-les-blouses-roses
@@ -2702,6 +2708,7 @@ https://www.lagazettefrance.fr/article/amiens-la-nouvelle-boulangerie-feuillette
 https://www.lagazettefrance.fr/article/amiens-lance-une-campagne-de-vaccination-dans-les-quartiers-jusqu-au-16-decembre-2026
 https://www.lagazettefrance.fr/article/amiens-le-quai-celebre-20-ans-de-passion-gastronomique-au-quartier-saint-leu
 https://www.lagazettefrance.fr/article/amiens-les-20-laureats-du-budget-participatif-sont-designes
+https://www.lagazettefrance.fr/article/amiens-un-nouveau-train-low-cost-relie-paris-a-amsterdam-avec-un-arret-a-longueau
 https://www.lagazettefrance.fr/article/amine-kessaci-quitte-totalement-le-parti-des-ecologistes
 https://www.lagazettefrance.fr/article/anne-percin-est-laureate-du-prix-erckmann-chatrian-pour-son-roman-eugenie-sous-les-bombes
 https://www.lagazettefrance.fr/article/aop-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-appel-a-surtaxer-les-produits-americains
@@ -2794,6 +2801,7 @@ https://www.lagazettefrance.fr/article/budgets-lecornu-se-dit-pret-a-prendre-ses
 https://www.lagazettefrance.fr/article/bully-les-mines-le-nouveau-programme-quadra-village-vient-d-etre-inaugure
 https://www.lagazettefrance.fr/article/burnham-attendu-au-tournant-avec-son-plan-sur-dix-ans-pour-le-royaume-uni
 https://www.lagazettefrance.fr/article/ca-nous-touche-au-coeur-decharge-sauvage-decouverte-dans-les-calanques-a-marseille
+https://www.lagazettefrance.fr/article/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-d-achat-en-berne
 https://www.lagazettefrance.fr/article/canal-seine-nord-europe-l-installation-de-la-base-vie-de-choisy-au-bac-avance
 https://www.lagazettefrance.fr/article/candidature-de-riner-le-ni-droite-ni-gauche-est-une-politique-fondee-sur-l-injustice-estime-glucksmann
 https://www.lagazettefrance.fr/article/cannes-vitrine-de-la-rigueur-benefique-de-david-lisnard
@@ -3115,6 +3123,7 @@ https://www.lagazettefrance.fr/article/la-capeb-cote-d-or-alerte-sur-les-consequ
 https://www.lagazettefrance.fr/article/la-cathedrale-notre-dame-de-l-annonciation-de-nancy-s-est-mise-en-mode-coulisses
 https://www.lagazettefrance.fr/article/la-cc-seille-et-grand-couronne-mise-sur-une-piste-cyclable-respectueuse-des-zones-humides
 https://www.lagazettefrance.fr/article/la-cci-bourgogne-franche-comte-organise-la-3e-edition-du-rebond-a-dijon
+https://www.lagazettefrance.fr/article/la-centrale-csr-de-novacarb-monte-en-charge-a-laneuveville-inauguration-en-fevrier
 https://www.lagazettefrance.fr/article/la-chine-passe-le-cap-des-1-000-milliards-de-dollars-d-excedent-commercial
 https://www.lagazettefrance.fr/article/la-clinique-la-ligne-bleue-d-epinal-se-distingue-en-chirurgie-orthopedique
 https://www.lagazettefrance.fr/article/la-clinique-louis-pasteur-d-essey-les-nancy-16e-meilleure-clinique-de-france
@@ -3481,6 +3490,7 @@ https://www.lagazettefrance.fr/article/presidentielle-edouard-philippe-et-ses-po
 https://www.lagazettefrance.fr/article/presidentielle-en-france-rsf-dresse-dix-priorites-pour-le-droit-a-l-information
 https://www.lagazettefrance.fr/article/presidentielle-en-guadeloupe-les-electeurs-entre-exasperation-et-doute-sur-la-sincerite-des-candidats
 https://www.lagazettefrance.fr/article/presidentielle-en-recul-dans-les-sondages-philippe-mise-sur-un-projet-radical-et-serieux
+https://www.lagazettefrance.fr/article/presidentielle-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne
 https://www.lagazettefrance.fr/article/presidentielle-l-ordre-des-medecins-fait-ses-propositions-pour-transformer-le-systeme-d-ici-2040
 https://www.lagazettefrance.fr/article/presidentielle-la-pression-monte-pour-trouver-un-candidat-de-droite-et-du-centre-d-ici-janvier
 https://www.lagazettefrance.fr/article/presidentielle-le-medef-reunit-entrepreneurs-et-representants-des-candidats
@@ -3515,6 +3525,7 @@ https://www.lagazettefrance.fr/article/reemploi-et-recyclage-la-filiere-regional
 https://www.lagazettefrance.fr/article/regularisation-de-travailleurs-sans-papiers-le-ps-et-glucksmann-mettent-un-coup-de-barre-a-gauche
 https://www.lagazettefrance.fr/article/reindustralisation-macron-confirme-des-aides-a-l-aeronautique-et-annonce-des-zones-industielles-speciales
 https://www.lagazettefrance.fr/article/releve-de-la-peche-canal-seine-nord-le-credit-maritime-face-a-deux-defis
+https://www.lagazettefrance.fr/article/renault-immobilise-plus-de-1-100-voitures-alpine-pour-risque-d-incendie
 https://www.lagazettefrance.fr/article/rencontres-industrielles-edf-met-en-avant-les-grands-projets-industriels-de-la-region
 https://www.lagazettefrance.fr/article/renovation-de-l-habitat-autun-dresse-le-bilan-de-six-annees-de-travaux
 https://www.lagazettefrance.fr/article/reprise-des-cours-au-lycee-de-nantes-incendie-le-ministre-hue
@@ -3793,6 +3804,7 @@ https://www.lagazettefrance.fr/tag/president
 https://www.lagazettefrance.fr/tag/presidentielle-2027
 https://www.lagazettefrance.fr/tag/proces
 https://www.lagazettefrance.fr/tag/sante
+https://www.lagazettefrance.fr/tag/tourisme
 https://www.lesecologistes.fr/pages/2jdtEpBEURZRWyFj585QQh/pole-regulation
 https://www.lesecologistes.fr/pages/5TRvjIUe0F36vhcVDHdboB/notre-mouvement
 https://www.lesecologistes.fr/pages/6sLocRwtcLWssy4DWDknIS/les-statuts-et-le-reglement-interieur
@@ -10541,12 +10553,14 @@ https://www.publicsenat.fr/actualites/politique/il-est-lheure-de-tout-changer-au
 https://www.publicsenat.fr/actualites/politique/il-na-pas-besoin-que-glucksmann-trebuche-francois-hollande-lorgne-sur-le-centre-pour-revenir-dans-le-jeu
 https://www.publicsenat.fr/actualites/politique/jai-toujours-eu-ce-reve-francais-pas-americain-hiba-tawaji
 https://www.publicsenat.fr/actualites/politique/je-ne-pense-pas-que-jean-luc-melenchon-soit-antisemite-marine-tondelier-defend-son-alliance-avec-lfi
+https://www.publicsenat.fr/actualites/politique/je-reve-de-la-greve-mondiale-des-femmes-laetitia-colombani
 https://www.publicsenat.fr/actualites/politique/justice-le-senat-adopte-les-credits-en-hausse-la-gauche-denonce-le-manque-de-moyens-alloues-a-laide-juridictionnelle-et-a-la-mise-en-oeuvre-de-la-loi-integrale
 https://www.publicsenat.fr/actualites/politique/la-febrilite-est-de-leur-cote-pas-du-sien-sous-pression-du-camp-attal-et-retailleau-edouard-philippe-reste-droit-dans-ses-bottes-et-refuse-la-primaire
 https://www.publicsenat.fr/actualites/politique/la-fracture-raphael-glucksmann-la-construite-lui-meme-laccord-entre-les-ecologistes-et-lfi-complique-le-pari-du-candidat-ps-place-publique
 https://www.publicsenat.fr/actualites/politique/la-main-tendue-de-marine-tondelier-a-melenchon-peut-elle-faire-imploser-les-ecologistes
 https://www.publicsenat.fr/actualites/politique/la-poste-le-senat-alerte-sur-la-necessite-de-sauver-le-maillage-postal-une-mission-de-service-public-necessaire
 https://www.publicsenat.fr/actualites/politique/la-proposition-de-loi-instaurant-une-presomption-de-legitime-defense-pour-les-forces-de-lordre-definitivement-adoptee-par-le-parlement-apres-le-vote-du-senat
+https://www.publicsenat.fr/actualites/politique/le-bolero-de-ravel-derriere-loeuvre-planetaire-la-bataille-sans-fin-du-droit-dauteur
 https://www.publicsenat.fr/actualites/politique/le-haut-conseil-des-finances-publiques-estime-que-la-cible-de-5-de-deficit-en-2027-pourrait-etre-atteinte
 https://www.publicsenat.fr/actualites/politique/le-senat-reintroduit-la-demi-part-fiscale-a-vie-pour-les-meres-celibataires
 https://www.publicsenat.fr/actualites/politique/le-senat-vote-la-reactivation-de-la-reforme-des-retraites-de-2023-contre-lavis-du-gouvernement
