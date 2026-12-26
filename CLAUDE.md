@@ -1,7 +1,7 @@
 # Consignes pour Claude — L’Isoloir (présidentielle 2027)
 
 **L’Isoloir** : base Markdown versionnée des candidats à la présidentielle française de 2027 (premier tour le
-2027-04-18), destinée à une interface (Astro sur GitHub Pages, à venir) avec un parcours qui aide
+2027-04-11 selon l’Élysée, décret à paraître ; 18 avril jusqu’au 2026-12-23), destinée à une interface (Astro sur GitHub Pages, à venir) avec un parcours qui aide
 l'utilisateur à trouver les candidats proches de ses positions. Propriétaire : Julien (fusionne les PR).
 Langue de travail : français.
 

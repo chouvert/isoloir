@@ -2,7 +2,7 @@
 
 Règle : README, « Candidats inclus » : depuis le **2026-12-05** (décision de Julien), un candidat déclaré est retenu si
 sa moyenne des sondages de premier tour (`npm run sondages`, 30 jours, sondages où il est testé, au moins deux, sans
-arrondi) atteint **2 %** ; le critère des parlementaires du parti est abandonné. Situation au **2026-12-19**, réexaminée
+arrondi) atteint **2 %** ; le critère des parlementaires du parti est abandonné. Situation au **2026-12-26**, réexaminée
 à chaque mise à jour hebdomadaire.
 
 Fiches en attente (README, « Candidats inclus ») : un candidat retenu n'a sa fiche qu'après avoir publié un programme,
@@ -17,6 +17,18 @@ publiés du 9 novembre au 1er décembre (`veille/sondages.json`) : **sortie de N
 Batho** (testée dans aucun sondage de la période ; incluse au titre de son mandat de députée) : fiches conservées,
 `inclus: non`. Restent, de justesse, Marine Tondelier (2,11 %) et Dominique de Villepin (2,00 %, 5 sondages). Aucune
 entrée : Natacha Polony (1,5 %, 2 sondages) et François Asselineau (1,5 %, 1 sondage) restent sous le seuil.
+
+Contrôle du **2026-12-26** (mise à jour 2026-S52) : **une entrée**, aucune sortie. Moyenne de 11 sondages publiés du
+26 novembre au 21 décembre (`veille/sondages.json`, 1 sondage ajouté : Toluna Harris Interactive pour M6, RTL et L'Express,
+15 – 17 déc., hypothèse 1, Attal et Philippe candidats ; seul sondage de premier tour publié depuis le 2026-12-17 trouvé par les
+recherches du 2026-12-26). **Dominique de Villepin** revient : 2,05 % sur 10 sondages (2 % chez Toluna ; les sondages du 19 au
+23 novembre, où il était à 1 %, sortent de la fenêtre de 30 jours) ; `inclus: oui`, fiche conservée. Teddy Riner (1,55 %) et
+Marine Tondelier (1,75 %, retirée) restent sous le seuil. **Bernard Cazeneuve** a officialisé le 2026-12-18 son soutien à Raphaël
+Glucksmann (« J'appelle donc à ce rassemblement », [LCP, 2026-12-18](https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de)).
+**Bruno Le Maire** ne sera pas candidat et salue la candidature de David Lisnard « sans annoncer de ralliement formel »
+(LCI, 2026-12-22, [Économie Matin, 2026-12-23](https://www.economiematin.fr/david-lisnard-bruno-le-maire-salue-candidature-presidentielle)).
+**Calendrier** : selon un communiqué de l'Élysée, le premier tour aura lieu le 11 avril 2027 et le second le 25 avril (au lieu
+des 18 avril et 2 mai) ; le décret de convocation doit paraître d'ici le 31 janvier ([LCP, 2026-12-23](https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee)).
 
 Contrôle du **2026-12-19** (mise à jour 2026-S51) : **trois sorties**, aucune entrée. Moyenne de 12 sondages publiés du
 19 novembre au 17 décembre (`veille/sondages.json`, 3 sondages ajoutés : OpinionWay pour CNews, 14 – 15 déc., hypothèse unique ;
@@ -133,23 +145,24 @@ ou se confirme : Villepin, Riner).
 
 ## Inclus au titre des sondages (moyenne d'au moins 2 %)
 
-Moyenne de `npm run sondages` au 2026-12-19 : 12 sondages publiés du 19 novembre au 17 décembre 2026, une hypothèse
+Moyenne de `npm run sondages` au 2026-12-26 : 11 sondages publiés du 26 novembre au 21 décembre 2026, une hypothèse
 par sondage, sur les seuls sondages où le candidat est testé ; moyenne exacte, au centième.
 
 | candidat              | parti              | moyenne | sondages | fiche |
 |-----------------------|--------------------|---------|----------|-------|
-| Marine Le Pen         | RN                 | 31,25 % | 12 | `le-pen-marine` |
-| Jean-Luc Mélenchon    | LFI                | 17,92 % | 12 | `melenchon-jean-luc` |
-| David Lisnard         | Nouvelle Énergie   | 14,25 % | 12 | `lisnard-david` |
-| Raphaël Glucksmann    | Place publique     | 10,33 % | 12 | `glucksmann-raphael` |
-| Édouard Philippe      | Horizons           | 7,38 %  | 12 | `philippe-edouard` |
-| Bruno Retailleau      | LR                 | 3,68 %  | 11 | `retailleau-bruno` |
-| Gabriel Attal         | Renaissance        | 3,50 %  | 11 | `attal-gabriel` |
-| Éric Zemmour          | Reconquête         | 2,92 %  | 12 | `zemmour-eric` |
+| Marine Le Pen         | RN                 | 31,18 % | 11 | `le-pen-marine` |
+| Jean-Luc Mélenchon    | LFI                | 17,91 % | 11 | `melenchon-jean-luc` |
+| David Lisnard         | Nouvelle Énergie   | 15,27 % | 11 | `lisnard-david` |
+| Raphaël Glucksmann    | Place publique     | 10,36 % | 11 | `glucksmann-raphael` |
+| Édouard Philippe      | Horizons           | 7,05 %  | 11 | `philippe-edouard` |
+| Gabriel Attal         | Renaissance        | 3,45 %  | 10 | `attal-gabriel` |
+| Bruno Retailleau      | LR                 | 3,35 %  | 10 | `retailleau-bruno` |
+| Éric Zemmour          | Reconquête         | 2,91 %  | 11 | `zemmour-eric` |
+| Dominique de Villepin | La France humaniste | 2,05 % | 10 | `villepin-dominique` (de retour le 2026-12-26) |
 
-Autres candidats testés : Dominique de Villepin 1,95 % (10 sondages), Marine Tondelier 1,90 % (10 ; retirée), Teddy Riner
-1,85 % (10), Fabien Roussel 1,71 % (12), Nicolas Dupont-Aignan 1,67 % (12), François Asselineau 1,5 % (1), Natacha Polony
-1,20 % (5), Nathalie Arthaud 0,85 % (10). Delphine Batho n'est testée dans aucun.
+Autres candidats testés : Marine Tondelier 1,75 % (8 ; retirée), Fabien Roussel 1,68 % (11), Nicolas Dupont-Aignan 1,64 %
+(11), Teddy Riner 1,55 % (10), François Asselineau 1,5 % (1), Natacha Polony 1,20 % (5), Nathalie Arthaud 0,83 % (9). Delphine
+Batho n'est testée dans aucun.
 
 ## Non inclus à ce jour
 
@@ -157,19 +170,20 @@ Autres candidats testés : Dominique de Villepin 1,95 % (10 sondages), Marine To
 |------------------------|--------|---------|
 | Karim Bouamrane        | Candidature portée par son mouvement « La France humaine et forte » ; le PS, dont il est membre, a désigné Raphaël Glucksmann par la primaire du 2026-10-11 | [Repère 2027](https://repere2027.fr/candidats/karim-bouamrane/) ; [Toute l'Europe, 2026-10-11](https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-eurodepute-raphael-glucksmann-remporte-largement-la-primaire-de-la-gauche-sociale-democrate/) |
 | Marine Tondelier | Retrait de sa candidature : accord de coalition avec LFI approuvé par les adhérents le 2026-12-13, au profit de Jean-Luc Mélenchon (statut `retiré`, fiche `tondelier-marine` conservée, `inclus: non`) | [Public Sénat, 2026-12-13](https://publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon) |
-| Dominique de Villepin | Moyenne des sondages de 1,95 % au 2026-12-19 (sous le seuil de 2 %) ; inclus du 2026-11-21 au 2026-12-19 ; fiche `villepin-dominique` conservée, `inclus: non` | `veille/sondages.json` |
-| Teddy Riner | Moyenne des sondages de 1,85 % au 2026-12-19 (sous le seuil) ; retenu jusque-là avec une fiche en attente (ni programme ni site de campagne), aucune fiche rédigée | `veille/sondages.json` |
+| Teddy Riner | Moyenne des sondages de 1,85 % au 2026-12-19, 1,55 % au 2026-12-26 (sous le seuil) ; retenu jusque-là avec une fiche en attente (ni programme ni site de campagne), aucune fiche rédigée | `veille/sondages.json` |
 | Nicolas Dupont-Aignan | Moyenne des sondages de 1,67 % au 2026-12-05 (sous le seuil de 2 %) ; inclus jusque-là au titre des sondages (2 % chez au moins deux instituts) ; fiche `dupont-aignan-nicolas` conservée, `inclus: non` | `veille/sondages.json` |
 | Fabien Roussel | Moyenne des sondages de 1,56 % au 2026-12-05 ; inclus jusque-là au titre des députés du PCF, critère abandonné le 2026-12-05 ; fiche `roussel-fabien` conservée, `inclus: non` | `veille/sondages.json` |
 | Delphine Batho | Testée dans aucun sondage de la période ; incluse jusque-là au titre de son mandat de députée (Génération écologie), critère abandonné le 2026-12-05 ; fiche `batho-delphine` conservée, `inclus: non` | `veille/sondages.json` |
 | François Ruffin | Retrait de sa candidature le 2026-11-21 (statut `retiré`, fiche `ruffin-francois` conservée) ; Debout ! remplissait le critère des parlementaires | [Orange Actualités (L'Express), 2026-11-21](https://actu.orange.fr/politique/presidentielle-2027-francois-ruffin-annonce-le-retrait-de-sa-candidature-l-express-via-6medias-CNT000002tWgKp.html) |
 | Olivier Becht          | Non testé dans les sondages ; député, candidat indépendant (« Mon parti, ce sont les Français ») | [Parlons Politique](https://www.parlons-politique.fr/elections/candidature-presidentielle-2027-olivier-becht-mise-sur-lindependance-pour-convaincre-les-electeurs-eloignes-des-partis_27747/) |
-| Bernard Cazeneuve      | Candidature non déclarée et non testé en premier tour ; soutien à Raphaël Glucksmann selon un titre de LCP du 2026-12-18 relevé par la veille (page non lue, à vérifier) | [La Gazette France, 2026-04-23](https://www.lagazettefrance.fr/article/bernard-cazeneuve-affiche-sa-determination-totale-pour-2027) ; [LCP, liste des candidats](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373) |
+| Bernard Cazeneuve      | Pas candidat : soutien officialisé à Raphaël Glucksmann le 2026-12-18 (« J'appelle donc à ce rassemblement ») | [LCP, 2026-12-18](https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de) |
 | Xavier Bertrand        | Pas encore déclaré ; annonce une candidature indépendante | [LCP, 2026-08-27](https://lcp.fr/actualites/2027-figure-de-la-droite-xavier-bertrand-confirme-qu-il-sera-candidat-a-l-election) |
 | Lydie Massard          | Union démocratique bretonne : non testée dans les sondages | [Wikipédia](https://en.wikipedia.org/wiki/Lydie_Massard) |
 | Nathalie Arthaud, François Asselineau, Clara Egger, Francis Lalanne, Antoine Mikolajczak, Florian Philippot, Natacha Polony et les autres candidats déclarés | Moyenne des sondages sous 2 % ou non testés (au 2026-12-05 : Polony 1,5 % sur 2 sondages, Asselineau 1,5 % sur 1, Arthaud 0,78 %) | [LCP, liste des candidats](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373) ; [Élections 2027](https://elections2027.com/sondages) |
 
 ## Pressentis à surveiller
+
+Bruno Le Maire n'est plus pressenti : il ne sera pas candidat (LCI, 2026-12-22, [Économie Matin, 2026-12-23](https://www.economiematin.fr/david-lisnard-bruno-le-maire-salue-candidature-presidentielle)).
 
 Scores relevés dans les sondages listés plus haut ; aucun ne compte tant que la candidature n'est pas déclarée.
 
@@ -178,4 +192,4 @@ Scores relevés dans les sondages listés plus haut ; aucun ne compte tant que l
 | François Hollande | décision annoncée pour décembre ou janvier | 6,5 % (Cluster17, 19 – 22 oct.) ; 10 % (Ifop, 17 – 19 oct.) | [LCP, liste des candidats](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373) |
 | Christine Lagarde | testée par Cluster17 seulement | 8 – 14 % (Cluster17, 9 – 10 nov.) | [rapport Cluster17](https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-Politico.pdf) |
 | Xavier Bertrand | voir « Non inclus » | non testés en premier tour | |
-| Élisabeth Borne, Bruno Le Maire ; Jordan Bardella en cas de retrait de Marine Le Pen | | non testés en premier tour | [LCP, liste des candidats](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373) |
+| Élisabeth Borne ; Jordan Bardella en cas de retrait de Marine Le Pen | | non testés en premier tour | [LCP, liste des candidats](https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373) |
