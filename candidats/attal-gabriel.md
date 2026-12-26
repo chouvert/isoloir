@@ -9,7 +9,7 @@ programme_url: https://attalpresident.fr/programme
 programme_version: page programme d'attalpresident.fr « mis à jour le 27 novembre 2026 » (173 titres de mesures, lue en entier le 2026-12-12), restructurée le 2026-12-10 en quatre priorités (non lue) + livret « Prenons un temps d'avance » (74 engagements, 2026-12-02, non lu) + lettre aux Français (2026-10-15) + déclarations de campagne
 programme_lu: partiel
 programme_lu_le: 2026-12-12
-derniere_maj: 2026-12-19
+derniere_maj: 2026-12-26
 ---
 
 # Gabriel Attal
@@ -172,7 +172,14 @@ refusées à l'outil, absentes des moteurs de recherche ; aucune reprise de pres
 décrivent pas cette annonce), les propositions sur la fusion nucléaire (2026-12-15) et sur les réseaux sociaux (référendum
 sur leur interdiction avant 15 ans, 2026-12-17, titre seulement). Non retenus : les entretiens au Figaro (2026-12-14) et à RTL
 (2026-12-15) sur le maintien de sa candidature, la primaire de la droite et du centre n'ayant pas lieu, et le déplacement en
-Ukraine (2026-12-17) ; phares inchangés. -->
+Ukraine (2026-12-17) ; phares inchangés.
+Mise à jour du 2026-12-26 : pas d'annonce dédiée nouvelle au contenu vérifiable. Articles explicatifs du site, sans mesure
+annoncée ce jour-là (pages refusées à l'outil, absentes des moteurs de recherche) : retraites « expliqué en cinq questions »
+(2026-12-24) et électrification du plan Messmer II (2026-12-23) ; non retenus : interventions de représentants (Robin Reda
+devant le Medef et au débat de l'Enseignement catholique, Annie Vidal sur la Sécurité sociale, lettre d'Anne Genetet), outils de
+campagne (comparateur « Comparattal », jeu vidéo, assistant « Joël »), déplacement en Ukraine (2026-12-18 au 20) et entretien
+« Dos à Dos » ; phares inchangés. Les pages du programme modifiées les 2026-12-23 et 24 ne gagnent que des blocs du comparateur
+(« Voir la comparaison ») et la date « Mis à jour le 24 décembre 2026 » selon la veille (pages non relues, refusées à l'outil). -->
 | rang | proposition | motif | source |
 |------|-------------|-------|--------|
 | 1 | sante-02 | Annonce dédiée la plus récente au contenu vérifiable : propositions sur le cancer présentées devant les centres de lutte contre le cancer (Unicancer), 2026-11-24 | [attalpresident.fr, Unicancer, 2026-11-24](https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne) |
