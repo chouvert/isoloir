@@ -2,6 +2,7 @@ https://attalpresident.fr/actualites/amende-tiktok-propose-gabriel-attal
 https://attalpresident.fr/actualites/anne-genetet-lettre-communaute-educative
 https://attalpresident.fr/actualites/annie-vidal-securite-sociale-aen3s
 https://attalpresident.fr/actualites/campagne-gabriel-attal-invite-noel
+https://attalpresident.fr/actualites/commercants-courrier-gabriel-attal-sandra-diniz
 https://attalpresident.fr/actualites/comparattal-comparateur-programme-gabriel-attal-presidentielle-2027
 https://attalpresident.fr/actualites/de-nice-a-la-rochelle-gabriel-attal-multiplie-les-reunions-publiques
 https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal
@@ -76,6 +77,7 @@ https://attalpresident.fr/actualites/gabriel-attal-ukraine-kyiv-recit-deplacemen
 https://attalpresident.fr/actualites/gabriel-attal-veut-faire-du-maire-lelu-le-plus-puissant-de-france%20-%20Copy
 https://attalpresident.fr/actualites/gabriel-attal-veut-faire-du-maire-lelu-le-plus-puissant-de-france-2
 https://attalpresident.fr/actualites/gabriel-attal-video-camille-temps-d-avance
+https://attalpresident.fr/actualites/gabriel-attal-video-fiche-de-paie-droit-au-brut
 https://attalpresident.fr/actualites/gabriel-attal-vision-economique-liberer-innover-independance-france
 https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants
 https://attalpresident.fr/actualites/gabriel-attal-voix-du-nord-france-premiere-puissance-europe-primaire
@@ -91,6 +93,7 @@ https://attalpresident.fr/actualites/lettre-rachel-flore-pardo-ginette-kolinka
 https://attalpresident.fr/actualites/livret-74-engagements-gabriel-attal
 https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne
 https://attalpresident.fr/actualites/noel-du-futur-jeu-video-campagne-gabriel-attal
+https://attalpresident.fr/actualites/pharmaciens-courrier-gabriel-attal-rousset-amouyel
 https://attalpresident.fr/actualites/plus-de-1000-elus-appellent-a-une-primaire-pour-2027
 https://attalpresident.fr/actualites/pourquoi-gabriel-attal-se-rend-en-ukraine
 https://attalpresident.fr/actualites/presidentielle-2027-gabriel-attal-propose-un-calendrier-pour-organiser-le-rassemblement
@@ -1092,6 +1095,7 @@ https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-mathilde-panot
 https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-mathilde-panot-louis-boyard-et-adel-amara
 https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-mathilde-panot-manuel-bompard-et-anais-belouassa-cherifi
 https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-maxime-laisney-sandrine-rousseau-elsa-faucillon-et-imane-el-hamzaoui
+https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-paul-vannier-et-aurelie-trouve
 https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-raphael-arnault
 https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-sarah-legrain-faire-triompher-legalite-reelle-contre-le-sexisme-et-les-lgbtiphobies
 https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-zahia-hamdane-aurelien-le-coq-et-david-guiraud
@@ -1345,6 +1349,7 @@ https://www.avecretailleau.fr/projet/theme/education
 https://www.avecretailleau.fr/projet/theme/famille
 https://www.avecretailleau.fr/projet/theme/immigration
 https://www.avecretailleau.fr/projet/theme/institutions
+https://www.avecretailleau.fr/projet/theme/l-ia
 https://www.avecretailleau.fr/projet/theme/logement
 https://www.avecretailleau.fr/projet/theme/proteger-nos-enfants
 https://www.avecretailleau.fr/projet/theme/travail
@@ -1853,6 +1858,7 @@ https://www.franceinfo.fr/culture/jeux-video
 https://www.franceinfo.fr/culture/jeux-video/gta-vi
 https://www.franceinfo.fr/culture/livres
 https://www.franceinfo.fr/culture/livres/affaire-thelyson-orelien
+https://www.franceinfo.fr/culture/livres/harry-potter
 https://www.franceinfo.fr/culture/livres/la-rentree-litteraire
 https://www.franceinfo.fr/culture/livres/prix-litteraires
 https://www.franceinfo.fr/culture/livres/salon-du-livre
@@ -2800,6 +2806,7 @@ https://www.lagazettefrance.fr/article/budgets-lecornu-a-l-heure-du-denouement-e
 https://www.lagazettefrance.fr/article/budgets-lecornu-se-dit-pret-a-prendre-ses-responsabilites-si-le-parlement-ne-prend-pas-les-siennes
 https://www.lagazettefrance.fr/article/bully-les-mines-le-nouveau-programme-quadra-village-vient-d-etre-inaugure
 https://www.lagazettefrance.fr/article/burnham-attendu-au-tournant-avec-son-plan-sur-dix-ans-pour-le-royaume-uni
+https://www.lagazettefrance.fr/article/c-est-terrible-pour-la-vie-du-quartier-le-rideau-se-ferme-sur-le-bhv-emblematique-grand-magasin-parisien
 https://www.lagazettefrance.fr/article/ca-nous-touche-au-coeur-decharge-sauvage-decouverte-dans-les-calanques-a-marseille
 https://www.lagazettefrance.fr/article/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-d-achat-en-berne
 https://www.lagazettefrance.fr/article/canal-seine-nord-europe-l-installation-de-la-base-vie-de-choisy-au-bac-avance
@@ -3100,6 +3107,7 @@ https://www.lagazettefrance.fr/article/l-ensm-enrichit-le-cursus-de-ses-futurs-i
 https://www.lagazettefrance.fr/article/l-espagne-en-greve-pour-defendre-l-acces-au-logement-et-le-pouvoir-d-achat
 https://www.lagazettefrance.fr/article/l-homme-qui-a-gifle-bollore-va-deposer-une-nouvelle-plainte-contre-lui
 https://www.lagazettefrance.fr/article/l-homme-qui-a-gifle-vincent-bollore-au-tribunal-sera-juge-en-juin
+https://www.lagazettefrance.fr/article/l-hopital-d-autun-obtient-un-label-et-200-000-euros-supplementaires-des-2027
 https://www.lagazettefrance.fr/article/l-ia-ajoute-une-pression-supplementaire-sur-les-ressources-en-eau-alerte-le-chef-de-l-onu
 https://www.lagazettefrance.fr/article/l-immobilier-neuf-plonge-encore
 https://www.lagazettefrance.fr/article/l-incontournable-marche-de-noel-des-centres-villes-pour-plus-d-un-francais-sur-trois
@@ -3111,6 +3119,7 @@ https://www.lagazettefrance.fr/article/l-ube-consolide-sa-position-dans-le-cwts-
 https://www.lagazettefrance.fr/article/l-ue-va-taxer-le-vapotage-et-les-sachets-de-nicotine-au-nom-de-la-sante-publique
 https://www.lagazettefrance.fr/article/l-universite-de-lorraine-abandonne-web-of-science-au-profit-d-openalex-en-2027
 https://www.lagazettefrance.fr/article/l-universite-de-lorraine-mise-sur-le-vivier-transfrontalier-a-strasbourg
+https://www.lagazettefrance.fr/article/l-universite-de-lorraine-se-hisse-au-4e-rang-national-et-sur-le-podium-regional
 https://www.lagazettefrance.fr/article/l-urssaf-bourgogne-alerte-les-entreprises-sur-une-fraude-liee-a-la-doeth
 https://www.lagazettefrance.fr/article/l-utilisation-des-cartes-resto-au-supermarche-erennisee
 https://www.lagazettefrance.fr/article/la-25e-heure-a-abbeville-pour-consommer-frais-en-tout-lieu-et-a-toute-heure
@@ -3143,6 +3152,7 @@ https://www.lagazettefrance.fr/article/la-guerre-en-ukraine-est-notre-guerre-rep
 https://www.lagazettefrance.fr/article/la-jeunesse-source-d-inspiration-du-modele-economique
 https://www.lagazettefrance.fr/article/la-justice-confirme-le-renvoi-de-depardieu-en-proces-pour-une-partie-des-viols-dont-l-accuse-charlotte-arnould
 https://www.lagazettefrance.fr/article/la-large-coalition-suggeree-par-macron-decredibilise-la-politique-estime-glucksmann
+https://www.lagazettefrance.fr/article/la-maison-du-general-de-gaulle-a-colombey-classee-monument-historique
 https://www.lagazettefrance.fr/article/la-maison-forestiere-du-spitzberg-remporte-10-000-grace-au-vote-du-public
 https://www.lagazettefrance.fr/article/la-maison-paix-dieu-revient-a-lille-pour-les-fetes
 https://www.lagazettefrance.fr/article/la-marque-savoir-faire-100-cote-d-or-depasse-les-550-agrees
@@ -3352,6 +3362,7 @@ https://www.lagazettefrance.fr/article/metz-des-thermographies-gratuites-pour-re
 https://www.lagazettefrance.fr/article/metz-show-industrie-revient-pour-faire-decouvrir-les-metiers-qui-recrutent
 https://www.lagazettefrance.fr/article/metz-trois-circuits-audioguides-a-louer-de-5-a-10-euros-selon-l-age
 https://www.lagazettefrance.fr/article/metz-une-carte-gratuite-repere-quatre-sources-de-bruit-dans-la-metropole
+https://www.lagazettefrance.fr/article/meurthe-et-moselle-l-adolescente-disparue-toujours-introuvable-poursuite-des-recherches-dimanche
 https://www.lagazettefrance.fr/article/meurthe-et-moselle-le-dispositif-d-insertion-vocasoins-recompense-au-niveau-national
 https://www.lagazettefrance.fr/article/meurthe-et-moselle-le-fonds-de-revitalisation-soutient-217-emplois
 https://www.lagazettefrance.fr/article/meurthe-et-moselle-le-medef-lance-les-trophees-des-leaders-de-demain-2027
@@ -3644,6 +3655,7 @@ https://www.lagazettefrance.fr/article/syndicats-jeunesse-et-gilets-jaunes-dans-
 https://www.lagazettefrance.fr/article/talents-des-cites-de-roubaix-a-paris-bilal-chikh-decroche-un-prix-national-avec-recoped
 https://www.lagazettefrance.fr/article/tarifs-de-l-electricite-pour-les-particuliers-stables-jusqu-a-la-fin-de-l-hiver-selon-le-pdg-d-edf
 https://www.lagazettefrance.fr/article/taxe-de-3-sur-les-immeubles-ce-qui-change-en-2027-pour-les-sci-et-les-societes
+https://www.lagazettefrance.fr/article/teddy-riner-en-guadeloupe-defend-sa-candidature-lors-de-son-premier-meeting
 https://www.lagazettefrance.fr/article/telecoms-a-quoi-ressemblerait-un-marche-a-trois-operateurs
 https://www.lagazettefrance.fr/article/tenir-la-barre-sans-s-epuiser-le-dojo-ecole-du-dirigeant
 https://www.lagazettefrance.fr/article/tergnier-les-elections-municipales-annulees-par-le-conseil-d-etat
@@ -3817,6 +3829,7 @@ https://www.lesecologistes.fr/posts/2UOdcOw9ZkDm8WedYs0I6S/essais-nucleaires-en-
 https://www.lesecologistes.fr/posts/39uU4ruf0nhVjYXcmKCZf6/journee-mondiale-de-lutte-contre-le-vih-sida
 https://www.lesecologistes.fr/posts/3TMq2Hqg0yfzLLevIi8LIJ/l-accord-entre-la-france-insoumise-et-les-ecologistes
 https://www.lesecologistes.fr/posts/3TMq2Hqg0yfzLLevIi8LIJ/projet-de-protocole-d-accord-entre-la-france-insoumise-et-les-ecologistes
+https://www.lesecologistes.fr/posts/40veEYlBHx0cbqynEWxRQ2/missile-russe-en-finlande-poutine-teste-l-europe-les-ecologistes-appellent-a-un-sursaut-europeen
 https://www.lesecologistes.fr/posts/4ToxBGSJj5HIX0Dhfsv5me/coupes-budgetaires-harcelement-attaques-nos-lieux-ne-se-tairont-pas
 https://www.lesecologistes.fr/posts/4VX7Xf7AHDDlq7biaBrbmI/travailleuses-du-sexe-les-ecologistes-seront-toujours-en-faveur-de-plus-de-droits
 https://www.lesecologistes.fr/posts/4YKNNFHO221vvDyY6DnyvP/restitution-des-depouilles-des-peuples-autochtones-de-guyane-un-acte-de-justice-historique-qui-doit-ouvrir-la-voie-a-des-engagements-concrets
@@ -3828,6 +3841,7 @@ https://www.lesecologistes.fr/posts/6NzWNzAybVwhgoS7UqASu3/tract-pour-l-ecologie
 https://www.lesecologistes.fr/posts/6PAmu7VAwdtBO30IfsFvwC/hommage-au-cacique-raoni-poursuivre-son-combat-pour-l-amazonie-et-les-peuples-autochtones
 https://www.lesecologistes.fr/posts/6Qp6D5MMVdwpCXkj5sWal6/cop31-pas-d-accord-plutot-qu-un-recul-la-sortie-des-fossiles-ne-s-echange-pas-contre-un-mirage
 https://www.lesecologistes.fr/posts/6vVku6O6YCovJiEtn2otah/les-ecologistes-apportent-leur-soutien-a-reza-jafari
+https://www.lesecologistes.fr/posts?c=3WvBJ22LUK9OZKhHdMvd5O
 https://www.lesecologistes.fr/posts?c=7KhJsgq7cVbsXx8LiL13fi
 https://www.lesecologistes.fr/posts?c=7a4Ob9Zka1ahFtYmkdoHvY
 https://www.lesecologistes.fr/posts?p=2
@@ -10676,6 +10690,7 @@ https://www.publicsenat.fr/emission/bonjour-chez-vous/le-bloc-central-trouvera-t
 https://www.publicsenat.fr/emission/bonjour-chez-vous/magali-gasto-oustric-quand-on-gouverne-il-faut-ecouter-les-territoires-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/mais-comment-vont-nos-maires-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/marie-carole-ciuntu-limmigration-nest-pas-sous-controle-dans-notre-pays-e0
+https://www.publicsenat.fr/emission/bonjour-chez-vous/marine-le-pen-fera-t-elle-campagne-le-boulet-au-pied-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/marine-tondelier-je-mene-une-double-campagne-pour-lecologie-et-pour-lunion-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/michel-edouard-leclerc-la-precarite-na-cesse-daugmenter-depuis-des-annees-e0
 https://www.publicsenat.fr/emission/bonjour-chez-vous/micheline-jacques-il-y-a-un-dialogue-asymetrique-entre-letat-et-les-elus-ultramarins-e0
@@ -10825,6 +10840,8 @@ https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-tchequie-prag
 https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-tchequie-prague/calendar.ics
 https://www.unenouvelleenergie.fr/event/afterwork-poitiers-2026-12-10
 https://www.unenouvelleenergie.fr/event/afterwork-poitiers-2026-12-10/calendar.ics
+https://www.unenouvelleenergie.fr/event/afterwork-toulouse-2027-01-05
+https://www.unenouvelleenergie.fr/event/afterwork-toulouse-2027-01-05/calendar.ics
 https://www.unenouvelleenergie.fr/event/aperitif-afterwork-des-adherents-a-vaux-sur-mer-2026-11-26
 https://www.unenouvelleenergie.fr/event/aperitif-afterwork-des-adherents-a-vaux-sur-mer-2026-11-26/calendar.ics
 https://www.unenouvelleenergie.fr/event/aperitivo-nouvelle-energie-italie-florence
