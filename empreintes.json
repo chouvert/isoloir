@@ -300,7 +300,7 @@
       "feb84cb49c",
       "ff8d92712a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -320,7 +320,7 @@
       "e51f11347c",
       "ff380ded61"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -554,7 +554,7 @@
       "e4bfd8012f",
       "f6cc977235"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -904,7 +904,7 @@
       "abbad5fc1a",
       "ac9898585d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -933,7 +933,7 @@
       "d9ab73d6fb",
       "e0c1108560"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -960,7 +960,7 @@
       "c81ddda2bc",
       "e53d11e13a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -990,7 +990,7 @@
       "ef4f807143",
       "fc824f22d9"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1020,7 +1020,7 @@
       "f1ff59f9c5",
       "ffe35eed0b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1041,7 +1041,7 @@
       "dce2b72be9",
       "f441fb1018"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1070,7 +1070,7 @@
       "e508f31867",
       "fb2107dd10"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1090,7 +1090,7 @@
       "d7509f073b",
       "e77d7220df"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1119,7 +1119,7 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1149,7 +1149,7 @@
       "e508f31867",
       "fa28a7959b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1185,7 +1185,7 @@
       "e83050e05a",
       "f6c51ba91f"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1214,21 +1214,21 @@
       "e417d9697e",
       "f817b4f443"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/ateliers-metiers-des-le-college": {
     "source": "attal-programme",
-    "titre": "Ateliers métiers au collège : proposition des jeunes",
+    "titre": "Ateliers métiers au collège : s'orienter tôt | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
       "0fab8acd99",
+      "0fe8e85d40",
       "253ecce59b",
       "3e6aaa3253",
       "51d7c8c783",
-      "679ec0ffb8",
       "7153d30232",
       "7261366b10",
       "72bb13e1ed",
@@ -1238,7 +1238,7 @@
       "acc3b142d2",
       "e5fa02445e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1270,16 +1270,17 @@
       "fb310eb16e",
       "fd936d8185"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/aucune-hausse-impot-heritage": {
     "source": "attal-programme",
-    "titre": "Fiscalité sur l'héritage : aucune hausse prévue",
+    "titre": "Fiscalité sur l'héritage : aucune hausse | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
+      "0fe8e85d40",
       "109883cf9a",
       "253ecce59b",
       "30c3d0ed51",
@@ -1287,7 +1288,6 @@
       "3c338c2c0f",
       "3e6aaa3253",
       "5a7826f495",
-      "679ec0ffb8",
       "6cb29e86bb",
       "8911cc7e7a",
       "967cf33b53",
@@ -1298,7 +1298,7 @@
       "dc3176a40b",
       "ec1e60cbc8"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1328,7 +1328,7 @@
       "d7509f073b",
       "fe25a37642"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1355,16 +1355,17 @@
       "abbad5fc1a",
       "d7509f073b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/audit-programmes-armement": {
     "source": "attal-programme",
-    "titre": "Audit des programmes d'armement | Gabriel Attal 2027",
+    "titre": "Audit des programmes d'armement dès 2027 | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
+      "0fe8e85d40",
       "1bd4a15637",
       "1f6747cbec",
       "24cb5bc879",
@@ -1372,7 +1373,6 @@
       "310a90f024",
       "388cd875f4",
       "3e6aaa3253",
-      "679ec0ffb8",
       "7b32f0b38c",
       "94f6c07f4e",
       "967cf33b53",
@@ -1384,7 +1384,7 @@
       "e2ed9cb1b4",
       "fa77f00ada"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1414,7 +1414,7 @@
       "f2e5de553e",
       "fbd22123d7"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1446,7 +1446,7 @@
       "f158727d87",
       "feb84cb49c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1467,7 +1467,7 @@
       "967cf33b53",
       "e80d896202"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1497,7 +1497,7 @@
       "ef4f807143",
       "f616763011"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1527,17 +1527,18 @@
       "ed0adb45df",
       "ef4f807143"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/bouclier-antimissile-parapluie-nucleaire": {
     "source": "attal-programme",
-    "titre": "Parapluie nucléaire français étendu à l'Europe",
+    "titre": "Parapluie nucléaire français étendu | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "068aab9dda",
       "0fab8acd99",
+      "0fe8e85d40",
       "1bd4a15637",
       "1f6747cbec",
       "253ecce59b",
@@ -1546,7 +1547,6 @@
       "388cd875f4",
       "3e6aaa3253",
       "55adaa4d78",
-      "679ec0ffb8",
       "94f6c07f4e",
       "967cf33b53",
       "aac833d9eb",
@@ -1556,7 +1556,7 @@
       "e2ed9cb1b4",
       "fa77f00ada"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1585,7 +1585,7 @@
       "e42e607b00",
       "f58f4db9d6"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1617,7 +1617,7 @@
       "e508f31867",
       "e8f910d60d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1653,7 +1653,7 @@
       "d7509f073b",
       "da16d6cb87"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1686,7 +1686,7 @@
       "d7509f073b",
       "e91f8656b9"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1722,7 +1722,7 @@
       "dc3176a40b",
       "f74eacea2f"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1756,22 +1756,22 @@
       "ddeded327e",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/certification-intelligence-artificielle": {
     "source": "attal-programme",
-    "titre": "Certification IA : la proposition des jeunes du Pacte",
+    "titre": "Certification IA : la proposition des jeunes | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
+      "0fe8e85d40",
       "14d01706cf",
       "253ecce59b",
       "2717c976d5",
       "3e6aaa3253",
       "64e1dfca34",
-      "679ec0ffb8",
       "7153d30232",
       "744fa1fede",
       "7d017eda9b",
@@ -1780,7 +1780,7 @@
       "c0bf3a09bb",
       "d9ec6ebaf5"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1808,7 +1808,7 @@
       "ec1e60cbc8",
       "f50dda0869"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1839,23 +1839,23 @@
       "d997dd51f1",
       "e42e607b00"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/commande-publique-defense": {
     "source": "attal-programme",
-    "titre": "Commande publique : ouvrir la défense aux PME",
+    "titre": "Commande publique ouverte aux PME de défense | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
+      "0fe8e85d40",
       "1bd4a15637",
       "1e14d67fe9",
       "1f6747cbec",
       "253ecce59b",
       "310a90f024",
       "3e6aaa3253",
-      "679ec0ffb8",
       "6ff9364243",
       "8bec367e83",
       "94f6c07f4e",
@@ -1868,7 +1868,7 @@
       "e417d9697e",
       "fa77f00ada"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1900,7 +1900,7 @@
       "dfc208a7da",
       "e19579e29f"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1935,7 +1935,7 @@
       "f45dc1029c",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1965,7 +1965,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -1997,7 +1997,7 @@
       "ee10a63290",
       "f0a2d5dde2"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2025,7 +2025,7 @@
       "ec1e60cbc8",
       "f50dda0869"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2054,7 +2054,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2075,22 +2075,22 @@
       "e77d7220df",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/controle-investissements-chinois": {
     "source": "attal-programme",
-    "titre": "Investissements chinois dans les infrastructures",
+    "titre": "Investissements chinois : contrôler nos | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "01b519a94e",
       "0fab8acd99",
+      "0fe8e85d40",
       "2281f14f33",
       "253ecce59b",
       "3e6aaa3253",
       "44b08488e8",
-      "679ec0ffb8",
       "7055e569d6",
       "72a499f831",
       "798cb56120",
@@ -2103,7 +2103,7 @@
       "d75c56d9e9",
       "e417d9697e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2115,10 +2115,10 @@
       "017c7bcb6f",
       "0fab8acd99",
       "0fd9097dce",
+      "0fe8e85d40",
       "253ecce59b",
       "2f1cb81fcd",
       "3e6aaa3253",
-      "679ec0ffb8",
       "82769ea5d6",
       "8e19e31a50",
       "8ed126c8b9",
@@ -2129,23 +2129,23 @@
       "f2d49953a2",
       "f409491fc4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/darpa-europeenne": {
     "source": "attal-programme",
-    "titre": "Une agence DARPA européenne pour la défense | Gabriel Attal 2027",
+    "titre": "Agence européenne de défense et innovation | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
+      "0fe8e85d40",
       "173973e616",
       "1bd4a15637",
       "253ecce59b",
       "310a90f024",
       "388cd875f4",
       "3e6aaa3253",
-      "679ec0ffb8",
       "79e4325075",
       "94f6c07f4e",
       "967cf33b53",
@@ -2158,7 +2158,7 @@
       "fa77f00ada",
       "fe2ccee56f"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2190,7 +2190,7 @@
       "f9de1b07cc",
       "fe25a37642"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2224,7 +2224,7 @@
       "c690a92367",
       "d7509f073b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2254,7 +2254,7 @@
       "f4cd8b2e28",
       "fa07fe0026"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2275,7 +2275,7 @@
       "e77d7220df",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2304,7 +2304,7 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2325,7 +2325,7 @@
       "e80d896202",
       "f059b8a87b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2354,7 +2354,7 @@
       "e80d896202",
       "e83050e05a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2383,7 +2383,7 @@
       "edf967dd8c",
       "f6c51ba91f"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2412,7 +2412,7 @@
       "d7509f073b",
       "f6c51ba91f"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2434,7 +2434,7 @@
       "d7509f073b",
       "dc1e7a7820"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2455,7 +2455,7 @@
       "e77d7220df",
       "e80d896202"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2475,7 +2475,7 @@
       "dad06fd009",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2501,17 +2501,18 @@
       "da88c39427",
       "e77d7220df"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/diviser-par-deux-dependance-militaire": {
     "source": "attal-programme",
-    "titre": "Souveraineté militaire européenne : réduire la dépendance",
+    "titre": "Souveraineté militaire européenne : réduire | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "05f8b21779",
       "0fab8acd99",
+      "0fe8e85d40",
       "10e8988d40",
       "1bd4a15637",
       "1f6747cbec",
@@ -2521,7 +2522,6 @@
       "310a90f024",
       "388cd875f4",
       "3e6aaa3253",
-      "679ec0ffb8",
       "94f6c07f4e",
       "967cf33b53",
       "aac833d9eb",
@@ -2533,7 +2533,7 @@
       "d7509f073b",
       "fa77f00ada"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2562,7 +2562,7 @@
       "e77d7220df",
       "f486a447b3"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2591,7 +2591,7 @@
       "e2ed9cb1b4",
       "e98ba4bd12"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2620,7 +2620,7 @@
       "e80d896202",
       "e83050e05a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2652,7 +2652,7 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2662,9 +2662,9 @@
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
+      "0fe8e85d40",
       "253ecce59b",
       "3e6aaa3253",
-      "679ec0ffb8",
       "8911cc7e7a",
       "967cf33b53",
       "9d1324104b",
@@ -2675,25 +2675,25 @@
       "eb58556fd2",
       "f39ada4a38"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/doubler-subventions-geoenergie": {
     "source": "attal-programme",
-    "titre": "Géoénergie : doubler les subventions dès 2027",
+    "titre": "Géoénergie : doubler les subventions | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0c4f76ffd7",
       "0f90d8a44e",
       "0fab8acd99",
+      "0fe8e85d40",
       "1792bd8588",
       "24e3b13728",
       "253ecce59b",
       "2583a440ac",
       "3e6aaa3253",
       "659184b1eb",
-      "679ec0ffb8",
       "824238f135",
       "82fe1df6cc",
       "967cf33b53",
@@ -2707,7 +2707,7 @@
       "d7509f073b",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2739,7 +2739,7 @@
       "e77d7220df",
       "e80d896202"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2779,7 +2779,7 @@
       "d9ab73d6fb",
       "ee806a2d3c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2812,17 +2812,18 @@
       "d7509f073b",
       "e75e6e248e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/durcir-regroupement-familial": {
     "source": "attal-programme",
-    "titre": "Regroupement familial : les nouvelles règles | Gabriel Attal 2027",
+    "titre": "Regroupement familial : conditions | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0c68676e73",
       "0fab8acd99",
+      "0fe8e85d40",
       "19b5aadec4",
       "19c3fe3398",
       "241a00f65e",
@@ -2831,7 +2832,6 @@
       "3de9b1caef",
       "3e6aaa3253",
       "4914e43d6b",
-      "679ec0ffb8",
       "78705445ee",
       "7a4b4c92b1",
       "7f50d4cca4",
@@ -2847,7 +2847,7 @@
       "e689cf0414",
       "fa25eff5bb"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2876,7 +2876,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2901,7 +2901,7 @@
       "be4aa877a9",
       "d7509f073b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2921,7 +2921,7 @@
       "d7509f073b",
       "e77d7220df"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2942,7 +2942,7 @@
       "cf6421a16b",
       "e80d896202"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -2971,7 +2971,7 @@
       "e4353a6d9d",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3001,7 +3001,7 @@
       "ea2d01ba5c",
       "f6f74aafec"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3030,24 +3030,24 @@
       "dc3176a40b",
       "fe25a37642"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/essai-clinique-90-jours": {
     "source": "attal-programme",
-    "titre": "Essais cliniques : passer de 180 à 90 jours | Gabriel Attal 2027",
+    "titre": "Essais cliniques : 90 jours pour débuter | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0f160c167b",
       "0fab8acd99",
+      "0fe8e85d40",
       "10d59d629a",
       "1d4fa05b66",
       "253ecce59b",
       "3e6aaa3253",
       "3f5c389bac",
       "5e7da85a25",
-      "679ec0ffb8",
       "79cd29d6c0",
       "847636ee68",
       "9676fbd4c1",
@@ -3059,7 +3059,7 @@
       "e80d896202",
       "e83050e05a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3093,7 +3093,7 @@
       "d75c56d9e9",
       "fc9c3c50d0"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3125,7 +3125,7 @@
       "e508f31867",
       "eb473a5b67"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3158,7 +3158,7 @@
       "f45dc1029c",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3179,7 +3179,7 @@
       "fe6da1292f",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3205,17 +3205,18 @@
       "ec1e60cbc8",
       "f50dda0869"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/faciliter-donations": {
     "source": "attal-programme",
-    "titre": "Donations aux petits-enfants : jusqu'à 100 000 €",
+    "titre": "Donations aux petits-enfants : 100 000 € | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "07dfcf93cb",
       "0fab8acd99",
+      "0fe8e85d40",
       "109883cf9a",
       "133753b4cd",
       "198c4019cb",
@@ -3226,7 +3227,6 @@
       "3c338c2c0f",
       "3e6aaa3253",
       "498dfc93b6",
-      "679ec0ffb8",
       "6cb29e86bb",
       "7ebd53fc09",
       "967cf33b53",
@@ -3241,7 +3241,7 @@
       "e417d9697e",
       "ec1e60cbc8"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3270,7 +3270,7 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3282,13 +3282,13 @@
       "017c7bcb6f",
       "098836b42e",
       "0fab8acd99",
+      "0fe8e85d40",
       "1a89504f8e",
       "253ecce59b",
       "313ff9235d",
       "3e6aaa3253",
       "4e452dc582",
       "5c0bd3f7cf",
-      "679ec0ffb8",
       "77d904319a",
       "77e1b99d65",
       "806f2b83bb",
@@ -3300,7 +3300,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3319,7 +3319,7 @@
       "d7509f073b",
       "e77d7220df"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3347,7 +3347,7 @@
       "e83050e05a",
       "f6c51ba91f"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3375,7 +3375,7 @@
       "e417d9697e",
       "ec1e60cbc8"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3403,16 +3403,17 @@
       "e417d9697e",
       "f50dda0869"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/fonds-investissement-defense": {
     "source": "attal-programme",
-    "titre": "Fonds d'investissement pour les PME de la défense",
+    "titre": "Fonds d'investissement pour les PME | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
+      "0fe8e85d40",
       "1bd4a15637",
       "1f6747cbec",
       "23c8e4c3d9",
@@ -3420,7 +3421,6 @@
       "310a90f024",
       "388cd875f4",
       "3e6aaa3253",
-      "679ec0ffb8",
       "688ef2dee3",
       "8d65e8ee7d",
       "94f6c07f4e",
@@ -3432,7 +3432,7 @@
       "e417d9697e",
       "fa77f00ada"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3463,7 +3463,7 @@
       "e6fe25ee68",
       "f942f4b637"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3483,7 +3483,7 @@
       "ca1afc64ad",
       "ffd84941fb"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3536,7 +3536,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3565,7 +3565,7 @@
       "e0c1108560",
       "ed0cd14c39"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3594,7 +3594,7 @@
       "d7509f073b",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3621,7 +3621,7 @@
       "ddc9b9feae",
       "e868544aa8"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3653,7 +3653,7 @@
       "e508f31867",
       "eb45e79694"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3681,7 +3681,7 @@
       "d7509f073b",
       "da88c39427"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3710,7 +3710,7 @@
       "d7509f073b",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3734,7 +3734,7 @@
       "f965fa6eef",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3763,7 +3763,7 @@
       "f45dc1029c",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3796,7 +3796,7 @@
       "e53d11e13a",
       "e689cf0414"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3825,7 +3825,7 @@
       "f942f4b637",
       "fb310eb16e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3854,7 +3854,7 @@
       "f6c51ba91f",
       "fec3d14625"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3883,7 +3883,7 @@
       "f942f4b637",
       "fb310eb16e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3911,7 +3911,7 @@
       "e417d9697e",
       "f80c920cff"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3938,7 +3938,7 @@
       "e53d11e13a",
       "e77d7220df"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3967,7 +3967,7 @@
       "d9ab73d6fb",
       "e0c1108560"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -3997,7 +3997,7 @@
       "d9ab73d6fb",
       "e0c1108560"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4025,7 +4025,7 @@
       "d7509f073b",
       "feb84cb49c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4054,7 +4054,7 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4085,7 +4085,7 @@
       "df796caa84",
       "ef4f807143"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4137,7 +4137,7 @@
       "eb1e06d5d1",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4169,7 +4169,7 @@
       "e2ed9cb1b4",
       "fa77f00ada"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4198,7 +4198,7 @@
       "fb310eb16e",
       "fd669f5881"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4232,7 +4232,7 @@
       "d7999c3e36",
       "e417d9697e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4257,7 +4257,7 @@
       "e417d9697e",
       "ecdd368b6a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4292,7 +4292,7 @@
       "f258f51849",
       "feb84cb49c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4323,7 +4323,7 @@
       "f4aed3a7b4",
       "f5ec511db7"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4356,7 +4356,7 @@
       "e77d7220df",
       "ed8fbb33df"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4390,7 +4390,7 @@
       "e417d9697e",
       "f07940f34d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4419,7 +4419,7 @@
       "d7509f073b",
       "e42e607b00"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4439,18 +4439,19 @@
       "967cf33b53",
       "ce2e1e907b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/moins-d-echelons-chefs-de-terrain": {
     "source": "attal-programme",
-    "titre": "Réduire les échelons, renforcer le terrain | Gabriel Attal 2027",
+    "titre": "Moins d'échelons, plus d'autonomie locale | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "021a0bc893",
       "0bfc438713",
       "0fab8acd99",
+      "0fe8e85d40",
       "1d4583b04b",
       "253ecce59b",
       "33500e6c11",
@@ -4458,7 +4459,6 @@
       "3e6aaa3253",
       "55c8a13e25",
       "5f35770210",
-      "679ec0ffb8",
       "7006508372",
       "8b4726dbbb",
       "8f3d4df333",
@@ -4467,7 +4467,7 @@
       "a80c3c21f3",
       "e2f9d047bc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4488,7 +4488,7 @@
       "bf4bddd206",
       "d7509f073b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4509,31 +4509,31 @@
       "d492246a58",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/orientation-des-le-college-filieres-bouchees": {
     "source": "attal-programme",
-    "titre": "Orientation dès le collège et filières bouchées",
+    "titre": "Orientation au collège et filières bouchées | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
       "0ef55ba596",
       "0fab8acd99",
+      "0fe8e85d40",
       "253ecce59b",
       "3dc998f8e6",
       "3e6aaa3253",
       "40f2f57fed",
       "58fb1e7649",
-      "679ec0ffb8",
       "6e3589b113",
       "7153d30232",
       "7a0281047d",
       "967cf33b53",
       "9c668dbddd"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4555,7 +4555,7 @@
       "e80d896202",
       "f6c6e8a56f"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4584,7 +4584,7 @@
       "ec1e60cbc8",
       "f50dda0869"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4618,7 +4618,7 @@
       "ed2546fc90",
       "f64761f506"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4649,7 +4649,7 @@
       "d7509f073b",
       "f5e88a6f01"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4682,7 +4682,7 @@
       "f001ff86ef",
       "f04b8dd961"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4704,7 +4704,7 @@
       "d7509f073b",
       "efdd7b7481"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4736,7 +4736,7 @@
       "f942f4b637",
       "fb310eb16e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4757,7 +4757,7 @@
       "fbd6a58699",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4787,7 +4787,7 @@
       "dfee2f46a6",
       "f45dc1029c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4815,7 +4815,7 @@
       "c81ddda2bc",
       "e53d11e13a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4847,7 +4847,7 @@
       "d7509f073b",
       "fa07fe0026"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4876,7 +4876,7 @@
       "d7509f073b",
       "d997dd51f1"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4916,7 +4916,7 @@
       "efedd175b7",
       "f4e9b02dbf"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4962,7 +4962,7 @@
       "f4aed3a7b4",
       "f9aa6ab5da"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -4993,7 +4993,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5014,7 +5014,7 @@
       "e77d7220df",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5038,7 +5038,7 @@
       "f614bc5116",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5075,7 +5075,7 @@
       "ea094056e8",
       "f4e9b02dbf"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5085,13 +5085,13 @@
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
+      "0fe8e85d40",
       "1bd4a15637",
       "1f6747cbec",
       "253ecce59b",
       "310a90f024",
       "388cd875f4",
       "3e6aaa3253",
-      "679ec0ffb8",
       "94f6c07f4e",
       "967cf33b53",
       "aac833d9eb",
@@ -5102,7 +5102,7 @@
       "e2ed9cb1b4",
       "fa77f00ada"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5114,12 +5114,12 @@
       "0c68676e73",
       "0e2e7ef969",
       "0fab8acd99",
+      "0fe8e85d40",
       "19c3fe3398",
       "253ecce59b",
       "35859a29a8",
       "3e6aaa3253",
       "4c055ef1f3",
-      "679ec0ffb8",
       "78705445ee",
       "870ea7494d",
       "931a2b2fab",
@@ -5130,18 +5130,19 @@
       "e689cf0414",
       "f361a81cd7"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/premiere-economie-circulaire": {
     "source": "attal-programme",
-    "titre": "Économie circulaire : 30 % des besoins couverts",
+    "titre": "Économie circulaire : 30 % des besoins | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "01b519a94e",
       "0b3a8bebb1",
       "0fab8acd99",
+      "0fe8e85d40",
       "1792bd8588",
       "2027c775ad",
       "2281f14f33",
@@ -5152,7 +5153,6 @@
       "57ed809edc",
       "5c97328e60",
       "641d8e3e7c",
-      "679ec0ffb8",
       "68749dd8ce",
       "73da53b789",
       "798cb56120",
@@ -5165,7 +5165,7 @@
       "d75c56d9e9",
       "f0e3f2a213"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5194,7 +5194,7 @@
       "dfee2f46a6",
       "f45dc1029c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5223,7 +5223,7 @@
       "dc3176a40b",
       "fe25a37642"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5258,7 +5258,7 @@
       "e95e7adf4f",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5289,7 +5289,7 @@
       "ec1e60cbc8",
       "f50dda0869"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5318,7 +5318,7 @@
       "dfee2f46a6",
       "f45dc1029c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5347,7 +5347,7 @@
       "d7509f073b",
       "f0c6cf4f8b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5376,7 +5376,7 @@
       "d7509f073b",
       "f07ad8af89"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5411,7 +5411,7 @@
       "e689cf0414",
       "f096b8dd56"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5432,7 +5432,7 @@
       "fe4a4306f2",
       "ff9dc2c60e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5462,25 +5462,25 @@
       "d7509f073b",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/recruter-professeurs-secteur-prive": {
     "source": "attal-programme",
-    "titre": "Recruter des professeurs venus du privé | Gabriel Attal 2027",
+    "titre": "Recruter des professeurs dans le privé | Gabriel Attal 2027",
     "blocs": [
       "00adea43d8",
       "017c7bcb6f",
       "098836b42e",
       "0fab8acd99",
+      "0fe8e85d40",
       "1a89504f8e",
       "1e859b718c",
       "253ecce59b",
       "3e6aaa3253",
       "4f39aa07ef",
       "5c0bd3f7cf",
-      "679ec0ffb8",
       "806f2b83bb",
       "967cf33b53",
       "a571ad8cae",
@@ -5491,7 +5491,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5520,7 +5520,7 @@
       "f45dc1029c",
       "fd7f3fb160"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5541,7 +5541,7 @@
       "967cf33b53",
       "d0200c74dc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5569,7 +5569,7 @@
       "f158727d87",
       "feb84cb49c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5605,7 +5605,7 @@
       "d7509f073b",
       "d7999c3e36"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5634,7 +5634,7 @@
       "f158727d87",
       "feb84cb49c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5663,7 +5663,7 @@
       "d7509f073b",
       "f158727d87"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5691,7 +5691,7 @@
       "f45dc1029c",
       "fb407abf83"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5719,7 +5719,7 @@
       "f50dda0869",
       "f982e521d2"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5748,7 +5748,7 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5780,7 +5780,7 @@
       "f193ddca16",
       "fe25a37642"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5811,7 +5811,7 @@
       "ee0506cef6",
       "ee2ad5a9e7"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5842,7 +5842,7 @@
       "d7509f073b",
       "e417d9697e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5877,7 +5877,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5898,7 +5898,7 @@
       "be138554a4",
       "dce2b72be9"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -5974,7 +5974,7 @@
       "f45dc1029c",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6003,7 +6003,7 @@
       "dfee2f46a6",
       "f45dc1029c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6035,7 +6035,7 @@
       "d997dd51f1",
       "e42e607b00"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6082,7 +6082,7 @@
       "e80d896202",
       "e83050e05a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6111,7 +6111,7 @@
       "f4aed3a7b4",
       "f898dbd1db"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6151,7 +6151,7 @@
       "fb310eb16e",
       "fc13575f5b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6172,7 +6172,7 @@
       "ac2e32c042",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6201,16 +6201,17 @@
       "f658c042eb",
       "fe25a37642"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/responsabilite-deux-parents-mineurs": {
     "source": "attal-programme",
-    "titre": "Responsabilité des deux parents pour les mineurs",
+    "titre": "Responsabilité des parents pour actes | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0fab8acd99",
+      "0fe8e85d40",
       "1d91b1d2ae",
       "253ecce59b",
       "381c9b6f24",
@@ -6219,7 +6220,6 @@
       "5634b5df03",
       "5a5bc66ffb",
       "606fd3fba2",
-      "679ec0ffb8",
       "7647d92864",
       "967cf33b53",
       "ad6262b166",
@@ -6230,7 +6230,7 @@
       "f45dc1029c",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6260,7 +6260,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6288,7 +6288,7 @@
       "e42e607b00",
       "e77d7220df"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6301,12 +6301,12 @@
       "0ac2b6cf28",
       "0b3a8bebb1",
       "0fab8acd99",
+      "0fe8e85d40",
       "15a204fbfc",
       "2281f14f33",
       "253ecce59b",
       "3e6aaa3253",
       "498bde1c78",
-      "679ec0ffb8",
       "6d73d1fa8a",
       "826d0a71ed",
       "967cf33b53",
@@ -6322,7 +6322,7 @@
       "d7509f073b",
       "d75c56d9e9"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6363,7 +6363,7 @@
       "f939c35b87",
       "fc87d4d118"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6392,7 +6392,7 @@
       "d997dd51f1",
       "e42e607b00"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6421,7 +6421,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6453,7 +6453,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6475,7 +6475,7 @@
       "dcd1a26b70",
       "e77d7220df"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6505,7 +6505,7 @@
       "fa77f00ada",
       "fadd3aae37"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6518,10 +6518,10 @@
       "06056ea78e",
       "08cbb7e31a",
       "0fab8acd99",
+      "0fe8e85d40",
       "253ecce59b",
       "3e6aaa3253",
       "64736eb563",
-      "679ec0ffb8",
       "83595c764c",
       "941d7c0f18",
       "967cf33b53",
@@ -6534,7 +6534,7 @@
       "e42e607b00",
       "f35fbc4cef"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6554,7 +6554,7 @@
       "d7509f073b",
       "f9c8bc8aac"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6584,7 +6584,7 @@
       "dc3176a40b",
       "fe25a37642"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6617,7 +6617,7 @@
       "e689cf0414",
       "f662fb85d1"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6645,24 +6645,24 @@
       "e7dbe1b526",
       "fdf4a6a654"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/simplifier-forages-geothermiques": {
     "source": "attal-programme",
-    "titre": "Forages géothermiques : simplifier les règles",
+    "titre": "Forages géothermiques : simplifier | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0c4f76ffd7",
       "0fab8acd99",
+      "0fe8e85d40",
       "1792bd8588",
       "253ecce59b",
       "2583a440ac",
       "3e6aaa3253",
       "46fb3d09b5",
       "5f35770210",
-      "679ec0ffb8",
       "824238f135",
       "92dbebc1d7",
       "967cf33b53",
@@ -6673,7 +6673,7 @@
       "d7509f073b",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6702,7 +6702,7 @@
       "d997dd51f1",
       "e42e607b00"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6727,23 +6727,23 @@
       "d7509f073b",
       "f402a959ab"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/stabilite-prix-electricite": {
     "source": "attal-programme",
-    "titre": "Prix de l'électricité stables pendant cinq ans",
+    "titre": "Prix de l'électricité stables pendant 5 ans | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0c4f76ffd7",
       "0fab8acd99",
+      "0fe8e85d40",
       "1792bd8588",
       "253ecce59b",
       "2583a440ac",
       "3e6aaa3253",
       "5f35770210",
-      "679ec0ffb8",
       "7d0b49a966",
       "824238f135",
       "8606021d06",
@@ -6756,7 +6756,7 @@
       "d7509f073b",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6785,7 +6785,7 @@
       "d7999c3e36",
       "f3e16fb7a9"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6807,7 +6807,7 @@
       "d7509f073b",
       "e77d7220df"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6862,7 +6862,7 @@
       "f30ae42654",
       "f45dc1029c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6894,7 +6894,7 @@
       "dfee2f46a6",
       "f45dc1029c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6923,7 +6923,7 @@
       "d9ab73d6fb",
       "e0c1108560"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -6944,22 +6944,22 @@
       "d7509f073b",
       "fd33be1d91"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/taxer-produits-chinois-vendus-a-perte": {
     "source": "attal-programme",
-    "titre": "Taxes sur les produits chinois vendus à perte",
+    "titre": "Taxes sur les imports chinois vendus à perte | Gabriel Attal 2027",
     "blocs": [
       "017c7bcb6f",
       "0b3a8bebb1",
       "0fab8acd99",
+      "0fe8e85d40",
       "12ce009faf",
       "2281f14f33",
       "253ecce59b",
       "3e6aaa3253",
-      "679ec0ffb8",
       "798cb56120",
       "826d0a71ed",
       "8492c52abd",
@@ -6972,7 +6972,7 @@
       "df3e71bf21",
       "e417d9697e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7001,7 +7001,7 @@
       "e417d9697e",
       "ea5a667174"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7031,7 +7031,7 @@
       "f158727d87",
       "feb84cb49c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7060,7 +7060,7 @@
       "f45dc1029c",
       "fcebdb1a2e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7093,7 +7093,7 @@
       "f45dc1029c",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7126,7 +7126,7 @@
       "e4df80b38a",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7160,7 +7160,7 @@
       "d9ab73d6fb",
       "e508f31867"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7202,7 +7202,7 @@
       "ebf7139410",
       "ff8f008a1b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7234,7 +7234,7 @@
       "e83050e05a",
       "f6c51ba91f"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7264,7 +7264,7 @@
       "d7509f073b",
       "f4aed3a7b4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7297,7 +7297,7 @@
       "c690a92367",
       "d7509f073b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7329,7 +7329,7 @@
       "ef33738527",
       "fe98a7fbc5"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7366,7 +7366,7 @@
       "f06d3a6cf4",
       "f4e9b02dbf"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7397,18 +7397,19 @@
       "e82335a013",
       "ef4f807143"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
   "https://attalpresident.fr/programme/mesures/zero-deficit-2037": {
     "source": "attal-programme",
-    "titre": "Zéro déficit public en 2037 | Gabriel Attal 2027",
+    "titre": "Zéro déficit public : la trajectoire | Gabriel Attal 2027",
     "blocs": [
       "00d1d8a7af",
       "017c7bcb6f",
       "0ea1863602",
       "0fab8acd99",
+      "0fe8e85d40",
       "141d2f6713",
       "253ecce59b",
       "2ae6af8fae",
@@ -7420,7 +7421,6 @@
       "3a6e927f00",
       "3e6aaa3253",
       "449c250484",
-      "679ec0ffb8",
       "7ff088f253",
       "85692d3c65",
       "8756e68719",
@@ -7436,7 +7436,7 @@
       "e51f0e4614",
       "fe25a37642"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7465,7 +7465,7 @@
       "ef127a53e8",
       "f45dc1029c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7486,7 +7486,7 @@
       "e80d896202",
       "ebaa262ab3"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7934,7 +7934,7 @@
       "cbc530b0e0",
       "ec1e60cbc8"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7950,7 +7950,7 @@
       "b25bb7147a",
       "b4163ffbc6"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7962,7 +7962,7 @@
       "610e4c1360",
       "b25bb7147a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -7985,7 +7985,7 @@
       "e2ed9cb1b4",
       "fa77f00ada"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8017,7 +8017,7 @@
       "fa07fe0026",
       "feb84cb49c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8036,7 +8036,7 @@
       "fb75e8b895",
       "fc87d4d118"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8075,7 +8075,7 @@
       "f4aed3a7b4",
       "f929149ffc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8134,7 +8134,7 @@
       "fc87d4d118",
       "ff8d92712a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8187,7 +8187,7 @@
       "f2d49953a2",
       "fa21ddf772"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8218,7 +8218,7 @@
       "f4aed3a7b4",
       "fb6c719b32"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8251,7 +8251,7 @@
       "fb310eb16e",
       "fc87d4d118"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8283,7 +8283,7 @@
       "e42e607b00",
       "fe25a37642"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8303,7 +8303,7 @@
       "f45dc1029c",
       "fddb5debdd"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8343,7 +8343,7 @@
       "f84b9b1de1",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8358,7 +8358,7 @@
       "be5d4de82c",
       "ff8d92712a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8372,7 +8372,7 @@
       "c71c27ecad",
       "fb6402d745"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8406,7 +8406,7 @@
       "fb6c719b32",
       "fddb5debdd"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8429,7 +8429,7 @@
       "d0ac21b726",
       "f506140f5e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8463,7 +8463,7 @@
       "f6c51ba91f",
       "fb75e8b895"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8503,7 +8503,7 @@
       "e216b5ee2a",
       "f45dc1029c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8537,7 +8537,7 @@
       "fa07fe0026",
       "fbab6d99a4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8579,7 +8579,7 @@
       "f396dca017",
       "f506140f5e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8625,7 +8625,7 @@
       "f07940f34d",
       "fb310eb16e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8697,7 +8697,7 @@
       "e79b2058bb",
       "ebaa262ab3"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -8847,7 +8847,7 @@
       "d81783a708",
       "ec1e69da19"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -9075,7 +9075,7 @@
       "f6d5e2603e",
       "ff0a5d7789"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -9317,7 +9317,7 @@
       "fdc084a58c",
       "feb1066a8f"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -9513,7 +9513,7 @@
       "ff6ce33f0c",
       "fff5f4f20a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -9731,7 +9731,7 @@
       "ff35bc2dbe",
       "ff717953e1"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -9951,7 +9951,7 @@
       "fe84d90c66",
       "feb948b334"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -10107,7 +10107,7 @@
       "ff785f7517",
       "ff886f11f5"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -10280,7 +10280,7 @@
       "fbb4409550",
       "ffd3a97287"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -10533,7 +10533,7 @@
       "ff568c3422",
       "ffc6396a3d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -10757,7 +10757,7 @@
       "fa2a22a29c",
       "fab6fba377"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -10945,7 +10945,7 @@
       "f5adcd51b0",
       "fc34504bad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11111,7 +11111,7 @@
       "fec9f95dfb",
       "ff1364c2c0"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11384,7 +11384,7 @@
       "ffbd09d794",
       "ffbdd7bfee"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11417,7 +11417,7 @@
       "f7fd3235ab",
       "f95c5a25ad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11466,7 +11466,7 @@
       "fa1e41827f",
       "fd1542b69a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11506,7 +11506,7 @@
       "e0fa9b3f2c",
       "f7de7a4178"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11549,7 +11549,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11593,7 +11593,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11625,7 +11625,7 @@
       "f15f6270eb",
       "f74c7118d4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11662,7 +11662,7 @@
       "d2a4614d6e",
       "d3fd1d4b22"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11704,7 +11704,7 @@
       "e9446df4cf",
       "ec86776452"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11733,7 +11733,7 @@
       "e6ef660155",
       "fd615c2a24"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11764,7 +11764,7 @@
       "f14082123d",
       "f74c7118d4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11798,7 +11798,7 @@
       "eb4803075c",
       "ef6675bac2"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11837,7 +11837,7 @@
       "e0ca6d0283",
       "f7de7a4178"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11893,7 +11893,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11933,7 +11933,7 @@
       "f5719359e6",
       "fb5804042c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -11973,7 +11973,7 @@
       "e0ca6d0283",
       "f7de7a4178"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12023,7 +12023,7 @@
       "f34e7185ad",
       "fbb703dd12"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12066,7 +12066,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12100,7 +12100,7 @@
       "eb4803075c",
       "ef6675bac2"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12142,7 +12142,7 @@
       "f8cfca642d",
       "fda87742f4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12186,7 +12186,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12235,7 +12235,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12268,7 +12268,7 @@
       "f14082123d",
       "f74c7118d4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12316,7 +12316,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12355,7 +12355,7 @@
       "f0ef08aa15",
       "fb5804042c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12399,7 +12399,7 @@
       "e9446df4cf",
       "fb7d527842"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12432,7 +12432,7 @@
       "eb4803075c",
       "ef6675bac2"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12482,7 +12482,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12513,7 +12513,7 @@
       "f14082123d",
       "f74c7118d4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12552,7 +12552,7 @@
       "eb89736695",
       "f7de7a4178"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12589,7 +12589,7 @@
       "d3fd1d4b22",
       "ef11c6e855"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12617,7 +12617,7 @@
       "d64778264a",
       "fe1076d45d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12656,7 +12656,7 @@
       "f65338ce7d",
       "fb5804042c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12690,7 +12690,7 @@
       "eb4803075c",
       "ef6675bac2"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12734,7 +12734,7 @@
       "e9446df4cf",
       "ea79f584d2"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12774,7 +12774,7 @@
       "e9bb244a2a",
       "f7919c7f32"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12806,7 +12806,7 @@
       "f74c7118d4",
       "fe3341b83f"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12846,7 +12846,7 @@
       "f03837670a",
       "f7de7a4178"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12875,7 +12875,7 @@
       "f84b790d62",
       "fd615c2a24"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12903,7 +12903,7 @@
       "de574f4e34",
       "fe1076d45d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12931,7 +12931,7 @@
       "d64778264a",
       "fe1076d45d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -12971,7 +12971,7 @@
       "f7916fafef",
       "f8cfca642d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13020,7 +13020,7 @@
       "f34e7185ad",
       "f4ab9a270a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13060,7 +13060,7 @@
       "f8cfca642d",
       "fd8181dfe7"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13097,7 +13097,7 @@
       "d3fd1d4b22",
       "f7166c61d5"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13141,7 +13141,7 @@
       "ede7a71817",
       "f75853d535"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13191,7 +13191,7 @@
       "f34e7185ad",
       "fcb46674ff"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13233,7 +13233,7 @@
       "f7916fafef",
       "f8cfca642d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13269,7 +13269,7 @@
       "f52c1ecf1a",
       "f7017b672c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13312,7 +13312,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13351,7 +13351,7 @@
       "e3d92f536e",
       "f7de7a4178"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13392,7 +13392,7 @@
       "f3286214e1",
       "f7de7a4178"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13432,7 +13432,7 @@
       "f0ef08aa15",
       "fb5804042c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13473,7 +13473,7 @@
       "e4d0b0db60",
       "f7de7a4178"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13514,7 +13514,7 @@
       "e9e16a9ce5",
       "f7de7a4178"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13542,7 +13542,7 @@
       "d64778264a",
       "fe1076d45d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13570,7 +13570,7 @@
       "d64778264a",
       "fe1076d45d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13610,7 +13610,7 @@
       "f7916fafef",
       "f8cfca642d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13654,7 +13654,7 @@
       "eb8f74926d",
       "ef63488f58"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13704,7 +13704,7 @@
       "f34e7185ad",
       "fe4a41cda6"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13744,7 +13744,7 @@
       "f0ef08aa15",
       "fb5804042c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13792,7 +13792,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13823,7 +13823,7 @@
       "f2bb5b25b8",
       "f74c7118d4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13867,7 +13867,7 @@
       "f81afa2ab8",
       "f8aa3ab61a"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13905,7 +13905,7 @@
       "f7de7a4178",
       "fc88394f75"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13944,7 +13944,7 @@
       "fb5804042c",
       "fe459d19d0"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -13994,7 +13994,7 @@
       "f34e7185ad",
       "fad5be6776"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14044,7 +14044,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14081,7 +14081,7 @@
       "d3fd1d4b22",
       "e4faaf6702"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14117,7 +14117,7 @@
       "d3fd1d4b22",
       "e3d9fad827"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14165,7 +14165,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14202,7 +14202,7 @@
       "d3fd1d4b22",
       "d515b79ea1"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14231,7 +14231,7 @@
       "df8bf0f039",
       "fd615c2a24"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14264,7 +14264,7 @@
       "ef6675bac2",
       "fe844c93df"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14298,7 +14298,7 @@
       "ef479a1261",
       "ef6675bac2"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14330,7 +14330,7 @@
       "f14082123d",
       "f74c7118d4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14364,7 +14364,7 @@
       "ef6675bac2",
       "fe9b9430ae"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14400,7 +14400,7 @@
       "d2a4614d6e",
       "d3fd1d4b22"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14441,7 +14441,7 @@
       "f7916fafef",
       "f8cfca642d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14479,7 +14479,7 @@
       "d3fd1d4b22",
       "f083566465"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14508,7 +14508,7 @@
       "fb259a86e3",
       "fd615c2a24"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14558,7 +14558,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14598,7 +14598,7 @@
       "fa84df1cd2",
       "fb5804042c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14649,7 +14649,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14693,7 +14693,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14721,7 +14721,7 @@
       "fe1076d45d",
       "ffc532b435"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14756,7 +14756,7 @@
       "ef6675bac2",
       "f2064acbad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14786,7 +14786,7 @@
       "e75b29612e",
       "fd615c2a24"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14864,7 +14864,7 @@
       "f0ef08aa15",
       "fb5804042c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14903,7 +14903,7 @@
       "f0ef08aa15",
       "fb5804042c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14951,7 +14951,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -14981,7 +14981,7 @@
       "f28f607991",
       "fd615c2a24"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15021,7 +15021,7 @@
       "e0ca6d0283",
       "f7de7a4178"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15061,7 +15061,7 @@
       "fb5804042c",
       "fc060e51ba"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15095,7 +15095,7 @@
       "ef6675bac2",
       "f23adffdc9"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15144,7 +15144,7 @@
       "eeec1134d5",
       "f34e7185ad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15178,7 +15178,7 @@
       "ef6675bac2",
       "f76b3c8084"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15217,7 +15217,7 @@
       "f7de7a4178",
       "fdedcb8227"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15279,7 +15279,7 @@
       "f34e7185ad",
       "fe73245bc0"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15323,7 +15323,7 @@
       "ed1b837560",
       "f948529cac"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15360,7 +15360,7 @@
       "e67da502da",
       "fb11137590"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15402,7 +15402,7 @@
       "f7916fafef",
       "f8cfca642d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15438,7 +15438,7 @@
       "d2a4614d6e",
       "d3fd1d4b22"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15480,7 +15480,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15524,7 +15524,7 @@
       "f299109909",
       "f8e2d4b5af"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15556,7 +15556,7 @@
       "f14082123d",
       "f74c7118d4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15600,7 +15600,7 @@
       "e9300cff85",
       "e9446df4cf"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15660,7 +15660,7 @@
       "e3eaf6a272",
       "ee8a76fd3e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15695,7 +15695,7 @@
       "e50256555d",
       "fe1076d45d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15730,7 +15730,7 @@
       "e3eaf6a272",
       "e4122cb3f1"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15785,7 +15785,7 @@
       "fa814f8142",
       "fb5804042c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15837,7 +15837,7 @@
       "f6d4d5f938",
       "fa8bbff6b1"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15884,7 +15884,7 @@
       "f315c54a2f",
       "f74c7118d4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15927,7 +15927,7 @@
       "fbb0a185b7",
       "fc3ebb36ec"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -15996,7 +15996,7 @@
       "efbbd574a9",
       "f34e7185ad"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16035,13 +16035,13 @@
       "736a25d43c",
       "73a5b44c8c",
       "7717345a0b",
+      "7fc4db8f10",
       "812c9df1ba",
       "816ad9e360",
       "82c54074ff",
       "83a2af111f",
       "8ac182b0a2",
       "94bde361c4",
-      "96367fd8e7",
       "98f63078be",
       "998892d3c6",
       "9a406dfa7d",
@@ -16059,16 +16059,18 @@
       "cde9d8f694",
       "d38d9b671e",
       "d4b3cfb196",
+      "d86365fef7",
       "ddeac3b91f",
       "de83b08c2f",
       "e3eaf6a272",
       "e6f5a571c9",
       "e95ef77f07",
+      "ea46a9973a",
       "f535895194",
       "f7de7a4178",
       "fe05db5ae5"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16140,7 +16142,7 @@
       "f85ec3a208",
       "f8cfca642d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16206,7 +16208,7 @@
       "e93513dbdb",
       "e9446df4cf"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16239,7 +16241,7 @@
       "f3c2993d4c",
       "f8821f1e54"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16265,7 +16267,7 @@
       "e975135955",
       "f93b093c31"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16328,7 +16330,7 @@
       "fd615c2a24",
       "ffbcb243b9"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16423,7 +16425,7 @@
       "f80eb96e26",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16498,7 +16500,7 @@
       "fe20e6d8cc",
       "feec34a9b6"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16554,7 +16556,7 @@
       "f4e9b02dbf",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16596,7 +16598,7 @@
       "f5fc70c634",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16663,7 +16665,7 @@
       "fa8fb14681",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16734,7 +16736,7 @@
       "fcec1ee193",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16846,7 +16848,7 @@
       "fd12a15216",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -16944,7 +16946,7 @@
       "fad8abe1b6",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17225,7 +17227,7 @@
       "fed426996a",
       "ff7ca6b3db"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17293,7 +17295,7 @@
       "fe20e6d8cc",
       "ff9f0cf2f6"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17482,7 +17484,7 @@
       "fed422401f",
       "ff253ba682"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17555,7 +17557,7 @@
       "fb64f015b1",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17627,7 +17629,7 @@
       "fe20e6d8cc",
       "ffdc124eb6"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17727,7 +17729,7 @@
       "fba1e79f0b",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17787,7 +17789,7 @@
       "f950eaea63",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17861,7 +17863,7 @@
       "f84cd061b6",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -17957,7 +17959,7 @@
       "f79af41239",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18062,7 +18064,7 @@
       "fb9bccd3d0",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18133,7 +18135,7 @@
       "fc5e2f4d1c",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18192,7 +18194,7 @@
       "f909091c5f",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18287,7 +18289,7 @@
       "fee6544b03",
       "fefac6aff7"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18371,7 +18373,7 @@
       "fe20e6d8cc",
       "feedca5204"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18506,7 +18508,7 @@
       "fb94764d0d",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18553,7 +18555,7 @@
       "fab0f90993",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18608,7 +18610,7 @@
       "f4e9b02dbf",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -18668,7 +18670,7 @@
       "fe20e6d8cc",
       "fee308d0fa"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19000,7 +19002,7 @@
       "ffd8c4e3c2",
       "ffd8db878d"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19124,7 +19126,7 @@
       "fd9c79952f",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19208,7 +19210,7 @@
       "fd59bee5a8",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19304,7 +19306,7 @@
       "fe20e6d8cc",
       "fe99ef29a5"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19373,7 +19375,7 @@
       "fc9a15b59a",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19421,7 +19423,7 @@
       "f4e9b02dbf",
       "fe20e6d8cc"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19447,7 +19449,7 @@
       "9c9b8e5470",
       "cd9dad9047"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19457,7 +19459,7 @@
     "blocs": [
       "b75c9b5f0e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19467,7 +19469,7 @@
     "blocs": [
       "f87fdab99c"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19546,7 +19548,7 @@
       "fb1d7830a8",
       "fef3f135a1"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19610,7 +19612,7 @@
       "fe5764e194",
       "fef3f135a1"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19665,7 +19667,7 @@
       "fb1d7830a8",
       "fc43e333ec"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19715,7 +19717,7 @@
       "fc4cb33fd5",
       "fcab59feb9"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19791,7 +19793,7 @@
       "f57a3122c8",
       "f920400f7b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19848,7 +19850,7 @@
       "f4e9b02dbf",
       "fef3f135a1"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19909,7 +19911,7 @@
       "fb1d7830a8",
       "fb7625ebe1"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -19968,7 +19970,7 @@
       "fd78b37a24",
       "fddb986bd9"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20024,7 +20026,7 @@
       "f65b356028",
       "f920400f7b"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20088,7 +20090,7 @@
       "ec9d6bd099",
       "f00ff7bd26"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20150,7 +20152,7 @@
       "fd3ce2308a",
       "fef3f135a1"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20206,7 +20208,7 @@
       "ec6ae288c7",
       "f00ff7bd26"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20282,7 +20284,7 @@
       "f920400f7b",
       "fd2de41c0e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20350,7 +20352,7 @@
       "f4e9b02dbf",
       "fc898b2bb8"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20409,7 +20411,7 @@
       "f920400f7b",
       "f9bbc7fa37"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20475,7 +20477,7 @@
       "f7acde52fa",
       "fb1d7830a8"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20561,7 +20563,7 @@
       "f9b3f961b8",
       "fe1c5f88e3"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20625,7 +20627,7 @@
       "f8f7c91658",
       "ff910524aa"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20688,7 +20690,7 @@
       "f796f7b99e",
       "f9f0355a1e"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-97d170"
   },
@@ -20717,10 +20719,10 @@
       "84bec4174e",
       "86453e2480",
       "89ef90fa04",
-      "96bfa78829",
       "98ce8f845a",
       "9bd5ab17cf",
       "9dd2bbed16",
+      "9fdb18a418",
       "a01702bbd2",
       "a2a50138bb",
       "a6eb9993fb",
@@ -20739,7 +20741,7 @@
       "f6ba5ccb33",
       "f6cae0d488"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20774,7 +20776,7 @@
       "f28558bbf2",
       "fff32a7535"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20804,7 +20806,7 @@
       "e976b8dd58",
       "f473a25da7"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20869,7 +20871,7 @@
       "fdd09cf45f",
       "ff892ebccd"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20945,7 +20947,7 @@
       "f4ee131ea6",
       "f8bd762e04"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20977,7 +20979,7 @@
       "ec1e2d4eec",
       "f473a25da7"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-927786"
   },
@@ -20989,7 +20991,7 @@
       "be4c7b81ea",
       "eb206075e4"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-927786"
   },
@@ -21073,7 +21075,7 @@
       "f653174068",
       "f945218dc5"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-927786"
   },
@@ -21101,7 +21103,7 @@
       "ed57f55bef",
       "f473a25da7"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-927786"
   },
@@ -21126,7 +21128,7 @@
       "f446a040b2",
       "f473a25da7"
     ],
-    "vu": "2026-12-30",
+    "vu": "2026-12-31",
     "absences": 0,
     "v": "2-927786"
   }
