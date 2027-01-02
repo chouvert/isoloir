@@ -22,6 +22,7 @@ https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-eur
 https://attalpresident.fr/actualites/gabriel-attal-bretagne-deux-jours-rencontre-territoire
 https://attalpresident.fr/actualites/gabriel-attal-corrida-de-noel-issy-les-moulineaux
 https://attalpresident.fr/actualites/gabriel-attal-courrier-dirigeants-petites-entreprises
+https://attalpresident.fr/actualites/gabriel-attal-courrier-dirigeants-pme
 https://attalpresident.fr/actualites/gabriel-attal-dans-le-parisien-rassemblement-jeunesse-et-dette
 https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges
 https://attalpresident.fr/actualites/gabriel-attal-dos-a-dos-catherine-ceylac-famille-pouvoir
@@ -119,9 +120,11 @@ https://attalpresident.fr/actualites/robin-reda-medef-formation-professionnelle
 https://attalpresident.fr/actualites/si-la-france-lachait-l-ukraine-consequences-gabriel-attal
 https://attalpresident.fr/actualites/soiree-noel-ambassadeurs-gabriel-attal
 https://attalpresident.fr/actualites/sur-lci-gabriel-attal-appelle-au-rassemblement-et-defend-sa-vision-pour-la-france
+https://attalpresident.fr/actualites/taxis-courrier-gabriel-attal-antoine-armand
 https://attalpresident.fr/actualites/violette-spillebout-medef-hauts-de-france-entreprises
 https://attalpresident.fr/actualites/voeux-gabriel-attal-nouvelle-annee
 https://attalpresident.fr/actualites?page=10
+https://attalpresident.fr/actualites?page=11
 https://attalpresident.fr/actualites?page=2
 https://attalpresident.fr/actualites?page=3
 https://attalpresident.fr/actualites?page=4
@@ -576,6 +579,7 @@ https://lcp.fr/actualites/constitution-comment-le-depute-pouria-amirshahi-veut-p
 https://lcp.fr/actualites/courses-alimentaires-avec-les-tickets-resto-deputes-et-senateurs-actent-la-perennisation
 https://lcp.fr/actualites/crise-du-logement-le-gouvernement-veut-assouplir-les-regles-pour-construire-et-louer
 https://lcp.fr/actualites/cuba-emmanuel-macron-deplore-une-attaque-americaine-menee-en-violation-du-droit
+https://lcp.fr/actualites/cyberattaques-agenda-legislatif-presidentielle-les-enjeux-de-la-rentree-politique-447494
 https://lcp.fr/actualites/cyberattaques-les-enqueteurs-sur-la-piste-d-un-auteur-commun-deux-sites-publics
 https://lcp.fr/actualites/cybersecurite-l-assemblee-nationale-approuve-le-projet-de-loi-musclant-les-mesures-de
 https://lcp.fr/actualites/cybersecurite-les-secteurs-hautement-critiques-bientot-inscrits-dans-la-loi-444844
@@ -869,6 +873,7 @@ https://lcp.fr/actualites?page=336
 https://lcp.fr/actualites?page=337
 https://lcp.fr/actualites?page=338
 https://lcp.fr/actualites?page=339
+https://lcp.fr/actualites?page=340
 https://lcp.fr/actualites?page=9
 https://lcp.fr/actualites?page=99
 https://lcp.fr/archives
@@ -2851,6 +2856,7 @@ https://www.lagazettefrance.fr/article/bhv-marais-plusieurs-offres-de-reprise-de
 https://www.lagazettefrance.fr/article/blendecques-le-groupe-italien-cartiere-carrara-acquiert-une-friche-industrielle
 https://www.lagazettefrance.fr/article/bolbec-1-24-million-d-euros-investis-dans-une-academie-dediee-a-l-hydrogene
 https://www.lagazettefrance.fr/article/bolbec-des-permanences-gratuites-pour-l-emploi-des-le-19-decembre
+https://www.lagazettefrance.fr/article/boualem-sansal-revient-au-roman-et-se-sent-inutile-loin-de-l-algerie
 https://www.lagazettefrance.fr/article/bourgogne-bernard-loiseau-presente-ses-creations-de-noel-2026-et-sa-galette-2027
 https://www.lagazettefrance.fr/article/boutique-ephemere-l-accelerateur-de-croissance
 https://www.lagazettefrance.fr/article/bouygues-batiment-nord-est-favorise-l-acces-des-pme-aux-marches-de-demain
@@ -2892,6 +2898,7 @@ https://www.lagazettefrance.fr/article/charge-du-gouvernement-contre-melenchon-a
 https://www.lagazettefrance.fr/article/charles-doremus-prend-les-commandes-des-trois-brasseurs
 https://www.lagazettefrance.fr/article/charmes-teste-le-dispositif-patron-dans-mon-village-une-premiere-dans-l-aisne
 https://www.lagazettefrance.fr/article/chateau-thierry-une-baisse-de-prix-annoncee-pour-se-rendre-a-paris
+https://www.lagazettefrance.fr/article/chauny-glynka-des-filets-qui-developpent-les-moules
 https://www.lagazettefrance.fr/article/chine-la-principale-filiale-d-evergrande-declaree-en-faillite-par-la-justice
 https://www.lagazettefrance.fr/article/chocmod-delice-des-fetes
 https://www.lagazettefrance.fr/article/chocolat-sapin-stress-les-dangers-de-noel-pour-les-animaux-de-compagnie
@@ -3009,6 +3016,7 @@ https://www.lagazettefrance.fr/article/digoin-le-paiement-des-factures-d-eau-evo
 https://www.lagazettefrance.fr/article/digoin-une-campagne-de-dons-lancee-pour-sauver-150-ans-de-savoir-faire-ceramique
 https://www.lagazettefrance.fr/article/dijon-10-premieres-bulles-vertes-amenagees-d-ici-au-printemps-2027
 https://www.lagazettefrance.fr/article/dijon-21-exposants-au-marche-de-noel-departemental-les-12-et-13-decembre
+https://www.lagazettefrance.fr/article/dijon-750-rendez-vous-btob-attendus-pour-la-3-edition-de-b-to-health
 https://www.lagazettefrance.fr/article/dijon-a-accueilli-la-premiere-etape-du-tour-de-france-de-l-accessibilite
 https://www.lagazettefrance.fr/article/dijon-bsb-ouvre-son-campus-aux-futurs-etudiants-le-5-decembre
 https://www.lagazettefrance.fr/article/dijon-bsb-reunit-entrepreneurs-et-startups-pour-son-entrepreneurial-garden-party
@@ -3115,6 +3123,7 @@ https://www.lagazettefrance.fr/article/francis-heaulme-condamne-pour-onze-meurtr
 https://www.lagazettefrance.fr/article/francis-heaulme-un-routard-du-crime-rattrape-par-son-passe
 https://www.lagazettefrance.fr/article/francois-rebsamen-elu-au-conseil-d-administration-de-l-anev
 https://www.lagazettefrance.fr/article/frethun-france-active-pas-de-calais-soutient-l-insertion-des-femmes-via-l-association-soleil
+https://www.lagazettefrance.fr/article/gabriel-beltra-le-couturier-sur-verre
 https://www.lagazettefrance.fr/article/gare-de-digoin-33-trains-supplementaires-par-semaine-des-le-13-decembre-avec-train-mobigo
 https://www.lagazettefrance.fr/article/gastronomie-des-fetes-a-amiens-le-vivier-livre-sa-recette-de-la-saint-jacques-poelee
 https://www.lagazettefrance.fr/article/gaz-lacrymogenes-sante-et-environnement-une-association-saisit-l-anses-pour-evaluer-les-risques-potentiels
@@ -3135,6 +3144,7 @@ https://www.lagazettefrance.fr/article/gravelines-un-developpement-parallele-a-l
 https://www.lagazettefrance.fr/article/grdf-transforme-son-reseau-pour-accueillir-toujours-plus-de-methaniseurs
 https://www.lagazettefrance.fr/article/greve-du-17-novembre-le-pouvoir-d-achat-remet-la-pression-sur-le-gouvernement
 https://www.lagazettefrance.fr/article/grippe-aviaire-plus-aucun-foyer-en-france-mais-le-risque-reste-eleve
+https://www.lagazettefrance.fr/article/guerre-au-moyen-orient-les-derniers-developpements-E3TQ49E
 https://www.lagazettefrance.fr/article/gueugnon-la-ville-devoile-son-nouveau-magazine-municipal
 https://www.lagazettefrance.fr/article/gueugnon-les-associations-invitees-a-deposer-leur-demande-de-subvention-pour-2027-avant-le-31-decembre
 https://www.lagazettefrance.fr/article/guy-chemouil-president-d-inter-cea-nous-sommes-un-levier-du-pouvoir-d-achat
@@ -3235,6 +3245,7 @@ https://www.lagazettefrance.fr/article/la-clinique-la-ligne-bleue-d-epinal-se-di
 https://www.lagazettefrance.fr/article/la-clinique-louis-pasteur-d-essey-les-nancy-16e-meilleure-clinique-de-france
 https://www.lagazettefrance.fr/article/la-cma-bourgogne-franche-comte-adopte-une-motion-contre-le-plf-2027
 https://www.lagazettefrance.fr/article/la-communaute-de-communes-des-deux-vallees-rejoint-le-smdo-pour-reduire-sa-facture-dechets
+https://www.lagazettefrance.fr/article/la-communaute-urbaine-d-arras-poursuit-sa-croissance-demographique
 https://www.lagazettefrance.fr/article/la-cour-des-comptes-demande-au-depute-alloncle-de-ne-pas-semer-la-confusion
 https://www.lagazettefrance.fr/article/la-course-des-caps-boulogne-sur-mer-revient-en-2027-pour-une-deuxieme-edition
 https://www.lagazettefrance.fr/article/la-crc-grand-est-pointe-les-fragilites-financieres-de-cci-campus-centre-grand-est
@@ -3273,6 +3284,7 @@ https://www.lagazettefrance.fr/article/la-reforme-rn-des-retraites-un-net-durcis
 https://www.lagazettefrance.fr/article/la-region-hauts-de-france-adopte-sa-nouvelle-strategie-plus-robuste-pour-l-elevage
 https://www.lagazettefrance.fr/article/la-region-normandie-facilite-l-acces-aux-formations-sanitaires-et-sociales
 https://www.lagazettefrance.fr/article/la-remise-enjouee-mise-sur-les-jouets-de-seconde-main-pour-noel-dans-le-nord
+https://www.lagazettefrance.fr/article/la-reprise-de-la-guerre-en-iran-perturbe-fortement-le-trafic-aerien-international
 https://www.lagazettefrance.fr/article/la-saone-et-loire-en-tete-de-la-creation-d-entreprises-artisanales-en-bourgogne-franche-comte
 https://www.lagazettefrance.fr/article/la-saone-et-loire-lance-une-strategie-pour-attirer-habitants-talents-et-entreprises
 https://www.lagazettefrance.fr/article/la-saone-et-loire-maintient-son-attractivite-touristique-malgre-un-ete-contraste
@@ -3364,6 +3376,7 @@ https://www.lagazettefrance.fr/article/le-wine-business-connect-reunira-les-prof
 https://www.lagazettefrance.fr/article/le-wtt-contender-tournoi-mondial-de-tennis-de-table-aura-lieu-a-lille-ne-fevrier-2027
 https://www.lagazettefrance.fr/article/lecornu-deux-budgets-et-apres
 https://www.lagazettefrance.fr/article/lecornu-en-guyane-pour-le-reveillon-aupres-des-forces-armees
+https://www.lagazettefrance.fr/article/lecornu-espere-traverser-ses-derniers-mois-sans-encombres
 https://www.lagazettefrance.fr/article/lecornu-formalise-la-creation-de-5-000-places-supplementaires-en-licence
 https://www.lagazettefrance.fr/article/lecornu-pret-a-engager-sa-responsabilite-pour-faire-passer-le-budget
 https://www.lagazettefrance.fr/article/lerouville-red-cuir-met-en-avant-ses-creations-artisanales-pour-les-fetes-de-fin-d-annee
@@ -3403,6 +3416,7 @@ https://www.lagazettefrance.fr/article/les-puissances-mondiales-se-retrouvent-a-
 https://www.lagazettefrance.fr/article/les-rencontres-du-tourisme-font-le-plein-en-meuse
 https://www.lagazettefrance.fr/article/les-reseaux-sociaux-une-arene-de-campagne-avec-des-regles-et-des-zones-grises
 https://www.lagazettefrance.fr/article/les-savoir-faire-de-la-meuse-en-quete-de-nouveaux-debouches
+https://www.lagazettefrance.fr/article/les-systemes-informatiques-de-michelin-touches-par-une-cyberattaque
 https://www.lagazettefrance.fr/article/les-trophees-de-l-impact-recompensent-l-audace
 https://www.lagazettefrance.fr/article/les-valeurs-ia-en-deroute-apres-les-midterms-americaines
 https://www.lagazettefrance.fr/article/les-voitures-hybrides-relancees-aux-etats-unis-par-la-hausse-des-prix-a-la-pompe
@@ -3880,6 +3894,7 @@ https://www.lagazettefrance.fr/article/verdun-27-nichoirs-installes-avant-la-res
 https://www.lagazettefrance.fr/article/verdun-450-euros-de-meuse-entreprendre-pour-lancer-le-jeu-d-une-mini-entreprise-lyceenne
 https://www.lagazettefrance.fr/article/verdun-en-fete-le-centre-ville-s-illumine-pour-noel
 https://www.lagazettefrance.fr/article/verdun-festisol-mele-debats-films-et-concerts-en-meuse-pendant-un-mois
+https://www.lagazettefrance.fr/article/verdun-la-corrida-de-noel-rassemble-plusieurs-centaines-de-participants-pour-sa-5e-edition
 https://www.lagazettefrance.fr/article/verdun-la-patisserie-bouche-bee-distinguee-par-le-gault-millau
 https://www.lagazettefrance.fr/article/verdun-les-habitants-du-grand-verdun-peuvent-repondre-au-sondage-jusqu-au-27-decembre
 https://www.lagazettefrance.fr/article/verdun-plus-de-60-millions-d-euros-mobilises-pour-reconvertir-les-friches-miribel
@@ -4016,6 +4031,7 @@ https://www.lesecologistes.fr/posts/4oS94piNg8KKozyGFId4zQ/nouveau-gouvernement-
 https://www.lesecologistes.fr/posts/4v4F2io2Hm9HATnDcH1FIk/violences-sexistes-et-sexuelles-a-l-hopital-les-internes-et-etudiantoes-en-sante-doivent-etre-proteges
 https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise
 https://www.lesecologistes.fr/posts/5jD0oJtcYssUMEnGjTQoOC/jouets-a-ia-le-gouvernement-sait-il-laisse-vendre
+https://www.lesecologistes.fr/posts/6EFBC3fXf8vOXszTFS6SnQ/travailleurs-immigres-notre-memoire-collective-face-aux-falsifications-de-l-extreme-droite
 https://www.lesecologistes.fr/posts/6NzWNzAybVwhgoS7UqASu3/tract-pour-l-ecologie-pour-l-union
 https://www.lesecologistes.fr/posts/6PAmu7VAwdtBO30IfsFvwC/hommage-au-cacique-raoni-poursuivre-son-combat-pour-l-amazonie-et-les-peuples-autochtones
 https://www.lesecologistes.fr/posts/6Qp6D5MMVdwpCXkj5sWal6/cop31-pas-d-accord-plutot-qu-un-recul-la-sortie-des-fossiles-ne-s-echange-pas-contre-un-mirage
@@ -4027,6 +4043,7 @@ https://www.lesecologistes.fr/posts?p=2
 https://www.lesecologistes.fr/share/page/6BkNh32UpuAxDgZo6N6Rf6/projet-2027
 https://www.lesecologistes.fr/trombinoscope
 https://www.lesecologistes.fr/trombinoscope/40O9sRn3lK9nBzLPoSaehn/amine-kessaci
+https://www.lesecologistes.fr/trombinoscope/6foDknA4HNhiNkJj9BfdY7/lea-balage-el-mariky
 https://www.lesecologistes.fr/trombinoscope/Y2zhGo6wCnoMRZS6ZFqOR/aminata-niakate
 https://www.parti-reconquete.fr/adhesions
 https://www.parti-reconquete.fr/contact
@@ -10743,6 +10760,7 @@ https://www.publicsenat.fr/actualites/politique/heures-supplementaires-defiscali
 https://www.publicsenat.fr/actualites/politique/hommage-du-senat-a-ginette-kolinka-son-temoignage-nous-oblige-a-nous-souvenir-a-demeurer-vigilant-et-a-ne-jamais-en-aucune-circonstance-detourner-le-regard-declare-ger
 https://www.publicsenat.fr/actualites/politique/hommage-national-a-ginette-kolinka-emmanuel-macron-denonce-loffense-insupportable-de-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-des-camps-dextermination-nazis-a-un
 https://www.publicsenat.fr/actualites/politique/hommage-national-a-ginette-kolinka-le-rn-ne-peut-pas-accepter-aux-yeux-de-lopinion-publique-detre-tenu-a-lecart-de-larc-republicain-analyse-l
+https://www.publicsenat.fr/actualites/politique/ia-les-mathematiciens-ont-ete-naifs-regrette-aujourdhui-cedric-villani
 https://www.publicsenat.fr/actualites/politique/il-est-lheure-de-tout-changer-au-bourget-lfi-met-en-scene-sa-nouvelle-france
 https://www.publicsenat.fr/actualites/politique/il-na-pas-besoin-que-glucksmann-trebuche-francois-hollande-lorgne-sur-le-centre-pour-revenir-dans-le-jeu
 https://www.publicsenat.fr/actualites/politique/jai-toujours-eu-ce-reve-francais-pas-americain-hiba-tawaji
@@ -10774,6 +10792,7 @@ https://www.publicsenat.fr/actualites/politique/mouvement-lyceen-des-cours-de-ra
 https://www.publicsenat.fr/actualites/politique/mouvement-lyceen-et-etudiant-pourquoi-aura-t-il-fallu-une-crise-et-la-menace-dune-censure-pour-que-le-gouvernement-agisse-interroge-colombe-brossel
 https://www.publicsenat.fr/actualites/politique/nada-aucun-signe-face-au-risque-de-censure-sur-le-budget-les-socialistes-denoncent-labsence-de-dialogue-avec-sebastien-lecornu
 https://www.publicsenat.fr/actualites/politique/natalite-en-berne-population-vieillissante-la-france-face-a-un-ineluctable-declin-demographique
+https://www.publicsenat.fr/actualites/politique/nationale-7-histoire-de-la-route-mythique-de-la-gastronomie-francaise
 https://www.publicsenat.fr/actualites/politique/niveau-des-retraites-en-2027-le-gouvernement-retient-la-position-adoptee-par-le-senat
 https://www.publicsenat.fr/actualites/politique/nos-villes-en-2050-nous-y-vivons-deja-a-90-le-travail-consiste-a-adapter-lexistant-affirme-cet-urbaniste
 https://www.publicsenat.fr/actualites/politique/notre-fils-a-ete-assassine-parce-quil-etait-noir-dix-balles-contre-un-homme-qui-ne-faisait-que-vivre-lhommage-emouvant-de-la-mere-de-pengo-bossio-wangi-aux-inval
@@ -10955,6 +10974,8 @@ https://www.unenouvelleenergie.fr/event/afterwork-adherents-nouvelle-energie-lib
 https://www.unenouvelleenergie.fr/event/afterwork-adherents-nouvelle-energie-liban-badaro/calendar.ics
 https://www.unenouvelleenergie.fr/event/afterwork-charleville-mezieres-2026-12-11
 https://www.unenouvelleenergie.fr/event/afterwork-charleville-mezieres-2026-12-11/calendar.ics
+https://www.unenouvelleenergie.fr/event/afterwork-de-rentree-des-adherents-et-sympathisants-nouvelle-energie-paris-7e-2027-01-05
+https://www.unenouvelleenergie.fr/event/afterwork-de-rentree-des-adherents-et-sympathisants-nouvelle-energie-paris-7e-2027-01-05/calendar.ics
 https://www.unenouvelleenergie.fr/event/afterwork-des-adherents-granville-2026-12-17
 https://www.unenouvelleenergie.fr/event/afterwork-des-adherents-granville-2026-12-17/calendar.ics
 https://www.unenouvelleenergie.fr/event/afterwork-des-adherents-vosges-saint-die-des-vosges-2026-11-30
