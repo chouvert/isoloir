@@ -92,3 +92,18 @@ test('contrôle de l\'inclusion contre les fiches', () => {
   assert.match(section, /\*\*sortie\*\* : Fabien Roussel \(`roussel-fabien`\), 1,75 % sur 2 sondages/);
   assert.match(section, /\*\*sortie\*\* : Delphine Batho \(`batho-delphine`\), non testé/);
 });
+
+test('candidat à la candidature retirée signalé dans le tableau et le résumé', () => {
+  const fiches = [
+    { id: 'tondelier-marine', nom: 'Marine Tondelier', statut: 'retiré', inclus: false },
+    { id: 'roussel-fabien', nom: 'Fabien Roussel', statut: 'déclaré', inclus: false },
+  ];
+  const { section, resume } = rapportSondages([
+    sondage('2026-11-01', { 'Marine Tondelier': 2, 'Fabien Roussel': 1.5 }),
+    sondage('2026-11-05', { 'Marine Tondelier': 2, 'Fabien Roussel': 2 }),
+  ], '2026-11-24', { fiches });
+  assert.match(section, /\| Marine Tondelier \(candidature retirée\) \| 2 % /);
+  assert.match(section, /\| Fabien Roussel \| /);
+  assert.match(resume, /Marine Tondelier \(candidature retirée\) 2 %/);
+  assert.doesNotMatch(section, /\*\*entrée\*\* : Marine Tondelier/);
+});
