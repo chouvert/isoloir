@@ -1,5 +1,5 @@
 ---
-derniere_maj: 2026-12-19
+derniere_maj: 2027-01-02
 ---
 
 <!-- Fichier généré par `npm run comparatifs` à partir des fiches candidats : ne pas modifier à la main. -->

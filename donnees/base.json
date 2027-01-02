@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "derniere_maj": "2026-12-19",
+  "derniere_maj": "2027-01-02",
   "referentiel_maj": "2026-12-12",
   "themes": [
     {
@@ -918,7 +918,7 @@
       "date_declaration": "2026-05-22",
       "programme_url": "https://attalpresident.fr/programme",
       "programme_version": "page programme d'attalpresident.fr « mis à jour le 27 novembre 2026 » (173 titres de mesures, lue en entier le 2026-12-12), restructurée le 2026-12-10 en quatre priorités (non lue) + livret « Prenons un temps d'avance » (74 engagements, 2026-12-02, non lu) + lettre aux Français (2026-10-15) + déclarations de campagne",
-      "derniere_maj": "2026-12-19",
+      "derniere_maj": "2027-01-02",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -8365,7 +8365,7 @@
       "date_declaration": "2026-03-31",
       "programme_url": "https://www.unenouvelleenergie.fr/notre-programme/",
       "programme_version": "« Le programme de David Lisnard pour 2027 » sur unenouvelleenergie.fr (pages non datées, lues en entier dans leur version de début décembre 2026, passages modifiés les 2026-12-10 et 11 vérifiés le 2026-12-12) + discours et annonces de campagne (2026-03-31 à 2026-12-11)",
-      "derniere_maj": "2026-12-19",
+      "derniere_maj": "2027-01-02",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -8782,7 +8782,7 @@
         },
         "Q-instit-constit": {
           "position": "septennat, référendum, contrôle de constitutionnalité, provinces",
-          "detail": "« Le septennat sera rétabli. » ; préambule de 1946 et Charte de l'environnement retirés des normes de contrôle ; « Le principe de précaution sortira de la Constitution » ; révision de l'article 55 pour faire primer la loi sur la CEDH sur un point précis ; « Départements et régions seront réunis en une cinquantaine de provinces » (2026-06-17) ; primauté du droit national en matière migratoire inscrite dans la Constitution (NE)",
+          "detail": "« Le septennat sera rétabli. » ; préambule de 1946 et Charte de l'environnement retirés des normes de contrôle ; « Le principe de précaution sortira de la Constitution » ; révision de l'article 55 pour faire primer la loi sur la CEDH sur un point précis ; « Départements et régions seront réunis en une cinquantaine de provinces » (2026-06-17) ; primauté du droit national en matière migratoire inscrite dans la Constitution (NE) ; septennat « renouvelable une fois » et subsidiarité inscrite plus clairement dans la Constitution (Grand Continent, 2026-12-28, rapporté par LCP)",
           "sources": [
             {
               "titre": "Discours de Bayeux, 2026-06-17",
@@ -8791,6 +8791,10 @@
             {
               "titre": "NE, immigration",
               "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/"
+            },
+            {
+              "titre": "LCP, 2026-12-28",
+              "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l"
             }
           ]
         }
@@ -10220,6 +10224,20 @@
             {
               "titre": "Nouvelle Énergie, LEGEND, 2026-12-10",
               "url": "https://www.unenouvelleenergie.fr/david-lisnard-dans-legend-les-confidences-et-les-ambitions-dun-candidat-qui-veut-redresser-la-france/"
+            }
+          ]
+        },
+        {
+          "id": "instit-08",
+          "theme": "instit",
+          "proposition": "Selon l'entretien au Grand Continent rapporté par LCP : gouverner « largement par ordonnances » dès l'été 2027, sur des lois d'habilitation en préparation, pour le redressement des comptes publics et la levée des « contraintes juridiques, administratives et financières » ; septennat « renouvelable une fois » ; réviser l'article 11 pour que « n'importe quelle loi puisse être soumise au référendum » ; inscrire plus clairement la subsidiarité dans la Constitution ; le Premier ministre gouverne, refus de l'« hyperprésidentialisme »",
+          "chiffrage_annonce": "",
+          "chiffrage_independant": "",
+          "calendrier": "été 2027",
+          "sources": [
+            {
+              "titre": "LCP, 2026-12-28",
+              "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l"
             }
           ]
         }
@@ -12950,7 +12968,7 @@
       "date_declaration": "2024-09-03",
       "programme_url": "https://www.edouardphilippe.fr/programme",
       "programme_version": "v1 (2026-11-26) — programme en ligne sur edouardphilippe.fr/programme, 18 thématiques, « Mise à jour le 26 novembre 2026 » (index et page Santé ; pages Défense, Immigration, Justice et Sécurité mises à jour le 18 novembre 2026), consulté le 2026-11-28 ; complété par les priorités (non datées) et les déclarations de campagne ; « Le livret du programme, volume 1 » (142 mesures, présenté en conférence de presse le 2026-11-18 ; « D'autres volumes viendront compléter ce programme ») non lu, PDF sans texte lisible par l'outil (version redéposée le 2026-12-05, toujours sans texte) ; page Santé mise à jour le 30 novembre 2026, relue le 2026-12-12",
-      "derniere_maj": "2026-12-19",
+      "derniere_maj": "2026-12-26",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -15154,7 +15172,7 @@
       "date_declaration": "2026-02-12",
       "programme_url": "https://www.avecretailleau.fr/projet",
       "programme_version": "« Mon projet pour la France » sur avecretailleau.fr (14 thèmes publiés sur 20, 150 mesures au relevé du 2026-12-19, dont « Protéger nos enfants » le 2026-12-15 ; livrets de décembre 2025 à novembre 2026, pages « Retraites » du 2026-10-15 ; relevé du 2026-12-05) + déclarations de campagne",
-      "derniere_maj": "2026-12-19",
+      "derniere_maj": "2027-01-02",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -15315,15 +15333,11 @@
         },
         "Q-social-famille": {
           "position": "allocation unique remplaçant 12 aides, dès le premier enfant, congé de naissance de six mois",
-          "detail": "« Revenu familial » remplaçant 12 dispositifs d'aide aux parents, doublé pour le troisième enfant mineur (social-14) : selon Public Sénat, 240 € par mois dès le premier enfant, près de 1 000 € au troisième, coût annoncé de 40,3 Md€, compensé selon lui par la suppression de dispositifs existants dont les allocations familiales ; congé de naissance jusqu'aux six mois de l'enfant (70 % du salaire selon Public Sénat) ; solutions de garde par le secteur privé avant trois ans (titre du livret, détail non lu) ; selon Public Sénat, aide aux entreprises pour financer des places en crèche pour leurs salariés et « simplifier les normes pour construire des crèches » ; « pacte famille » : déduction des intérêts d'emprunt immobilier de 50 à 100 % selon le nombre d'enfants (social-07)",
+          "detail": "« Revenu familial » de « 240 euros versé chaque mois à tous, dès le premier enfant, de la naissance jusqu’à 18 ans », remplaçant 12 dispositifs (dont allocations familiales, complément familial et quotient familial, 41 Md€), coût de 40,3 Md€ « à budget constant », versé par l'impôt prélevé à la source, conditionné à une résidence régulière et à « l’exercice d’une activité professionnelle depuis au moins cinq ans » ; doublé pour le troisième enfant mineur (960 € par mois pour trois enfants) (social-14) ; congé de naissance étendu jusqu'aux six mois de l'enfant, ouvert à l'un ou l'autre parent, facultatif, indemnisé à 70 % du salaire dans la limite du plafond de la Sécurité sociale (environ 700 M€) ; garde avant trois ans : normes des micro-crèches alignées sur les MAM, crédit d'impôt famille déplafonné, aide de l'employeur exonérée jusqu'à 7 000 € par an (800 M€) ; « pacte famille » : déduction des intérêts d'emprunt immobilier de 50 à 100 % selon le nombre d'enfants (social-07)",
           "sources": [
             {
               "titre": "livret Famille, avril 2026",
               "url": "https://www.avecretailleau.fr/api/media/file/LR_Famille.pdf"
-            },
-            {
-              "titre": "Public Sénat, 2026-10-09",
-              "url": "https://www.publicsenat.fr/actualites/politique/politique-familiale-allocations-creches-que-proposent-les-candidats-a-la-presidentielle"
             },
             {
               "titre": "livret « Se loger mieux et moins cher ! », mai 2026",
@@ -15699,11 +15713,15 @@
           "option": "D",
           "proposition": "env-10",
           "texte_court": "Supprimer la règle qui interdit de revenir sur les protections de l'environnement et suspendre les interdictions de produits plus strictes que les règles européennes",
-          "justification": "Parmi les « 50 règles » supprimées « dès le lendemain de l’élection » : principe de non-régression, « Moratoire immédiat sur toute interdiction allant au delà des règlements européens » (plastiques, PFAS), seuils des installations classées alignés sur l'Europe (env-10) ; abrogation du volet électricité de la PPE 3 (env-04) ; suppression du principe de précaution par référendum (env-06) ; aucune mesure d'accélération de la transition trouvée (thème « Écologie » annoncé « à venir »)",
+          "justification": "Parmi les « 50 règles » supprimées « dès le lendemain de l’élection » : principe de non-régression, « Moratoire immédiat sur toute interdiction allant au delà des règlements européens » (plastiques, PFAS), seuils des installations classées alignés sur l'Europe (env-10) ; abrogation du volet électricité de la PPE 3 (env-04) ; suppression du principe de précaution par référendum (env-06) ; aucune mesure d'accélération de la transition trouvée (thème « Écologie » annoncé « à venir ») ; livret Agriculture (février 2026) : abandon de l'objectif de réduction de 50 % des produits phytosanitaires d'Ecophyto 2030, retour de certains néonicotinoïdes, suppression du zéro artificialisation nette (env-11)",
           "sources": [
             {
               "titre": "livret « Produire plus pour vivre mieux »",
               "url": "https://www.avecretailleau.fr/api/media/file/LR_Industrie.pdf"
+            },
+            {
+              "titre": "livret « Réarmer notre agriculture », février 2026",
+              "url": "https://www.avecretailleau.fr/api/media/file/LR_Agriculture.pdf"
             },
             {
               "titre": "livret Électricité, mai 2026",
@@ -16369,8 +16387,8 @@
         {
           "id": "social-14",
           "theme": "social",
-          "proposition": "Famille : « Revenu familial » remplaçant 12 dispositifs d'aide aux parents, doublé pour le troisième enfant mineur ; congé de naissance étendu aux six premiers mois de l'enfant ; solutions de garde par le secteur privé avant trois ans (titres du livret, détail non lu)",
-          "chiffrage_annonce": "partie des 3 Md€ « Familles et transmission d’entreprises » (fiches presse)",
+          "proposition": "Famille : « Revenu familial » de 240 € par mois et par enfant mineur dès le premier enfant, remplaçant 12 dispositifs d'aide aux parents (allocations familiales, quotient familial…), versé par la DGFiP, réservé aux résidents réguliers ayant une activité professionnelle depuis au moins cinq ans, suspendu temporairement par décision de justice en cas de « défaillance éducative » ; doublé pour le troisième enfant mineur ; congé de naissance étendu aux six premiers mois de l'enfant (70 % du salaire) ; garde avant trois ans par le secteur privé (normes simplifiées, incitations fiscales aux entreprises)",
+          "chiffrage_annonce": "Revenu familial 40,3 Md€ à budget constant (41 Md€ de dispositifs supprimés) ; troisième enfant ≈ 1,5 Md€ (3 Md€ selon la note du livret) ; congé ≈ 0,7 Md€ ; garde 0,8 Md€",
           "chiffrage_independant": "",
           "calendrier": "",
           "sources": [
@@ -16569,6 +16587,20 @@
             {
               "titre": "livret « Produire plus pour vivre mieux »",
               "url": "https://www.avecretailleau.fr/api/media/file/LR_Industrie.pdf"
+            }
+          ]
+        },
+        {
+          "id": "env-11",
+          "theme": "env",
+          "proposition": "Agriculture (programme) : « Réviser la Constitution pour y inscrire l’agriculture comme intérêt fondamental de la Nation » ; abandonner « l’objectif uniforme de réduction de 50 % fixé par la stratégie Ecophyto 2030 » au profit d'autorisations au cas par cas ; « Nous autoriserons de nouveau l’usage de certains néonicotinoïdes, dont l’acétamipride » ; Office français de la biodiversité supprimé, police de l'environnement hors chasse confiée à la gendarmerie ; zéro artificialisation nette « sera supprimé » ; stockage de l'eau agricole reconnu « comme relevant de l’intérêt général majeur » ; plus de subvention publique aux associations pratiquant l'« agribashing » ; étiquetage de l'origine de tout ingrédient représentant 10 % ou plus d'un produit transformé",
+          "chiffrage_annonce": "",
+          "chiffrage_independant": "",
+          "calendrier": "",
+          "sources": [
+            {
+              "titre": "livret « Réarmer notre agriculture », février 2026",
+              "url": "https://www.avecretailleau.fr/api/media/file/LR_Agriculture.pdf"
             }
           ]
         },
@@ -16915,6 +16947,20 @@
             {
               "titre": "Public Sénat, 2026-10-12",
               "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu"
+            }
+          ]
+        },
+        {
+          "id": "europe-05",
+          "theme": "europe",
+          "proposition": "Politique agricole commune (programme) : « une PAC européenne, pluriannuelle et sanctuarisée », opposition à toute renationalisation ; forfait « petit agriculteur » porté de 1 250 à 3 000 euros « sans augmentation de l’enveloppe globale » ; objectifs chiffrés par filière et aides couplées dans le plan stratégique national ; clauses de réciprocité dans tous les accords commerciaux, au moins 50 % des contrôles consacrés aux importations ; « nous nous opposerons à l’intégration de l’Ukraine au marché agricole européen »",
+          "chiffrage_annonce": "",
+          "chiffrage_independant": "",
+          "calendrier": "",
+          "sources": [
+            {
+              "titre": "livret « Réarmer notre agriculture », février 2026",
+              "url": "https://www.avecretailleau.fr/api/media/file/LR_Agriculture.pdf"
             }
           ]
         },
@@ -20734,7 +20780,7 @@
       "date_declaration": "2026-11-20",
       "programme_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
       "programme_version": "v1 (2026-11-20), programme « Réussir à nouveau », 258 propositions en 25 chapitres, et pages « 20 propositions » du site de campagne",
-      "derniere_maj": "2026-12-12",
+      "derniere_maj": "2027-01-02",
       "positions": {
         "Q-eco-impots": {
           "position": "refonte, sans objectif global",
