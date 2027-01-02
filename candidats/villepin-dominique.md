@@ -4,13 +4,13 @@ nom: Dominique de Villepin
 parti: La France humaniste
 famille_politique:
 statut: déclaré
-inclus: oui
+inclus: non
 date_declaration: 2026-11-20
 programme_url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/
 programme_version: v1 (2026-11-20), programme « Réussir à nouveau », 258 propositions en 25 chapitres, et pages « 20 propositions » du site de campagne
 programme_lu: complet
 programme_lu_le: 2026-11-24
-derniere_maj: 2026-12-26
+derniere_maj: 2027-01-02
 ---
 
 # Dominique de Villepin
@@ -25,6 +25,8 @@ derniere_maj: 2026-12-26
   jusqu'au 2026-12-19 : moyenne de 1,95 % sur 10 sondages (`npm run sondages`, 12 sondages publiés du 19/11 au 17/12),
   sous le seuil de 2 % : `inclus: non`, fiche conservée.
   De retour le 2026-12-26 : moyenne de 2,05 % sur 10 sondages (11 sondages publiés du 26/11 au 21/12) : `inclus: oui`.
+  Sorti le 2027-01-02 : moyenne de 1,94 % sur 8 sondages (9 sondages publiés du 06/12 au 21/12, dont Elabe du 10 – 11 déc.
+  ajouté ce jour) : `inclus: non`, fiche conservée.
 - Programme : « Réussir à nouveau », 258 propositions, publié sur le site de La France humaniste, parti qu'il a fondé et
   qui porte sa candidature ; pages non datées (« © 2026 »), présentées le 2026-11-20 (LCP). Chapitres lus par l'outil de
   lecture, qui ne restitue que des extraits de moins de 125 caractères : les citations de la fiche sont ces extraits ;

@@ -2,7 +2,7 @@
 
 Règle : README, « Candidats inclus » : depuis le **2026-12-05** (décision de Julien), un candidat déclaré est retenu si
 sa moyenne des sondages de premier tour (`npm run sondages`, 30 jours, sondages où il est testé, au moins deux, sans
-arrondi) atteint **2 %** ; le critère des parlementaires du parti est abandonné. Situation au **2026-12-26**, réexaminée
+arrondi) atteint **2 %** ; le critère des parlementaires du parti est abandonné. Situation au **2027-01-02**, réexaminée
 à chaque mise à jour hebdomadaire.
 
 Fiches en attente (README, « Candidats inclus ») : un candidat retenu n'a sa fiche qu'après avoir publié un programme,
@@ -17,6 +17,16 @@ publiés du 9 novembre au 1er décembre (`veille/sondages.json`) : **sortie de N
 Batho** (testée dans aucun sondage de la période ; incluse au titre de son mandat de députée) : fiches conservées,
 `inclus: non`. Restent, de justesse, Marine Tondelier (2,11 %) et Dominique de Villepin (2,00 %, 5 sondages). Aucune
 entrée : Natacha Polony (1,5 %, 2 sondages) et François Asselineau (1,5 %, 1 sondage) restent sous le seuil.
+
+Contrôle du **2027-01-02** (mise à jour 2026-S53) : **une sortie**, aucune entrée. Moyenne de 9 sondages publiés du 6 au
+21 décembre (`veille/sondages.json`, 1 sondage ajouté : Elabe pour BFMTV et La Tribune Dimanche, 10 – 11 déc., première
+hypothèse à 15 candidats, publié le 2026-12-12 et omis jusqu'ici ; aucun sondage de premier tour publié depuis le 2026-12-21
+trouvé par les recherches du 2027-01-02). **Dominique de Villepin** sort : 1,94 % sur 8 sondages (les sondages de fin novembre
+et du 1er décembre, où il était à 2 ou 3 %, sortent de la fenêtre de 30 jours) ; `inclus: non`, fiche conservée, conformément
+à la décision de Julien du 2026-12-26 d'appliquer la règle telle quelle. Le Présitrack OpinionWay pour Les Echos et Radio
+Classique (8 – 9 déc.) reste de côté : la notice ne dit pas quelle colonne est publiée ([notice 10424](https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf)).
+**Calendrier** : premier tour le 11 avril 2027, second le 25 avril ; décret de convocation attendu fin janvier
+([info.gouv.fr, modifiée le 2026-12-28](https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles)).
 
 Contrôle du **2026-12-26** (mise à jour 2026-S52) : **une entrée**, aucune sortie. Moyenne de 11 sondages publiés du
 26 novembre au 21 décembre (`veille/sondages.json`, 1 sondage ajouté : Toluna Harris Interactive pour M6, RTL et L'Express,
@@ -145,24 +155,23 @@ ou se confirme : Villepin, Riner).
 
 ## Inclus au titre des sondages (moyenne d'au moins 2 %)
 
-Moyenne de `npm run sondages` au 2026-12-26 : 11 sondages publiés du 26 novembre au 21 décembre 2026, une hypothèse
+Moyenne de `npm run sondages` au 2027-01-02 : 9 sondages publiés du 6 au 21 décembre 2026, une hypothèse
 par sondage, sur les seuls sondages où le candidat est testé ; moyenne exacte, au centième.
 
 | candidat              | parti              | moyenne | sondages | fiche |
 |-----------------------|--------------------|---------|----------|-------|
-| Marine Le Pen         | RN                 | 31,18 % | 11 | `le-pen-marine` |
-| Jean-Luc Mélenchon    | LFI                | 17,91 % | 11 | `melenchon-jean-luc` |
-| David Lisnard         | Nouvelle Énergie   | 15,27 % | 11 | `lisnard-david` |
-| Raphaël Glucksmann    | Place publique     | 10,36 % | 11 | `glucksmann-raphael` |
-| Édouard Philippe      | Horizons           | 7,05 %  | 11 | `philippe-edouard` |
-| Gabriel Attal         | Renaissance        | 3,45 %  | 10 | `attal-gabriel` |
-| Bruno Retailleau      | LR                 | 3,35 %  | 10 | `retailleau-bruno` |
-| Éric Zemmour          | Reconquête         | 2,91 %  | 11 | `zemmour-eric` |
-| Dominique de Villepin | La France humaniste | 2,05 % | 10 | `villepin-dominique` (de retour le 2026-12-26) |
+| Marine Le Pen         | RN                 | 30,83 % | 9 | `le-pen-marine` |
+| Jean-Luc Mélenchon    | LFI                | 17,89 % | 9 | `melenchon-jean-luc` |
+| David Lisnard         | Nouvelle Énergie   | 16,17 % | 9 | `lisnard-david` |
+| Raphaël Glucksmann    | Place publique     | 10,94 % | 9 | `glucksmann-raphael` |
+| Édouard Philippe      | Horizons           | 6,67 %  | 9 | `philippe-edouard` |
+| Gabriel Attal         | Renaissance        | 3,5 %   | 8 | `attal-gabriel` |
+| Éric Zemmour          | Reconquête         | 3,11 %  | 9 | `zemmour-eric` |
+| Bruno Retailleau      | LR                 | 3 %     | 8 | `retailleau-bruno` |
 
-Autres candidats testés : Marine Tondelier 1,75 % (8 ; retirée), Fabien Roussel 1,68 % (11), Nicolas Dupont-Aignan 1,64 %
-(11), Teddy Riner 1,55 % (10), François Asselineau 1,5 % (1), Natacha Polony 1,20 % (5), Nathalie Arthaud 0,83 % (9). Delphine
-Batho n'est testée dans aucun.
+Autres candidats testés : Dominique de Villepin 1,94 % (8 ; sorti le 2027-01-02), Marine Tondelier 1,75 % (6 ; retirée),
+Nicolas Dupont-Aignan 1,72 % (9), Fabien Roussel 1,61 % (9), Teddy Riner 1,44 % (8), Natacha Polony 1,13 % (4), Nathalie
+Arthaud 0,93 % (7). Delphine Batho n'est testée dans aucun.
 
 ## Non inclus à ce jour
 
@@ -170,6 +179,7 @@ Batho n'est testée dans aucun.
 |------------------------|--------|---------|
 | Karim Bouamrane        | Candidature portée par son mouvement « La France humaine et forte » ; le PS, dont il est membre, a désigné Raphaël Glucksmann par la primaire du 2026-10-11 | [Repère 2027](https://repere2027.fr/candidats/karim-bouamrane/) ; [Toute l'Europe, 2026-10-11](https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-eurodepute-raphael-glucksmann-remporte-largement-la-primaire-de-la-gauche-sociale-democrate/) |
 | Marine Tondelier | Retrait de sa candidature : accord de coalition avec LFI approuvé par les adhérents le 2026-12-13, au profit de Jean-Luc Mélenchon (statut `retiré`, fiche `tondelier-marine` conservée, `inclus: non`) | [Public Sénat, 2026-12-13](https://publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon) |
+| Dominique de Villepin | Moyenne des sondages de 1,94 % au 2027-01-02 (sous le seuil) ; inclus du 2026-11-21 au 2026-12-19 puis du 2026-12-26 au 2027-01-02 ; fiche `villepin-dominique` conservée, `inclus: non` | `veille/sondages.json` |
 | Teddy Riner | Moyenne des sondages de 1,85 % au 2026-12-19, 1,55 % au 2026-12-26 (sous le seuil) ; retenu jusque-là avec une fiche en attente (ni programme ni site de campagne), aucune fiche rédigée | `veille/sondages.json` |
 | Nicolas Dupont-Aignan | Moyenne des sondages de 1,67 % au 2026-12-05 (sous le seuil de 2 %) ; inclus jusque-là au titre des sondages (2 % chez au moins deux instituts) ; fiche `dupont-aignan-nicolas` conservée, `inclus: non` | `veille/sondages.json` |
 | Fabien Roussel | Moyenne des sondages de 1,56 % au 2026-12-05 ; inclus jusque-là au titre des députés du PCF, critère abandonné le 2026-12-05 ; fiche `roussel-fabien` conservée, `inclus: non` | `veille/sondages.json` |
