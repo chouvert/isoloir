@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "derniere_maj": "2026-12-26",
+  "derniere_maj": "2027-01-02",
   "referentiel_maj": "2026-12-12",
   "themes": [
     {
@@ -918,7 +918,7 @@
       "date_declaration": "2026-05-22",
       "programme_url": "https://attalpresident.fr/programme",
       "programme_version": "page programme d'attalpresident.fr « mis à jour le 27 novembre 2026 » (173 titres de mesures, lue en entier le 2026-12-12), restructurée le 2026-12-10 en quatre priorités (non lue) + livret « Prenons un temps d'avance » (74 engagements, 2026-12-02, non lu) + lettre aux Français (2026-10-15) + déclarations de campagne",
-      "derniere_maj": "2026-12-26",
+      "derniere_maj": "2027-01-02",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -8365,7 +8365,7 @@
       "date_declaration": "2026-03-31",
       "programme_url": "https://www.unenouvelleenergie.fr/notre-programme/",
       "programme_version": "« Le programme de David Lisnard pour 2027 » sur unenouvelleenergie.fr (pages non datées, lues en entier dans leur version de début décembre 2026, passages modifiés les 2026-12-10 et 11 vérifiés le 2026-12-12) + discours et annonces de campagne (2026-03-31 à 2026-12-11)",
-      "derniere_maj": "2026-12-19",
+      "derniere_maj": "2027-01-02",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -8782,7 +8782,7 @@
         },
         "Q-instit-constit": {
           "position": "septennat, référendum, contrôle de constitutionnalité, provinces",
-          "detail": "« Le septennat sera rétabli. » ; préambule de 1946 et Charte de l'environnement retirés des normes de contrôle ; « Le principe de précaution sortira de la Constitution » ; révision de l'article 55 pour faire primer la loi sur la CEDH sur un point précis ; « Départements et régions seront réunis en une cinquantaine de provinces » (2026-06-17) ; primauté du droit national en matière migratoire inscrite dans la Constitution (NE)",
+          "detail": "« Le septennat sera rétabli. » ; préambule de 1946 et Charte de l'environnement retirés des normes de contrôle ; « Le principe de précaution sortira de la Constitution » ; révision de l'article 55 pour faire primer la loi sur la CEDH sur un point précis ; « Départements et régions seront réunis en une cinquantaine de provinces » (2026-06-17) ; primauté du droit national en matière migratoire inscrite dans la Constitution (NE) ; septennat « renouvelable une fois » et subsidiarité inscrite plus clairement dans la Constitution (Grand Continent, 2026-12-28, rapporté par LCP)",
           "sources": [
             {
               "titre": "Discours de Bayeux, 2026-06-17",
@@ -8791,6 +8791,10 @@
             {
               "titre": "NE, immigration",
               "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/"
+            },
+            {
+              "titre": "LCP, 2026-12-28",
+              "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l"
             }
           ]
         }
@@ -10220,6 +10224,20 @@
             {
               "titre": "Nouvelle Énergie, LEGEND, 2026-12-10",
               "url": "https://www.unenouvelleenergie.fr/david-lisnard-dans-legend-les-confidences-et-les-ambitions-dun-candidat-qui-veut-redresser-la-france/"
+            }
+          ]
+        },
+        {
+          "id": "instit-08",
+          "theme": "instit",
+          "proposition": "Selon l'entretien au Grand Continent rapporté par LCP : gouverner « largement par ordonnances » dès l'été 2027, sur des lois d'habilitation en préparation, pour le redressement des comptes publics et la levée des « contraintes juridiques, administratives et financières » ; septennat « renouvelable une fois » ; réviser l'article 11 pour que « n'importe quelle loi puisse être soumise au référendum » ; inscrire plus clairement la subsidiarité dans la Constitution ; le Premier ministre gouverne, refus de l'« hyperprésidentialisme »",
+          "chiffrage_annonce": "",
+          "chiffrage_independant": "",
+          "calendrier": "été 2027",
+          "sources": [
+            {
+              "titre": "LCP, 2026-12-28",
+              "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l"
             }
           ]
         }
@@ -15154,7 +15172,7 @@
       "date_declaration": "2026-02-12",
       "programme_url": "https://www.avecretailleau.fr/projet",
       "programme_version": "« Mon projet pour la France » sur avecretailleau.fr (14 thèmes publiés sur 20, 150 mesures au relevé du 2026-12-19, dont « Protéger nos enfants » le 2026-12-15 ; livrets de décembre 2025 à novembre 2026, pages « Retraites » du 2026-10-15 ; relevé du 2026-12-05) + déclarations de campagne",
-      "derniere_maj": "2026-12-26",
+      "derniere_maj": "2027-01-02",
       "positions": {
         "Q-eco-impots": {
           "position": "baisse",
@@ -15695,11 +15713,15 @@
           "option": "D",
           "proposition": "env-10",
           "texte_court": "Supprimer la règle qui interdit de revenir sur les protections de l'environnement et suspendre les interdictions de produits plus strictes que les règles européennes",
-          "justification": "Parmi les « 50 règles » supprimées « dès le lendemain de l’élection » : principe de non-régression, « Moratoire immédiat sur toute interdiction allant au delà des règlements européens » (plastiques, PFAS), seuils des installations classées alignés sur l'Europe (env-10) ; abrogation du volet électricité de la PPE 3 (env-04) ; suppression du principe de précaution par référendum (env-06) ; aucune mesure d'accélération de la transition trouvée (thème « Écologie » annoncé « à venir »)",
+          "justification": "Parmi les « 50 règles » supprimées « dès le lendemain de l’élection » : principe de non-régression, « Moratoire immédiat sur toute interdiction allant au delà des règlements européens » (plastiques, PFAS), seuils des installations classées alignés sur l'Europe (env-10) ; abrogation du volet électricité de la PPE 3 (env-04) ; suppression du principe de précaution par référendum (env-06) ; aucune mesure d'accélération de la transition trouvée (thème « Écologie » annoncé « à venir ») ; livret Agriculture (février 2026) : abandon de l'objectif de réduction de 50 % des produits phytosanitaires d'Ecophyto 2030, retour de certains néonicotinoïdes, suppression du zéro artificialisation nette (env-11)",
           "sources": [
             {
               "titre": "livret « Produire plus pour vivre mieux »",
               "url": "https://www.avecretailleau.fr/api/media/file/LR_Industrie.pdf"
+            },
+            {
+              "titre": "livret « Réarmer notre agriculture », février 2026",
+              "url": "https://www.avecretailleau.fr/api/media/file/LR_Agriculture.pdf"
             },
             {
               "titre": "livret Électricité, mai 2026",
@@ -16569,6 +16591,20 @@
           ]
         },
         {
+          "id": "env-11",
+          "theme": "env",
+          "proposition": "Agriculture (programme) : « Réviser la Constitution pour y inscrire l’agriculture comme intérêt fondamental de la Nation » ; abandonner « l’objectif uniforme de réduction de 50 % fixé par la stratégie Ecophyto 2030 » au profit d'autorisations au cas par cas ; « Nous autoriserons de nouveau l’usage de certains néonicotinoïdes, dont l’acétamipride » ; Office français de la biodiversité supprimé, police de l'environnement hors chasse confiée à la gendarmerie ; zéro artificialisation nette « sera supprimé » ; stockage de l'eau agricole reconnu « comme relevant de l’intérêt général majeur » ; plus de subvention publique aux associations pratiquant l'« agribashing » ; étiquetage de l'origine de tout ingrédient représentant 10 % ou plus d'un produit transformé",
+          "chiffrage_annonce": "",
+          "chiffrage_independant": "",
+          "calendrier": "",
+          "sources": [
+            {
+              "titre": "livret « Réarmer notre agriculture », février 2026",
+              "url": "https://www.avecretailleau.fr/api/media/file/LR_Agriculture.pdf"
+            }
+          ]
+        },
+        {
           "id": "secu-01",
           "theme": "secu",
           "proposition": "Soumettre à référendum une loi de politique pénale, après révision constitutionnelle ; programme : référendum législatif sur la politique pénale au printemps 2028 (peines plancher, excuse de minorité, rétention de sûreté, surveillance des radicalisés), après la révision constitutionnelle",
@@ -16911,6 +16947,20 @@
             {
               "titre": "Public Sénat, 2026-10-12",
               "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu"
+            }
+          ]
+        },
+        {
+          "id": "europe-05",
+          "theme": "europe",
+          "proposition": "Politique agricole commune (programme) : « une PAC européenne, pluriannuelle et sanctuarisée », opposition à toute renationalisation ; forfait « petit agriculteur » porté de 1 250 à 3 000 euros « sans augmentation de l’enveloppe globale » ; objectifs chiffrés par filière et aides couplées dans le plan stratégique national ; clauses de réciprocité dans tous les accords commerciaux, au moins 50 % des contrôles consacrés aux importations ; « nous nous opposerons à l’intégration de l’Ukraine au marché agricole européen »",
+          "chiffrage_annonce": "",
+          "chiffrage_independant": "",
+          "calendrier": "",
+          "sources": [
+            {
+              "titre": "livret « Réarmer notre agriculture », février 2026",
+              "url": "https://www.avecretailleau.fr/api/media/file/LR_Agriculture.pdf"
             }
           ]
         },
@@ -20726,11 +20776,11 @@
       "parti": "La France humaniste",
       "famille_politique": "",
       "statut": "déclaré",
-      "inclus": true,
+      "inclus": false,
       "date_declaration": "2026-11-20",
       "programme_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
       "programme_version": "v1 (2026-11-20), programme « Réussir à nouveau », 258 propositions en 25 chapitres, et pages « 20 propositions » du site de campagne",
-      "derniere_maj": "2026-12-26",
+      "derniere_maj": "2027-01-02",
       "positions": {
         "Q-eco-impots": {
           "position": "refonte, sans objectif global",
@@ -23292,18 +23342,6 @@
                 "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
               }
             ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "eco-05",
-            "texte": "Supprimer en cinq ans toutes les réductions et exonérations d'impôts et de cotisations, en consacrant une partie des recettes à réduire le déficit",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 5",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html"
-              }
-            ]
           }
         ],
         "C": [],
@@ -23425,22 +23463,6 @@
               {
                 "titre": "livret « Le travail gagnant », décembre 2025",
                 "url": "https://www.avecretailleau.fr/api/media/file/Livret_Travail.pdf"
-              }
-            ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "eco-01",
-            "texte": "Transférer une grande partie des cotisations prélevées sur les salaires vers la contribution sociale généralisée, pour augmenter le salaire net d'environ 200 euros par mois",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 12",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
-              },
-              {
-                "titre": "20 propositions économie",
-                "url": "https://lafrancehumaniste.fr/programme/economie.html"
               }
             ]
           }
@@ -23672,18 +23694,6 @@
                 "url": "https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite"
               }
             ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "social-01",
-            "texte": "Ajouter aux retraites par répartition une retraite par capitalisation publique à rendement fixe, financée à hauteur de 15 milliards d'euros par an",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 16",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
-              }
-            ]
           }
         ]
       },
@@ -23754,24 +23764,7 @@
             ]
           }
         ],
-        "B": [
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "social-02",
-            "texte": "Créer une sécurité sociale professionnelle qui verse un revenu de transition et ouvre un droit à se former vers des métiers d'avenir",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 16",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
-              },
-              {
-                "titre": "20 propositions justice sociale",
-                "url": "https://lafrancehumaniste.fr/programme/justice-sociale.html"
-              }
-            ]
-          }
-        ],
+        "B": [],
         "C": [
           {
             "candidat": "melenchon-jean-luc",
@@ -23889,24 +23882,7 @@
             ]
           }
         ],
-        "C": [
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "env-01",
-            "texte": "Construire six nouveaux réacteurs nucléaires et développer l'éolien en mer pour remplacer les énergies fossiles",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 1",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
-              },
-              {
-                "titre": "20 propositions économie",
-                "url": "https://lafrancehumaniste.fr/programme/economie.html"
-              }
-            ]
-          }
-        ],
+        "C": [],
         "D": []
       },
       "D-env-rythme": {
@@ -23924,18 +23900,6 @@
               {
                 "titre": "DH (AFP), 2026-05-30",
                 "url": "https://www.dhnet.be/dernieres-depeches/2026/05/30/presidentielle-en-meeting-attal-vante-sa-force-dagir-et-expose-sa-promesse-francaise-U2TTRNIMBNBTFDJKTXRIT5IHE4/"
-              }
-            ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "env-02",
-            "texte": "Augmenter chaque année d'environ 4,5 milliards d'euros le budget de lutte contre le réchauffement, avec une taxe qui encadre le prix des énergies fossiles",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 1",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
               }
             ]
           }
@@ -24095,20 +24059,7 @@
             ]
           }
         ],
-        "C": [
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "secu-01",
-            "texte": "Recruter des magistrats pour rattraper en dix ans la moyenne européenne du nombre de magistrats par habitant",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 3",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html"
-              }
-            ]
-          }
-        ],
+        "C": [],
         "D": [
           {
             "candidat": "melenchon-jean-luc",
@@ -24221,20 +24172,7 @@
             ]
           }
         ],
-        "C": [
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "social-06",
-            "texte": "Recenser localement les métiers qui manquent de main-d'œuvre et organiser les formations correspondantes, avec un engagement d'embauche des entreprises",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 23",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html"
-              }
-            ]
-          }
-        ],
+        "C": [],
         "D": []
       },
       "D-europe-regles": {
@@ -24391,18 +24329,6 @@
                 "url": "https://www.edouardphilippe.fr/programme/defense"
               }
             ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "europe-01",
-            "texte": "Porter progressivement la dépense de défense à 3,5 % de la richesse nationale, selon la croissance et l'état des comptes publics",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 6",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
-              }
-            ]
           }
         ],
         "B": [],
@@ -24533,18 +24459,6 @@
                 "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-refonder-lecole-autour-de-quatre-axes-principaux"
               }
             ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "educ-01",
-            "texte": "Augmenter d'au moins 10 % la rémunération des enseignants et des autres métiers de l'enseignement",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 20",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html"
-              }
-            ]
           }
         ],
         "C": [
@@ -24635,20 +24549,7 @@
             ]
           }
         ],
-        "D": [
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "sante-01",
-            "texte": "Recourir davantage aux consultations médicales à distance pour garantir à chacun un accès rapide à un professionnel de santé",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 13",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html"
-              }
-            ]
-          }
-        ]
+        "D": []
       },
       "D-instit-participation": {
         "A": [
@@ -24697,22 +24598,6 @@
               {
                 "titre": "Public Sénat, 2026-09-03 (réforme constitutionnelle)",
                 "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle"
-              }
-            ]
-          },
-          {
-            "candidat": "villepin-dominique",
-            "proposition": "instit-01",
-            "texte": "Permettre aux citoyens de déclencher un référendum en réunissant 5 millions de signatures",
-            "texte_court": true,
-            "sources": [
-              {
-                "titre": "chapitre 8",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html"
-              },
-              {
-                "titre": "20 propositions institutions",
-                "url": "https://lafrancehumaniste.fr/programme/institutions.html"
               }
             ]
           }

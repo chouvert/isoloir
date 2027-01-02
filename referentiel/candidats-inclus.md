@@ -149,7 +149,7 @@ deux instituts, jusqu'au 2026-12-05) ; la moyenne qui décide désormais se calc
 | Odoxa | presse régionale, Public Sénat, Le Nouvel Obs | 2 – 3 déc. | 1 202 inscrits | 3 | [rapport Odoxa](https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf) |
 | Ifop-Fiducial | LCI, Sud Radio | 7 – 9 déc. | 1 884 inscrits | 5 | [notice 10423](https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf) |
 
-Sept instituts distincts : Cluster17, Elabe, Ifop, Ipsos bva, OpinionWay, Toluna Harris Interactive, YouGov (ajouté le
+Huit instituts distincts : Cluster17, Elabe, Ifop, Ipsos bva, Odoxa, OpinionWay, Toluna Harris Interactive, YouGov (ajouté le
 2026-11-21 ; les fourchettes du tableau suivant n'ont été mises à jour que pour les candidats dont l'inclusion change
 ou se confirme : Villepin, Riner).
 
